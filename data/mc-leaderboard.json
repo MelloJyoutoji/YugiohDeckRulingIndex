@@ -1,33 +1,67 @@
 {
   "source": "https://ygo.xyk.one/mc",
-  "updated_at": 1796007736.3313923,
-  "synced_at": "2026-11-30T11:13:53+08:00",
+  "updated_at": 1796120250.062137,
+  "synced_at": "2026-12-01T18:28:46+08:00",
   "total": 100,
   "players": [
     {
       "rank": 1,
-      "player": "亚翁",
-      "score": 1715,
-      "month_games": 335,
-      "month_win_rate": 67.46268656716418,
+      "player": "ZreaKenny",
+      "score": 1381,
+      "month_games": 18,
+      "month_win_rate": 66.66666666666667,
       "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
+        "name": "城之内",
+        "main_category": "城之内",
         "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
+          "城之内"
         ],
-        "code": "GPmhnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jsGMdicpZZUqheaoC2cif5MPIl6ue1K_BOldyONV4XsCHUlvoHhCpqiTQ4tVk7WIvL5kxiaZMtcnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ay08shqonKannFe6lRjsTnuYZWUCmn7Ur35aKeAT7qGlwA2DoXE",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPmhnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jsGMdicpZZUqheaoC2cif5MPIl6ue1K_BOldyONV4XsCHUlvoHhCpqiTQ4tVk7WIvL5kxiaZMtcnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ay08shqonKannFe6lRjsTnuYZWUCmn7Ur35aKeAT7qGlwA2DoXE&name=%E4%BA%9A%E7%BF%81"
+        "code": "FbiM-Na-Ep71eTyVVMkb3SQe1GVqDBzVfI4u8N4jr1jQWUsY7E4SyypU2cif3uYZWUu9ROcF-Bb6ZfMlpIpY5iZSCJfDQN1cjM6UE-Ko5BxemzIvak2Lqutfef7qD4CDGKVuqqSQ6_QVzVIm_GspfWR7SoDbtFM0cHdBK1EnFe6lApp-1oJ7x8muV21PAJ98p-6f",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FbiM-Na-Ep71eTyVVMkb3SQe1GVqDBzVfI4u8N4jr1jQWUsY7E4SyypU2cif3uYZWUu9ROcF-Bb6ZfMlpIpY5iZSCJfDQN1cjM6UE-Ko5BxemzIvak2Lqutfef7qD4CDGKVuqqSQ6_QVzVIm_GspfWR7SoDbtFM0cHdBK1EnFe6lApp-1oJ7x8muV21PAJ98p-6f&name=ZreaKenny"
       }
     },
     {
       "rank": 2,
+      "player": "Ksar牛逼",
+      "score": 1371,
+      "month_games": 8,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "60黑魔导阿不思烙印混沌",
+        "main_category": "混沌",
+        "categories": [
+          "黑魔导",
+          "阿不思",
+          "烙印",
+          "混沌"
+        ],
+        "code": "KNhM-Na-XFR5u8OaeM6HjKYTndAlvkWBnVYP08C7x2Cl920ZmY1STR-0q2CStV4Pcy0toWVpbQtLmClJrYukcymV_tJGyS2oMHNYbxHYpZZUr7nlLQ2cif5hklxSp9qysDyQ1ZdUAuVSdkGyACv5QBYtqIwDlUqgHiRyPmGjm8zyp29RLiJCeLJ3kQEvNNHJDt4tUgiNWqhnnikjrdS4piumGiJiJfC_dU7pxcsQcvCp1zRDG9Xl2ViBuoqd8CXnvO1App-3VhmCrd6ic9KCcIKlCFBX5bMAle_LTlP3T4A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=KNhM-Na-XFR5u8OaeM6HjKYTndAlvkWBnVYP08C7x2Cl920ZmY1STR-0q2CStV4Pcy0toWVpbQtLmClJrYukcymV_tJGyS2oMHNYbxHYpZZUr7nlLQ2cif5hklxSp9qysDyQ1ZdUAuVSdkGyACv5QBYtqIwDlUqgHiRyPmGjm8zyp29RLiJCeLJ3kQEvNNHJDt4tUgiNWqhnnikjrdS4piumGiJiJfC_dU7pxcsQcvCp1zRDG9Xl2ViBuoqd8CXnvO1App-3VhmCrd6ic9KCcIKlCFBX5bMAle_LTlP3T4A&name=Ksar%E7%89%9B%E9%80%BC"
+      }
+    },
+    {
+      "rank": 3,
+      "player": "dzdzdomo",
+      "score": 1352,
+      "month_games": 5,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "阿不思混沌",
+        "main_category": "混沌",
+        "categories": [
+          "阿不思",
+          "混沌"
+        ],
+        "code": "F-jvDmniYRbd-Frw0xb5FgYKX3XRmZjVaW0LGvwQIdQYOatBK1EhvEdelllSrueUtDZyJ_WGSXEqn2rJy6oBdIAsW2ObzPOmXzJWTvIgL4aBui800ckHF6ZVDPO7JHW6lO6cXLEHLwadc0Qs3if9K5WRzFFp9mViBu0kWMybviuu2M-tFX-V9cZ8a2YuKjyxjgO9qCVqIxjsTlLr7pyCmn7YIEAMAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F-jvDmniYRbd-Frw0xb5FgYKX3XRmZjVaW0LGvwQIdQYOatBK1EhvEdelllSrueUtDZyJ_WGSXEqn2rJy6oBdIAsW2ObzPOmXzJWTvIgL4aBui800ckHF6ZVDPO7JHW6lO6cXLEHLwadc0Qs3if9K5WRzFFp9mViBu0kWMybviuu2M-tFX-V9cZ8a2YuKjyxjgO9qCVqIxjsTlLr7pyCmn7YIEAMAA&name=dzdzdomo"
+      }
+    },
+    {
+      "rank": 4,
       "player": "葬夜",
-      "score": 1701,
-      "month_games": 104,
-      "month_win_rate": 73.07692307692308,
+      "score": 1347,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60城之内道化混沌",
         "main_category": "混沌",
@@ -41,109 +75,112 @@
       }
     },
     {
-      "rank": 3,
-      "player": "ZreaKenny",
-      "score": 1652,
-      "month_games": 562,
-      "month_win_rate": 63.70106761565836,
-      "deck": {
-        "name": "城之内",
-        "main_category": "城之内",
-        "categories": [
-          "城之内"
-        ],
-        "code": "FbaM-Na-Ep71eTyVVMkb3ScE6UTqDBzVfI4u8N4jr1jQWUsY7E4SyypU2cif3uYZWUu9ROcF-Bb6ZfMlpIpY5iZSCJfDQN1cjM6UE-Ko5Bxem8E6U42Lqutfef7qD4CDFJIdfoK5qkTfjWUvrI9pvMmNKoDbtFM0cHdBK1E6YuWDApp-3VhmCvKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FbaM-Na-Ep71eTyVVMkb3ScE6UTqDBzVfI4u8N4jr1jQWUsY7E4SyypU2cif3uYZWUu9ROcF-Bb6ZfMlpIpY5iZSCJfDQN1cjM6UE-Ko5Bxem8E6U42Lqutfef7qD4CDFJIdfoK5qkTfjWUvrI9pvMmNKoDbtFM0cHdBK1E6YuWDApp-3VhmCvKfunw&name=ZreaKenny"
-      }
-    },
-    {
-      "rank": 4,
-      "player": "混沌球体",
-      "score": 1646,
-      "month_games": 143,
-      "month_win_rate": 69.93006993006993,
-      "deck": {
-        "name": "三幻魔",
-        "main_category": "三幻魔",
-        "categories": [
-          "三幻魔"
-        ],
-        "code": "EvmM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTY1BK1EqYuWDOK91KjHYnCCmn7YwRuPKlCFBU8An3UNLgAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvmM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTY1BK1EqYuWDOK91KjHYnCCmn7YwRuPKlCFBU8An3UNLgAA&name=%E6%B7%B7%E6%B2%8C%E7%90%83%E4%BD%93"
-      }
-    },
-    {
       "rank": 5,
-      "player": "dzdzdomo",
-      "score": 1621,
-      "month_games": 391,
-      "month_win_rate": 64.45012787723785,
+      "player": "亚翁",
+      "score": 1347,
+      "month_games": 8,
+      "month_win_rate": 50.0,
       "deck": {
-        "name": "阿不思混沌",
-        "main_category": "混沌",
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
         "categories": [
-          "阿不思",
-          "混沌"
+          "狱神",
+          "奥义",
+          "耀圣"
         ],
-        "code": "F-nvDmniYRbd-Frw0xb5FgYKX3XRmZjVaW0LGvwQIdQYOatBK1EhvEdelllSrueUtDZyJ_WGSXEqn2rJy6oBdIAsW2ObzPOmXzJWTvIgL4aBui800ckHF6ZVDPO7JHW6lO6cXLEHLwadc0Qs3if9K5WRzFFp9mViBu0kWMybviuu2M-tFX-V9cZ8a2YuKjyyCuKtTHAd7UErURcV7qkXX3TkFNP2wQIAYA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F-nvDmniYRbd-Frw0xb5FgYKX3XRmZjVaW0LGvwQIdQYOatBK1EhvEdelllSrueUtDZyJ_WGSXEqn2rJy6oBdIAsW2ObzPOmXzJWTvIgL4aBui800ckHF6ZVDPO7JHW6lO6cXLEHLwadc0Qs3if9K5WRzFFp9mViBu0kWMybviuu2M-tFX-V9cZ8a2YuKjyyCuKtTHAd7UErURcV7qkXX3TkFNP2wQIAYA&name=dzdzdomo"
+        "code": "GPmhnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jsGMdicpZZUqheaoC2cif5MPIl6ue1K_BOldyONV4XsCHUlvoHhCpqiTQ4tVk7WIvL5kxiaZMtcnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ay08shqonKannFe6lRjsTnuYZWUCmn7Ur35aKeAT7qGlwA2DoXE",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPmhnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jsGMdicpZZUqheaoC2cif5MPIl6ue1K_BOldyONV4XsCHUlvoHhCpqiTQ4tVk7WIvL5kxiaZMtcnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ay08shqonKannFe6lRjsTnuYZWUCmn7Ur35aKeAT7qGlwA2DoXE&name=%E4%BA%9A%E7%BF%81"
       }
     },
     {
       "rank": 6,
-      "player": "bst大师",
-      "score": 1606,
-      "month_games": 221,
-      "month_win_rate": 63.800904977375566,
+      "player": "混沌球体",
+      "score": 1336,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "三幻魔",
         "main_category": "三幻魔",
         "categories": [
           "三幻魔"
         ],
-        "code": "EvuM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oirBdFU0fX1LdZAFTfjWWoV5WVOd93ioDbtGzyTYtBK1EqYuWDOK91JcV7qbGOxOGMdicoKaftTBG48qUIUFTwCflKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvuM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oirBdFU0fX1LdZAFTfjWWoV5WVOd93ioDbtGzyTYtBK1EqYuWDOK91JcV7qbGOxOGMdicoKaftTBG48qUIUFTwCflKfunw&name=bst%E5%A4%A7%E5%B8%88"
+        "code": "EvhM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_ESE8cCZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXaYuWCxjsThBTT9sYI3HlShCgqeAT7qGlwAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvhM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_ESE8cCZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXaYuWCxjsThBTT9sYI3HlShCgqeAT7qGlwAA&name=%E6%B7%B7%E6%B2%8C%E7%90%83%E4%BD%93"
       }
     },
     {
       "rank": 7,
-      "player": "永恒欲望的金苹果",
-      "score": 1606,
-      "month_games": 180,
-      "month_win_rate": 67.22222222222223,
+      "player": "围绕圣剑的王后丶安洁莉卡",
+      "score": 1325,
+      "month_games": 7,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "雷盟",
-        "main_category": "雷盟",
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "雷盟"
+          "鹰身",
+          "亚马逊"
         ],
-        "code": "Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A&name=%E6%B0%B8%E6%81%92%E6%AC%B2%E6%9C%9B%E7%9A%84%E9%87%91%E8%8B%B9%E6%9E%9C"
+        "code": "FPjYEuCMqjUpIgnmcL5HF3aE_EBw1dC-G8R2CxoLKZxXupMY7E5SyypU2cif3uYZWSU4qgptQje7aoRNoiQnjhNNUrEykEXcjM6Utta0tOxa9avtOi0g10FC9EQiI18PUNUhPr7z_dSL0mgw96hFN-NZSL35F0p-9lL6yPaV_lfWmfGtfUGDmtQStREwRuPNBPePVKEKCp4BPvlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPjYEuCMqjUpIgnmcL5HF3aE_EBw1dC-G8R2CxoLKZxXupMY7E5SyypU2cif3uYZWSU4qgptQje7aoRNoiQnjhNNUrEykEXcjM6Utta0tOxa9avtOi0g10FC9EQiI18PUNUhPr7z_dSL0mgw96hFN-NZSL35F0p-9lL6yPaV_lfWmfGtfUGDmtQStREwRuPNBPePVKEKCp4BPvlP3T4&name=%E5%9B%B4%E7%BB%95%E5%9C%A3%E5%89%91%E7%9A%84%E7%8E%8B%E5%90%8E%E4%B8%B6%E5%AE%89%E6%B4%81%E8%8E%89%E5%8D%A1"
       }
     },
     {
       "rank": 8,
-      "player": "一群好事之徒",
-      "score": 1604,
-      "month_games": 163,
-      "month_win_rate": 69.32515337423312,
+      "player": "料理鼠王",
+      "score": 1322,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "黑魔导黯蜜",
-        "main_category": "黯蜜",
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "黑魔导",
-          "黯蜜"
+          "鹰身",
+          "亚马逊"
         ],
-        "code": "Gf1qO8SbKZX-9QYOa9BK1EhvEdeuK91RjHYnSWWVKqDPthop1WnggKMZnfhMhs5E_rcwysm6N4jouyr1kCsK-nAIuPTt6iK-o6P28gKh-CdK7X--vK2QkwiEykES4piumhxarJ2sReQlUXgy-tDVV9kgrODgtV_-yItjgGQTxHSy3mTGlQkqzSdKjYVQG3aLmCeNTPjWurGh2JfzOtaJsAQUFNP2pFNz8TBG48oaLRGu9ROapQhQUr35aKeAT8pT90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Gf1qO8SbKZX-9QYOa9BK1EhvEdeuK91RjHYnSWWVKqDPthop1WnggKMZnfhMhs5E_rcwysm6N4jouyr1kCsK-nAIuPTt6iK-o6P28gKh-CdK7X--vK2QkwiEykES4piumhxarJ2sReQlUXgy-tDVV9kgrODgtV_-yItjgGQTxHSy3mTGlQkqzSdKjYVQG3aLmCeNTPjWurGh2JfzOtaJsAQUFNP2pFNz8TBG48oaLRGu9ROapQhQUr35aKeAT8pT90-A&name=%E4%B8%80%E7%BE%A4%E5%A5%BD%E4%BA%8B%E4%B9%8B%E5%BE%92"
+        "code": "FPfYEuCNgnSfrBOlAL5HF3aE_EBYJ0n-G8R2GxoLKtxXupJZZUrbORP93MMrNPpN1DQT3j3BOlW7aoRNsE6VdiZSCLuRmdNgnSwktta0tOxa-cE6UwhqkJ9fef7rZO9IFO6whq6jvBYe9Qi3SNBFN-NZaL35F3BOlVL6yPaXME8bmOA73UGDmrQStRLBOldqeAT85T90_UNLgEA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPfYEuCNgnSfrBOlAL5HF3aE_EBYJ0n-G8R2GxoLKtxXupJZZUrbORP93MMrNPpN1DQT3j3BOlW7aoRNsE6VdiZSCLuRmdNgnSwktta0tOxa-cE6UwhqkJ9fef7rZO9IFO6whq6jvBYe9Qi3SNBFN-NZaL35F3BOlVL6yPaXME8bmOA73UGDmrQStRLBOldqeAT85T90_UNLgEA&name=%E6%96%99%E7%90%86%E9%BC%A0%E7%8E%8B"
       }
     },
     {
       "rank": 9,
+      "player": "双心切换",
+      "score": 1319,
+      "month_games": 19,
+      "month_win_rate": 78.94736842105263,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FPpM-NbOwJcEZVGpSRBPM4XyOLu0J-IDhq6F8N4jsFjQWUsY7E5SyypW2cif7uYZWaU4qgptQje7aoRNwmmqViZSCLuRmdPESE8ktta0tOxa9avtOi0g10FDVIT6-8_3Wyd6QMPeoRTfjWWi9-RdKfvZS-sj21f5X1t5kxpXME8amfGtlMcB3uoMHNZxXupMY7E5QU0_aqUIUFTwCfnKfun2hpcAAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPpM-NbOwJcEZVGpSRBPM4XyOLu0J-IDhq6F8N4jsFjQWUsY7E5SyypW2cif7uYZWaU4qgptQje7aoRNwmmqViZSCLuRmdPESE8ktta0tOxa9avtOi0g10FDVIT6-8_3Wyd6QMPeoRTfjWWi9-RdKfvZS-sj21f5X1t5kxpXME8amfGtlMcB3uoMHNZxXupMY7E5QU0_aqUIUFTwCfnKfun2hpcAAA&name=%E5%8F%8C%E5%BF%83%E5%88%87%E6%8D%A2"
+      }
+    },
+    {
+      "rank": 10,
+      "player": "轉生",
+      "score": 1319,
+      "month_games": 1,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "三幻魔"
+        ],
+        "code": "EvlM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXqCVqJOK91KjHYnECmn7VShCgqeAT7pT90_UNLgAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvlM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXqCVqJOK91KjHYnECmn7VShCgqeAT7pT90_UNLgAA&name=%E8%BD%89%E7%94%9F"
+      }
+    },
+    {
+      "rank": 11,
       "player": "w87209",
-      "score": 1604,
-      "month_games": 196,
-      "month_win_rate": 68.87755102040816,
+      "score": 1308,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -157,47 +194,28 @@
       }
     },
     {
-      "rank": 10,
-      "player": "Ksar牛逼",
-      "score": 1603,
-      "month_games": 120,
-      "month_win_rate": 70.83333333333333,
+      "rank": 12,
+      "player": "我想吃火锅",
+      "score": 1306,
+      "month_games": 4,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "60黑魔导阿不思烙印混沌",
-        "main_category": "混沌",
-        "categories": [
-          "黑魔导",
-          "阿不思",
-          "烙印",
-          "混沌"
-        ],
-        "code": "KNhM-NbOXFR5u8OaeM6HjKYTndAlvkWBnVYPy8C7x2Cl920ZmY1STR-0q2CStV4Pcy0toWVpbQtLmClJ7YukcymV_tJGyS2oMHNYbxHYpZZUr7nlLQ2cif5hklxSp9qysDyQ1ZdUAuVSdkGyACv5QBYtqIwDlUqgHiRyPmGjm8zyp29RJk7yIHgnSu0vNNHJDt4tUgiNWqhnnikjrdS4piumGiJiJfC_dcE6U0p3Ti5Yg5eFTrmiGN6vLsrEDdRU74FApp-3VhmCrd6ic9KCcIKlCFBX5bMAle_LTlP3T4A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=KNhM-NbOXFR5u8OaeM6HjKYTndAlvkWBnVYPy8C7x2Cl920ZmY1STR-0q2CStV4Pcy0toWVpbQtLmClJ7YukcymV_tJGyS2oMHNYbxHYpZZUr7nlLQ2cif5hklxSp9qysDyQ1ZdUAuVSdkGyACv5QBYtqIwDlUqgHiRyPmGjm8zyp29RJk7yIHgnSu0vNNHJDt4tUgiNWqhnnikjrdS4piumGiJiJfC_dcE6U0p3Ti5Yg5eFTrmiGN6vLsrEDdRU74FApp-3VhmCrd6ic9KCcIKlCFBX5bMAle_LTlP3T4A&name=Ksar%E7%89%9B%E9%80%BC"
-      }
-    },
-    {
-      "rank": 11,
-      "player": "宋五皇的子弟兵二號",
-      "score": 1594,
-      "month_games": 139,
-      "month_win_rate": 66.90647482014388,
-      "deck": {
-        "name": "60混沌三幻魔",
+        "name": "混沌三幻魔",
         "main_category": "三幻魔",
         "categories": [
           "混沌",
           "三幻魔"
         ],
-        "code": "IPxM-Na6Z8a2Uz41ta_sUl7fDjBlxUeZLYCZdeHNPErXPnpb5Fg1Bg5r0ErUSG8R16WWVKu55S0bhmHCbORP63RvEdhklxKp9qycNb7pJdUAu0n1sT1ZhgdQBYtrJ3kQPBOld4EzmLX2ey1iZSCNX6Y86XmmjkPDtZrimK6R0qnQjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eKgNu0XME8auK91OcV7qjGOxOUuvunVzDKzUNFohXeonNfUdH6pQhQUr35aKeAT8aGlwC",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPxM-Na6Z8a2Uz41ta_sUl7fDjBlxUeZLYCZdeHNPErXPnpb5Fg1Bg5r0ErUSG8R16WWVKu55S0bhmHCbORP63RvEdhklxKp9qycNb7pJdUAu0n1sT1ZhgdQBYtrJ3kQPBOld4EzmLX2ey1iZSCNX6Y86XmmjkPDtZrimK6R0qnQjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eKgNu0XME8auK91OcV7qjGOxOUuvunVzDKzUNFohXeonNfUdH6pQhQUr35aKeAT8aGlwC&name=%E5%AE%8B%E4%BA%94%E7%9A%87%E7%9A%84%E5%AD%90%E5%BC%9F%E5%85%B5%E4%BA%8C%E8%99%9F"
+        "code": "G_uM-NbOv7FJe3w4wZcVHmS2AmW3hzTxK1z56W-RYNQYOaw3iOwSyypV3PKWjcMw4TZyJ_u5hlZt0bxHYZJcUqfasrSfWxPVmGB1AFi22CdK7wJnMWvs9lrEykEav0x50vNNHIeHazXFMV0jpVOhhrpBiMl5_G7Kddoc-CqQmeaEqwXRVNH19S3WQBU341lKFeVlTnfd42eSbHoJWoi4r3U2MdicwKaftSKbn4pQThBUoQoKV78tFNcrtqeAT8qGlwCA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_uM-NbOv7FJe3w4wZcVHmS2AmW3hzTxK1z56W-RYNQYOaw3iOwSyypV3PKWjcMw4TZyJ_u5hlZt0bxHYZJcUqfasrSfWxPVmGB1AFi22CdK7wJnMWvs9lrEykEav0x50vNNHIeHazXFMV0jpVOhhrpBiMl5_G7Kddoc-CqQmeaEqwXRVNH19S3WQBU341lKFeVlTnfd42eSbHoJWoi4r3U2MdicwKaftSKbn4pQThBUoQoKV78tFNcrtqeAT8qGlwCA&name=%E6%88%91%E6%83%B3%E5%90%83%E7%81%AB%E9%94%85"
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "player": "WL无泪",
-      "score": 1590,
-      "month_games": 490,
-      "month_win_rate": 64.08163265306122,
+      "score": 1303,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60城之内荷鲁斯闪刀混沌",
         "main_category": "混沌",
@@ -212,27 +230,77 @@
       }
     },
     {
-      "rank": 13,
-      "player": "轉生",
-      "score": 1588,
-      "month_games": 283,
-      "month_win_rate": 65.37102473498233,
+      "rank": 14,
+      "player": "永恒欲望的金苹果",
+      "score": 1303,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "雷盟",
+        "main_category": "雷盟",
+        "categories": [
+          "雷盟"
+        ],
+        "code": "Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A&name=%E6%B0%B8%E6%81%92%E6%AC%B2%E6%9C%9B%E7%9A%84%E9%87%91%E8%8B%B9%E6%9E%9C"
+      }
+    },
+    {
+      "rank": 15,
+      "player": "一群好事之徒",
+      "score": 1300,
+      "month_games": 7,
+      "month_win_rate": 57.142857142857146,
+      "deck": {
+        "name": "黑魔导黯蜜",
+        "main_category": "黯蜜",
+        "categories": [
+          "黑魔导",
+          "黯蜜"
+        ],
+        "code": "Gf1qO8SbKZX-9QYOa9BK1EhvEdeuK91RjHYnSWWVKqDPthop1WnggKMZnfhMhs5E_rcwysm6N4jouyr1kCsK-nAIuPTt6iK-o6P28gKh-CdK7X--vK2QkwiEykES4piumhxarJ2sReQlUXgy-tDVV9kgrODgtV_-yItjgGQTxHSy3mTGlQkqzSdKjYVQG3aLmCeNTPjWurGh2JfzOtaJsAQUFNP2pFNz8TBG48oaLRGu9ROapQhQUr35aKeAT8pT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Gf1qO8SbKZX-9QYOa9BK1EhvEdeuK91RjHYnSWWVKqDPthop1WnggKMZnfhMhs5E_rcwysm6N4jouyr1kCsK-nAIuPTt6iK-o6P28gKh-CdK7X--vK2QkwiEykES4piumhxarJ2sReQlUXgy-tDVV9kgrODgtV_-yItjgGQTxHSy3mTGlQkqzSdKjYVQG3aLmCeNTPjWurGh2JfzOtaJsAQUFNP2pFNz8TBG48oaLRGu9ROapQhQUr35aKeAT8pT90-A&name=%E4%B8%80%E7%BE%A4%E5%A5%BD%E4%BA%8B%E4%B9%8B%E5%BE%92"
+      }
+    },
+    {
+      "rank": 16,
+      "player": "宋五皇的子弟兵二號",
+      "score": 1297,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "60混沌三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "混沌",
+          "三幻魔"
+        ],
+        "code": "IPxM-Na6Z8a2Uz41ta_sUl7fDjBlxUeZLYCZdeHNPErXPnpb5Fg1Bg5r0ErUSG8R16WWVKu55S0bhmHCbORP63RvEdhklxKp9qycNb7pJdUAu0n1sT1ZhgdQBYtrJ3kQPBOld4EzmLX2ey1iZSCNX6Y86XmmjkPDtZrimK6R0qnQjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eKgNu0XME8auK91OcV7qjGOxOUuvunVzDKzUNFohXeonNfUdH6pQhQUr35aKeAT8aGlwC",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPxM-Na6Z8a2Uz41ta_sUl7fDjBlxUeZLYCZdeHNPErXPnpb5Fg1Bg5r0ErUSG8R16WWVKu55S0bhmHCbORP63RvEdhklxKp9qycNb7pJdUAu0n1sT1ZhgdQBYtrJ3kQPBOld4EzmLX2ey1iZSCNX6Y86XmmjkPDtZrimK6R0qnQjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eKgNu0XME8auK91OcV7qjGOxOUuvunVzDKzUNFohXeonNfUdH6pQhQUr35aKeAT8aGlwC&name=%E5%AE%8B%E4%BA%94%E7%9A%87%E7%9A%84%E5%AD%90%E5%BC%9F%E5%85%B5%E4%BA%8C%E8%99%9F"
+      }
+    },
+    {
+      "rank": 17,
+      "player": "_Orochi_",
+      "score": 1295,
+      "month_games": 2,
+      "month_win_rate": 50.0,
       "deck": {
         "name": "三幻魔",
         "main_category": "三幻魔",
         "categories": [
           "三幻魔"
         ],
-        "code": "EvlM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXqCVqJOK91KjHYnECmn7VShCgqeAT7pT90_UNLgAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvlM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA_gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUoV5WVOd93i5gnjWzyTYpnxrXqCVqJOK91KjHYnECmn7VShCgqeAT7pT90_UNLgAA&name=%E8%BD%89%E7%94%9F"
+        "code": "E_hM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVkhrfdLSfWxNVmGB8CZzFz7PZaxMpBEr9MefiJCeSHh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GspQrysqc77vFQG3aLmCeNTPjWzRjsTiBTT9sYI3HmrMMDqlCFBU8An22DoXEA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_hM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVkhrfdLSfWxNVmGB8CZzFz7PZaxMpBEr9MefiJCeSHh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GspQrysqc77vFQG3aLmCeNTPjWzRjsTiBTT9sYI3HmrMMDqlCFBU8An22DoXEA&name=_Orochi_"
       }
     },
     {
-      "rank": 14,
-      "player": "料理鼠王",
-      "score": 1585,
-      "month_games": 176,
-      "month_win_rate": 71.02272727272727,
+      "rank": 18,
+      "player": "空白dcd",
+      "score": 1294,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -240,16 +308,16 @@
           "鹰身",
           "亚马逊"
         ],
-        "code": "FPfYEuCNgnSfrBOlAL5HF3aE_EBYJ0n-G8R2GxoLKtxXupJZZUrbORP93MMrNPpN1DQT3j3BOlW7aoRNsE6VdiZSCLuRmdNgnSwktta0tOxa-cE6UwhqkJ9fef7rZO9IFO6whq6jvBYe9Qi3SNBFN-NZaL35F3BOlVL6yPaXME8bmOA73UGDmrQStRLBOldqeAT85T90_UNLgEA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPfYEuCNgnSfrBOlAL5HF3aE_EBYJ0n-G8R2GxoLKtxXupJZZUrbORP93MMrNPpN1DQT3j3BOlW7aoRNsE6VdiZSCLuRmdNgnSwktta0tOxa-cE6UwhqkJ9fef7rZO9IFO6whq6jvBYe9Qi3SNBFN-NZaL35F3BOlVL6yPaXME8bmOA73UGDmrQStRLBOldqeAT85T90_UNLgEA&name=%E6%96%99%E7%90%86%E9%BC%A0%E7%8E%8B"
+        "code": "FulM-NbKZ8a2tgS4I2CdJ-sE6UBqDBzVfI4vDQn4gPBOk_w3iOxYx2JyxjsTpLLKlTZyJ_u5hlZp9JumcE6VbtqhE2wTpV2JlII65GZ1eCdLCS21rTYJ0phY9qArYcr5ENUhPr7z_dQhvxMw96hFNH19S-XvX0341lr6yPdV_lfYt_ruyQVxVrgnSfZxXupwKaft8E6V2qUIUFTwCflKfun2hpcAgA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FulM-NbKZ8a2tgS4I2CdJ-sE6UBqDBzVfI4vDQn4gPBOk_w3iOxYx2JyxjsTpLLKlTZyJ_u5hlZp9JumcE6VbtqhE2wTpV2JlII65GZ1eCdLCS21rTYJ0phY9qArYcr5ENUhPr7z_dQhvxMw96hFNH19S-XvX0341lr6yPdV_lfYt_ruyQVxVrgnSfZxXupwKaft8E6V2qUIUFTwCflKfun2hpcAgA&name=%E7%A9%BA%E7%99%BDdcd"
       }
     },
     {
-      "rank": 15,
+      "rank": 19,
       "player": "灵sama",
-      "score": 1585,
-      "month_games": 155,
-      "month_win_rate": 70.3225806451613,
+      "score": 1292,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -263,11 +331,11 @@
       }
     },
     {
-      "rank": 16,
+      "rank": 20,
       "player": "星尘编年史、",
-      "score": 1584,
-      "month_games": 111,
-      "month_win_rate": 75.67567567567568,
+      "score": 1292,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60罪宝混沌太阳神",
         "main_category": "太阳神",
@@ -281,11 +349,11 @@
       }
     },
     {
-      "rank": 17,
+      "rank": 21,
       "player": "落下的秋叶",
-      "score": 1570,
-      "month_games": 69,
-      "month_win_rate": 75.3623188405797,
+      "score": 1291,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60黑魔导混沌魔女术",
         "main_category": "魔女术",
@@ -294,308 +362,35 @@
           "混沌",
           "魔女术"
         ],
-        "code": "IPTM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOaw3iOvSyypUw2lsBDpqeK9waOu55S0NnIn-7mGVmwyS4pU-1ZWXVALpKR0-7c7uRkAWLahqLedKoB4kc3meeMgPAsneRA8E6V3ntrR7EykEaXmmjlIIjVrimK6RJRFq065ohhXKHTKxA3WkKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs10ErUSBTT9td6ic0r35aA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPTM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOaw3iOvSyypUw2lsBDpqeK9waOu55S0NnIn-7mGVmwyS4pU-1ZWXVALpKR0-7c7uRkAWLahqLedKoB4kc3meeMgPAsneRA8E6V3ntrR7EykEaXmmjlIIjVrimK6RJRFq065ohhXKHTKxA3WkKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs10ErUSBTT9td6ic0r35aA&name=%E8%90%BD%E4%B8%8B%E7%9A%84%E7%A7%8B%E5%8F%B6"
-      }
-    },
-    {
-      "rank": 18,
-      "player": "_Orochi_",
-      "score": 1567,
-      "month_games": 122,
-      "month_win_rate": 68.85245901639344,
-      "deck": {
-        "name": "三幻魔",
-        "main_category": "三幻魔",
-        "categories": [
-          "三幻魔"
-        ],
-        "code": "E_pM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVkhrfdLSfWxNVmGB_BOld4EzmLn2ey1iZSCJX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKh-GqlN-NZShXlZU533eKgNu0TPjWzFxUeacV7qVGOxOIFNP2xgjceaswwOqUIUFTwCfbYOhcQ",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_pM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVkhrfdLSfWxNVmGB_BOld4EzmLn2ey1iZSCJX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKh-GqlN-NZShXlZU533eKgNu0TPjWzFxUeacV7qVGOxOIFNP2xgjceaswwOqUIUFTwCfbYOhcQ&name=_Orochi_"
-      }
-    },
-    {
-      "rank": 19,
-      "player": "第一枪，相思！",
-      "score": 1564,
-      "month_games": 168,
-      "month_win_rate": 63.69047619047619,
-      "deck": {
-        "name": "60黑魔导城之内混沌",
-        "main_category": "混沌",
-        "categories": [
-          "黑魔导",
-          "城之内",
-          "混沌"
-        ],
-        "code": "JOlM-Na6XFR5e8OaedR3iUi3yLApEVuHCU96tJ5KqlfggQygwc16CVqJDeI69cV7qbGOxOEssqVdzylobORP63RvEdhklxSp9qykXZV65dUAukAWLagvwLdKoB4iV9DeI5vM86ZfMl07eojSRSxxk7yIFgnSu1aEeEL4aBuQT4qil5po5IOL06kERqmiPSpN-fipXFMV1YJ0pxp1zRDKxA3U0fX1ITDCjTfjWWo7koRfWR7Sv8r64z41rxcVHlX8zrXIK4q1UGDmsCmn7a71E5qlCFBpT90-",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=JOlM-Na6XFR5e8OaedR3iUi3yLApEVuHCU96tJ5KqlfggQygwc16CVqJDeI69cV7qbGOxOEssqVdzylobORP63RvEdhklxSp9qykXZV65dUAukAWLagvwLdKoB4iV9DeI5vM86ZfMl07eojSRSxxk7yIFgnSu1aEeEL4aBuQT4qil5po5IOL06kERqmiPSpN-fipXFMV1YJ0pxp1zRDKxA3U0fX1ITDCjTfjWWo7koRfWR7Sv8r64z41rxcVHlX8zrXIK4q1UGDmsCmn7a71E5qlCFBpT90-&name=%E7%AC%AC%E4%B8%80%E6%9E%AA%EF%BC%8C%E7%9B%B8%E6%80%9D%EF%BC%81"
-      }
-    },
-    {
-      "rank": 20,
-      "player": "祈祈巧",
-      "score": 1560,
-      "month_games": 250,
-      "month_win_rate": 66.0,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FOjYEuCNgnSfrBOlAagwc1aE_EB4J0n-G8R2M4r3VEssqVtnIn9rmGVmn0m6ZwTpVsc3medtUIm2CdKucE6V3iZSCKuRmdPgnSwktta0tOuaIsE6Uw2CQtdlYgbqGqQn195_uoyXn8bsp10hz4Kpjwveqb8ay19ZHtq_yvrjPjWz0ErUSjHYnUCmn7VShCgrgxBRU8An5yn7p8A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOjYEuCNgnSfrBOlAagwc1aE_EB4J0n-G8R2M4r3VEssqVtnIn9rmGVmn0m6ZwTpVsc3medtUIm2CdKucE6V3iZSCKuRmdPgnSwktta0tOuaIsE6Uw2CQtdlYgbqGqQn195_uoyXn8bsp10hz4Kpjwveqb8ay19ZHtq_yvrjPjWz0ErUSjHYnUCmn7VShCgrgxBRU8An5yn7p8A&name=%E7%A5%88%E7%A5%88%E5%B7%A7"
-      }
-    },
-    {
-      "rank": 21,
-      "player": "羽焰",
-      "score": 1560,
-      "month_games": 150,
-      "month_win_rate": 70.0,
-      "deck": {
-        "name": "雷盟",
-        "main_category": "雷盟",
-        "categories": [
-          "雷盟"
-        ],
-        "code": "Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A&name=%E7%BE%BD%E7%84%B0"
+        "code": "IPPM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOaw3iOvSyypUw2lsBDpqeK9waOu55S0NnIn-7mGVmwyS4pU-1ZWXVALpKR0-7c7uRkAWLahqLedKoB4kc3meeMgPAsneRA8E6V3ntrR7EykESXmmjlIIjVrimK6RJRFq065ohhXKHTKxA3WkKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs10ErUSBTT9td6icwA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPPM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOaw3iOvSyypUw2lsBDpqeK9waOu55S0NnIn-7mGVmwyS4pU-1ZWXVALpKR0-7c7uRkAWLahqLedKoB4kc3meeMgPAsneRA8E6V3ntrR7EykESXmmjlIIjVrimK6RJRFq065ohhXKHTKxA3WkKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs10ErUSBTT9td6icwA&name=%E8%90%BD%E4%B8%8B%E7%9A%84%E7%A7%8B%E5%8F%B6"
       }
     },
     {
       "rank": 22,
-      "player": "血魔者",
-      "score": 1558,
-      "month_games": 200,
-      "month_win_rate": 65.0,
+      "player": "邓刀仔会飞",
+      "score": 1287,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
+        "name": "60巨大战舰水晶机巧地机FTK",
+        "main_category": "FTK",
         "categories": [
-          "鹰身",
-          "亚马逊"
+          "巨大战舰",
+          "水晶机巧",
+          "地机",
+          "FTK"
         ],
-        "code": "FejYEuCNgnSfrBOlAagwc1XyOLw0J-IDwTpP8N4jsFxXuqJZZUrbORP9XMMrJPpN07gnSrY5vM87aoRNsE6Vc4J0rvEykEdcjM6fBOlhJba1padc0RYJ0phsEha7KxA3UNUhPr7z_dYe9QijJefxDnwVTHhe9U341lOCdKqX1ke1GfGtroJWomCmn7VDRaIqlCFBXBiCip4BPzlP3T4",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FejYEuCNgnSfrBOlAagwc1XyOLw0J-IDwTpP8N4jsFxXuqJZZUrbORP9XMMrJPpN07gnSrY5vM87aoRNsE6Vc4J0rvEykEdcjM6fBOlhJba1padc0RYJ0phsEha7KxA3UNUhPr7z_dYe9QijJefxDnwVTHhe9U341lOCdKqX1ke1GfGtroJWomCmn7VDRaIqlCFBXBiCip4BPzlP3T4&name=%E8%A1%80%E9%AD%94%E8%80%85"
+        "code": "ItZTy-Msr5qbUaB-H81YH9gnEvwqwa-ZFDoMjczuD8GjO9INDf4jFVq6tMNnJqYQPipdSmYjgfzLohVd1Bg5qlk0lrnyf0eEIk24bxHXt7dHwSyypU2cif1FTEXciEmKNkrKzs2qnFjA047xEhPHCV1vWeFzPahvMyMib-ZVsMrKvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjqmfGteBTT9rd6ic0uWPhSUE4PhMpBEA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=ItZTy-Msr5qbUaB-H81YH9gnEvwqwa-ZFDoMjczuD8GjO9INDf4jFVq6tMNnJqYQPipdSmYjgfzLohVd1Bg5qlk0lrnyf0eEIk24bxHXt7dHwSyypU2cif1FTEXciEmKNkrKzs2qnFjA047xEhPHCV1vWeFzPahvMyMib-ZVsMrKvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjqmfGteBTT9rd6ic0uWPhSUE4PhMpBEA&name=%E9%82%93%E5%88%80%E4%BB%94%E4%BC%9A%E9%A3%9E"
       }
     },
     {
       "rank": 23,
-      "player": "不要01要41",
-      "score": 1558,
-      "month_games": 191,
-      "month_win_rate": 66.49214659685863,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "E_aM-NbWwJcEbBOk_WCdKAaE_EB4J0n-G8R164r3U2MdicJZZUqbORP93MMrNwTpVu2qETbBOlXeCdK7xMpBH3IzOrwTpYSW2taWnYtfOCdKYaQa6ChqkJ9fef7rZO9IEZLz-N2U67QVzVIm_GstF78i7gnSql9ZHtq_yvr1Bg5rOK91OBTT9qngE--U_dP1DS4B",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_aM-NbWwJcEbBOk_WCdKAaE_EB4J0n-G8R164r3U2MdicJZZUqbORP93MMrNwTpVu2qETbBOlXeCdK7xMpBH3IzOrwTpYSW2taWnYtfOCdKYaQa6ChqkJ9fef7rZO9IEZLz-N2U67QVzVIm_GstF78i7gnSql9ZHtq_yvr1Bg5rOK91OBTT9qngE--U_dP1DS4B&name=%E4%B8%8D%E8%A6%8101%E8%A6%8141"
-      }
-    },
-    {
-      "rank": 24,
-      "player": "空白dcd",
-      "score": 1556,
-      "month_games": 161,
-      "month_win_rate": 65.83850931677019,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FudM-NbKZ8a2tgS4I2CdJ-sE6UBqDBzVfI4vDQn4gPBOk_w3iOxYx2JyxjsTpLLKlTZyJ_u5hlZp9JumcE6VbtqhE2wTpV2JlII65GZ1eCdLCS21rTYJ0phY9qArYcr5ENUhPr7z_dQhvxMw96hFNH19S-XvX0341lr6yPdV_lfYt_ruxwTpPsCmn7fBOldqlCFBU8An5Sn7p9oaXAI",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FudM-NbKZ8a2tgS4I2CdJ-sE6UBqDBzVfI4vDQn4gPBOk_w3iOxYx2JyxjsTpLLKlTZyJ_u5hlZp9JumcE6VbtqhE2wTpV2JlII65GZ1eCdLCS21rTYJ0phY9qArYcr5ENUhPr7z_dQhvxMw96hFNH19S-XvX0341lr6yPdV_lfYt_ruxwTpPsCmn7fBOldqlCFBU8An5Sn7p9oaXAI&name=%E7%A9%BA%E7%99%BDdcd"
-      }
-    },
-    {
-      "rank": 25,
-      "player": "邓刀仔会飞",
-      "score": 1548,
-      "month_games": 359,
-      "month_win_rate": 61.559888579387184,
-      "deck": {
-        "name": "60巨大战舰水晶机巧地机FTK",
-        "main_category": "FTK",
-        "categories": [
-          "巨大战舰",
-          "水晶机巧",
-          "地机",
-          "FTK"
-        ],
-        "code": "I9dTy-Msr5qbUaB-H81YH9VYNfM0FrFtFDoMjczuD2FsiZINDf4jFVq6tMNnJUupTMRwP5l0Qqu6gwc1SyaS1z5P6PCESbcN4jr29uj4JZZUqbORP6ipiLuRCTFGyVlZ2bVTixgacdX1HR_4J0rvCV1vWeFzPahvMydfLUWZE38yzoCItWwysq_Dx5WwKV4qSTxi2yMKul46IpDnwVSVYnxUAR6dIoPF8S0vGop85HWM-Na8Cmn7a71E5xcsfC0oJwfiZSCJK9-WgA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I9dTy-Msr5qbUaB-H81YH9VYNfM0FrFtFDoMjczuD2FsiZINDf4jFVq6tMNnJUupTMRwP5l0Qqu6gwc1SyaS1z5P6PCESbcN4jr29uj4JZZUqbORP6ipiLuRCTFGyVlZ2bVTixgacdX1HR_4J0rvCV1vWeFzPahvMydfLUWZE38yzoCItWwysq_Dx5WwKV4qSTxi2yMKul46IpDnwVSVYnxUAR6dIoPF8S0vGop85HWM-Na8Cmn7a71E5xcsfC0oJwfiZSCJK9-WgA&name=%E9%82%93%E5%88%80%E4%BB%94%E4%BC%9A%E9%A3%9E"
-      }
-    },
-    {
-      "rank": 26,
-      "player": "玛卡巴卡不卡手",
-      "score": 1535,
-      "month_games": 177,
-      "month_win_rate": 63.84180790960452,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FOrYEuCNgnSfnBOlAL5HF3aE_EB4J0n-G8R2M4r3U2MdidJZZUrbORP73MMrJPpN1DgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa-sE6UwnwXntDVIT6-8_3Wyd6QMPeoRbpGgim_GspF78i7gnSql9ZHtq_yvrV2HhkmfGtfUGDmrGOxOmNiCzqUEQegU0_aqUIUFTwCfnKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOrYEuCNgnSfnBOlAL5HF3aE_EB4J0n-G8R2M4r3U2MdidJZZUrbORP73MMrJPpN1DgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa-sE6UwnwXntDVIT6-8_3Wyd6QMPeoRbpGgim_GspF78i7gnSql9ZHtq_yvrV2HhkmfGtfUGDmrGOxOmNiCzqUEQegU0_aqUIUFTwCfnKfunw&name=%E7%8E%9B%E5%8D%A1%E5%B7%B4%E5%8D%A1%E4%B8%8D%E5%8D%A1%E6%89%8B"
-      }
-    },
-    {
-      "rank": 27,
-      "player": "嘟噜大铺",
-      "score": 1533,
-      "month_games": 99,
-      "month_win_rate": 73.73737373737374,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "E-iM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R184r3UqMdicJZZUqbORP73MMrJPpN1DgnSrdtUIm2CdKuxMpBF3IzOrwTpYSW2tabBOlMIapCfX3n-62TvSBh71CKMl5_G7KddseF71bpGgim_GspwTpVS-sj21f5X1pnxrXkFcVbGOA73UGDmsCmn7VShCgqeAT75T90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E-iM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R184r3UqMdicJZZUqbORP73MMrJPpN1DgnSrdtUIm2CdKuxMpBF3IzOrwTpYSW2tabBOlMIapCfX3n-62TvSBh71CKMl5_G7KddseF71bpGgim_GspwTpVS-sj21f5X1pnxrXkFcVbGOA73UGDmsCmn7VShCgqeAT75T90-A&name=%E5%98%9F%E5%99%9C%E5%A4%A7%E9%93%BA"
-      }
-    },
-    {
-      "rank": 28,
-      "player": "洛花依人",
-      "score": 1527,
-      "month_games": 140,
-      "month_win_rate": 68.57142857142857,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FNlM-NbWwJcEXBOk-2CdJ-sE6UBqDBzVoT8QHgnSf4bxHYsY7E6SyypW2cif1wTpVu2qETWleqtWCdKu8E6V3iZSCPuRmdPgnSwotta02CdKYX7mzEmkWidhrpBiGqQn195_upo-vqTfjWU3I6h9wTpVS-sj2lf5X2MsEbajHAd7App-3u9ROclBOEFShCgrgxBRU8An5Sn7p8A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FNlM-NbWwJcEXBOk-2CdJ-sE6UBqDBzVoT8QHgnSf4bxHYsY7E6SyypW2cif1wTpVu2qETWleqtWCdKu8E6V3iZSCPuRmdPgnSwotta02CdKYX7mzEmkWidhrpBiGqQn195_upo-vqTfjWU3I6h9wTpVS-sj2lf5X2MsEbajHAd7App-3u9ROclBOEFShCgrgxBRU8An5Sn7p8A&name=%E6%B4%9B%E8%8A%B1%E4%BE%9D%E4%BA%BA"
-      }
-    },
-    {
-      "rank": 29,
-      "player": "围绕圣剑的王后丶安洁莉卡",
-      "score": 1521,
-      "month_games": 167,
-      "month_win_rate": 68.8622754491018,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "E_rYEuCNgnSfrBOlAL5HF3aE_EB4J0n-G8R2CxoLKZxXupJZZUqbORP73MMrJwTpVu2qETbBOlXeCdK7xMpBF3IzOnwTpYSW2taWnYteuCdKYaQa6ChqkJ9fef7rZO9IGHvUIr5NzPTfjWUi9-RdwTpVS-sj2lf5X1rmCeNTPjWumOA73UGDmq4r3UkFNP2xgjceaCe8eqUIUFTwCffKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_rYEuCNgnSfrBOlAL5HF3aE_EB4J0n-G8R2CxoLKZxXupJZZUqbORP73MMrJwTpVu2qETbBOlXeCdK7xMpBF3IzOnwTpYSW2taWnYteuCdKYaQa6ChqkJ9fef7rZO9IGHvUIr5NzPTfjWUi9-RdwTpVS-sj2lf5X1rmCeNTPjWumOA73UGDmq4r3UkFNP2xgjceaCe8eqUIUFTwCffKfunw&name=%E5%9B%B4%E7%BB%95%E5%9C%A3%E5%89%91%E7%9A%84%E7%8E%8B%E5%90%8E%E4%B8%B6%E5%AE%89%E6%B4%81%E8%8E%89%E5%8D%A1"
-      }
-    },
-    {
-      "rank": 30,
-      "player": "ire",
-      "score": 1519,
-      "month_games": 187,
-      "month_win_rate": 63.63636363636363,
-      "deck": {
-        "name": "鹰身城之内亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "城之内",
-          "亚马逊"
-        ],
-        "code": "F9KYEuCMEp71WTyVVWCdJ-cE6UBqDBzVoT8QHgnSf4bxHXpZZUqbORP6n0m6hwTpVqC_At9MvmS7aoRNZIpY44J0q6wTpXeJlII18NA3VyMzq8E6WFEHF6ewTpTjTsWvnBOlMNINdBQ1SE-gI3ZZfef7rZO9IEIb8TJvxrLRe_IuvrI9voJWold6icw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F9KYEuCMEp71WTyVVWCdJ-cE6UBqDBzVoT8QHgnSf4bxHXpZZUqbORP6n0m6hwTpVqC_At9MvmS7aoRNZIpY44J0q6wTpXeJlII18NA3VyMzq8E6WFEHF6ewTpTjTsWvnBOlMNINdBQ1SE-gI3ZZfef7rZO9IEIb8TJvxrLRe_IuvrI9voJWold6icw&name=ire"
-      }
-    },
-    {
-      "rank": 31,
-      "player": "灼热的记忆",
-      "score": 1518,
-      "month_games": 147,
-      "month_win_rate": 65.98639455782313,
-      "deck": {
-        "name": "60巨大战舰水晶机巧地机FTK",
-        "main_category": "FTK",
-        "categories": [
-          "巨大战舰",
-          "水晶机巧",
-          "地机",
-          "FTK"
-        ],
-        "code": "ItVTy-Mqr5qbUaB-H01YH9y4qPMhOJfhVg18yKHQZG5ncH4NGd6YWyJmg0N_iMVWrqpdSmUjgfzLohVd1Bg5r0ErURLJpLXPk_o8IRJtw3iOwb26PglllSps5E_qKmIu9krKzs2qnFjA0474J0rvCV1vWeFzPevlqLsib-ZZ0BEWvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjrlxmCvpi5YO4r3UsFNP26sMwVA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=ItVTy-Mqr5qbUaB-H01YH9y4qPMhOJfhVg18yKHQZG5ncH4NGd6YWyJmg0N_iMVWrqpdSmUjgfzLohVd1Bg5r0ErURLJpLXPk_o8IRJtw3iOwb26PglllSps5E_qKmIu9krKzs2qnFjA0474J0rvCV1vWeFzPevlqLsib-ZZ0BEWvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjrlxmCvpi5YO4r3UsFNP26sMwVA&name=%E7%81%BC%E7%83%AD%E7%9A%84%E8%AE%B0%E5%BF%86"
-      }
-    },
-    {
-      "rank": 32,
-      "player": "真银河眼究极龙",
-      "score": 1517,
-      "month_games": 95,
-      "month_win_rate": 69.47368421052632,
-      "deck": {
-        "name": "城之内",
-        "main_category": "城之内",
-        "categories": [
-          "城之内"
-        ],
-        "code": "FZhXYeGWZ8a18JT3q8nkqqZI3ulYJ0omUGDmq-RxeIbxHXzivdTYx2J0pQRB5LLKlTZyJ_e5hlZy71E5wX4Fvpl8yWkilji-Ggbq5GZ1ZBxem8E6U42LqutB8BBiCuapE341lb6yPbVAbdouYJ41TNHB0Y4DvVQYOa0bEFngU0_bqwzBVfUdIEJlIIw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FZhXYeGWZ8a18JT3q8nkqqZI3ulYJ0omUGDmq-RxeIbxHXzivdTYx2J0pQRB5LLKlTZyJ_e5hlZy71E5wX4Fvpl8yWkilji-Ggbq5GZ1ZBxem8E6U42LqutB8BBiCuapE341lb6yPbVAbdouYJ41TNHB0Y4DvVQYOa0bEFngU0_bqwzBVfUdIEJlIIw&name=%E7%9C%9F%E9%93%B6%E6%B2%B3%E7%9C%BC%E7%A9%B6%E6%9E%81%E9%BE%99"
-      }
-    },
-    {
-      "rank": 33,
-      "player": "机械帝",
-      "score": 1514,
-      "month_games": 154,
-      "month_win_rate": 62.33766233766234,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FORM-NbWwJcEbBOk_OCdKA3yOLw0J-IDwTpP8N4jr5xXuppZZUqbORP93MMrNPpN1DgnSrdtUIm2CdKu8E6V3CZSCOuRmdXgnSwktta02CdKYbBIWumkWidsXVdaMl5_G7Kddoc-CqY8L3qhMMKNN-NZa5KIHV9ZHtK_yvslBg5qqUIUFTwCfnKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FORM-NbWwJcEbBOk_OCdKA3yOLw0J-IDwTpP8N4jr5xXuppZZUqbORP93MMrNPpN1DgnSrdtUIm2CdKu8E6V3CZSCOuRmdXgnSwktta02CdKYbBIWumkWidsXVdaMl5_G7Kddoc-CqY8L3qhMMKNN-NZa5KIHV9ZHtK_yvslBg5qqUIUFTwCfnKfunw&name=%E6%9C%BA%E6%A2%B0%E5%B8%9D"
-      }
-    },
-    {
-      "rank": 34,
-      "player": "我想吃火锅",
-      "score": 1513,
-      "month_games": 69,
-      "month_win_rate": 72.46376811594203,
-      "deck": {
-        "name": "混沌三幻魔",
-        "main_category": "三幻魔",
-        "categories": [
-          "混沌",
-          "三幻魔"
-        ],
-        "code": "G_uM-NbOv7FJe3w4wZcVHmS2AmW3hzTxK1z56W-RYNQYOaw3iOwSyypV3PKWjcMw4TZyJ_u5hlZt0bxHYZJcUqfasrSfWxPVmGB1AFi22CdK7wJnMWvs9lrEykEav0x50vNNHIeHazXFMV0jpVOhhrpBiMl5_G7Kddoc-CqQmeaEqwXRVNH19S3WQBU341lKFeVlTnfd42eSbHoJWoi4r3U2MdicwKaftSKbn4pQThBUoQoKV78tFNcrtqeAT8qGlwCA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_uM-NbOv7FJe3w4wZcVHmS2AmW3hzTxK1z56W-RYNQYOaw3iOwSyypV3PKWjcMw4TZyJ_u5hlZt0bxHYZJcUqfasrSfWxPVmGB1AFi22CdK7wJnMWvs9lrEykEav0x50vNNHIeHazXFMV0jpVOhhrpBiMl5_G7Kddoc-CqQmeaEqwXRVNH19S3WQBU341lKFeVlTnfd42eSbHoJWoi4r3U2MdicwKaftSKbn4pQThBUoQoKV78tFNcrtqeAT8qGlwCA&name=%E6%88%91%E6%83%B3%E5%90%83%E7%81%AB%E9%94%85"
-      }
-    },
-    {
-      "rank": 35,
       "player": "Alchemilla",
-      "score": 1513,
-      "month_games": 181,
-      "month_win_rate": 65.19337016574586,
+      "score": 1284,
+      "month_games": 14,
+      "month_win_rate": 57.142857142857146,
       "deck": {
         "name": "黑魔导混沌",
         "main_category": "混沌",
@@ -608,11 +403,288 @@
       }
     },
     {
+      "rank": 24,
+      "player": "祈祈巧",
+      "score": 1280,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FOjYEuCNgnSfrBOlAagwc1aE_EB4J0n-G8R2M4r3VEssqVtnIn9rmGVmn0m6ZwTpVsc3medtUIm2CdKucE6V3iZSCKuRmdPgnSwktta0tOuaIsE6Uw2CQtdlYgbqGqQn195_uoyXn8bsp10hz4Kpjwveqb8ay19ZHtq_yvrjPjWz0ErUSjHYnUCmn7VShCgrgxBRU8An5yn7p8A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOjYEuCNgnSfrBOlAagwc1aE_EB4J0n-G8R2M4r3VEssqVtnIn9rmGVmn0m6ZwTpVsc3medtUIm2CdKucE6V3iZSCKuRmdPgnSwktta0tOuaIsE6Uw2CQtdlYgbqGqQn195_uoyXn8bsp10hz4Kpjwveqb8ay19ZHtq_yvrjPjWz0ErUSjHYnUCmn7VShCgrgxBRU8An5yn7p8A&name=%E7%A5%88%E7%A5%88%E5%B7%A7"
+      }
+    },
+    {
+      "rank": 25,
+      "player": "羽焰",
+      "score": 1280,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "雷盟",
+        "main_category": "雷盟",
+        "categories": [
+          "雷盟"
+        ],
+        "code": "Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=Frjox-Fy_oZN4rs4yr5HF33Bf-VDeI7DoPvkSWWVKkWsG3tnIn9TsF_HIhJiiXeonDQT3j2rMMDxzeZ53oqTEgGnOHR9IL9cjM6Us314bklNLpI63UjpVOjp1zRDKxA3axdV1oyXn8bsp103SNBFPu75i5gnjWzyTYxnxrXqCVqJOK91KjHYnGJlIIm5GZ0qeAT8pT90-A&name=%E7%BE%BD%E7%84%B0"
+      }
+    },
+    {
+      "rank": 26,
+      "player": "wwt111",
+      "score": 1280,
+      "month_games": 9,
+      "month_win_rate": 77.77777777777777,
+      "deck": {
+        "name": "黑魔导罪宝混沌归光",
+        "main_category": "归光",
+        "categories": [
+          "黑魔导",
+          "罪宝",
+          "混沌",
+          "归光"
+        ],
+        "code": "IPhSmK6Ssz0v1dh4ZZcVHmbw5p4xOwgRidhAqW-RYNQYOatCY_WQ2DDDDeI69SgiDyWWVKu55S0NnIn9bo3iPrOno9hklxSp9qykXZV6olPX34ncR82nOpRQBYtqVQDxNO3qJM0Zjqn6C6QrCFZWTP5JaXmmjlIIjVrimK6QTHF2xf31pWH5nSMl5_EOfBVJo-vqQmGFGq7Jv9D8NVKb8aylHclCL6yPbV_lfWlgeISBTT9rQT3j271E5yUE4PZO8iAqUIUFcGIKIA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPhSmK6Ssz0v1dh4ZZcVHmbw5p4xOwgRidhAqW-RYNQYOatCY_WQ2DDDDeI69SgiDyWWVKu55S0NnIn9bo3iPrOno9hklxSp9qykXZV6olPX34ncR82nOpRQBYtqVQDxNO3qJM0Zjqn6C6QrCFZWTP5JaXmmjlIIjVrimK6QTHF2xf31pWH5nSMl5_EOfBVJo-vqQmGFGq7Jv9D8NVKb8aylHclCL6yPbV_lfWlgeISBTT9rQT3j271E5yUE4PZO8iAqUIUFcGIKIA&name=wwt111"
+      }
+    },
+    {
+      "rank": 27,
+      "player": "1261367861",
+      "score": 1279,
+      "month_games": 3,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "烙印阿不思星辰",
+        "main_category": "星辰",
+        "categories": [
+          "烙印",
+          "阿不思",
+          "星辰"
+        ],
+        "code": "GONM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGs0toWa2LpHagwc1aCVqIhwi_uG8R2FGOxOUssqVVzDKzQu8f0nwpd5VJ2Qcc3meeIkJ4oUuGqYVifuzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4NOuaIZgfMuhM7MRlYgbqb8ayoz41ssY7E5QU0_aA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GONM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGs0toWa2LpHagwc1aCVqIhwi_uG8R2FGOxOUssqVVzDKzQu8f0nwpd5VJ2Qcc3meeIkJ4oUuGqYVifuzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4NOuaIZgfMuhM7MRlYgbqb8ayoz41ssY7E5QU0_aA&name=1261367861"
+      }
+    },
+    {
+      "rank": 28,
+      "player": "不要01要41",
+      "score": 1279,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "E_aM-NbWwJcEZVGpSRBPM4aE_EBw1dC-G8R164r3U2MdicJZZUqbORP93MMrNKcVQU2oRvdtUIm8RITxwmmqViZSCPuRmdSW2taWnYtfNX2nRaQa6ChqkJ9fef7rZO9IEZLz-N2U67QVzVIm_GstF78i6U_eyl9ZHtq_yvr1Bg5rOK91OBTT9qngE--U_dP1DS4B",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_aM-NbWwJcEZVGpSRBPM4aE_EBw1dC-G8R164r3U2MdicJZZUqbORP93MMrNKcVQU2oRvdtUIm8RITxwmmqViZSCPuRmdSW2taWnYtfNX2nRaQa6ChqkJ9fef7rZO9IEZLz-N2U67QVzVIm_GstF78i6U_eyl9ZHtq_yvr1Bg5rOK91OBTT9qngE--U_dP1DS4B&name=%E4%B8%8D%E8%A6%8101%E8%A6%8141"
+      }
+    },
+    {
+      "rank": 29,
+      "player": "黑暗之星",
+      "score": 1278,
+      "month_games": 8,
+      "month_win_rate": 75.0,
+      "deck": {
+        "name": "城之内混沌",
+        "main_category": "混沌",
+        "categories": [
+          "城之内",
+          "混沌"
+        ],
+        "code": "GdmM-Na_eHNPEt8iwYSnvVpPJVVA9qMrUGDmvQStRIbxHYLGgspnFe6kxjsThLLKlXc8paG5hlZMMkuKVPtWSoAsW2BfgW6lBOENMvmS0kUscZO8iAvhoG5LzTRyQcXp2rYPZpnctWYVplrGRe1JFnEJC0OJfl-5sxLmp-ZSuVkenaxF5ii0-1Yz60VM0cHMY7E41YZgrJQThCW80rypQhQVPAJ-Up-6fqGlwAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GdmM-Na_eHNPEt8iwYSnvVpPJVVA9qMrUGDmvQStRIbxHYLGgspnFe6kxjsThLLKlXc8paG5hlZMMkuKVPtWSoAsW2BfgW6lBOENMvmS0kUscZO8iAvhoG5LzTRyQcXp2rYPZpnctWYVplrGRe1JFnEJC0OJfl-5sxLmp-ZSuVkenaxF5ii0-1Yz60VM0cHMY7E41YZgrJQThCW80rypQhQVPAJ-Up-6fqGlwAA&name=%E9%BB%91%E6%9A%97%E4%B9%8B%E6%98%9F"
+      }
+    },
+    {
+      "rank": 30,
+      "player": "bst大师",
+      "score": 1275,
+      "month_games": 7,
+      "month_win_rate": 71.42857142857143,
+      "deck": {
+        "name": "三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "三幻魔"
+        ],
+        "code": "EvuM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oirBdFU0fX1LdZAFTfjWWoV5WVOd93ioDbtGzyTY1BK1EqYuWDOK91JcV7qbGOxOGMdicoKaftTBG48qUIUFTwCflKfunw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=EvuM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R16WWVKtwzDhNnIn97mGVlpPrYnqzDA9gnSu8CZzFz7PZaxMpBEr9MedDw7WSOlU6GGukGIyXn8bsp10hz4KpCZ5oirBdFU0fX1LdZAFTfjWWoV5WVOd93ioDbtGzyTY1BK1EqYuWDOK91JcV7qbGOxOGMdicoKaftTBG48qUIUFTwCflKfunw&name=bst%E5%A4%A7%E5%B8%88"
+      }
+    },
+    {
+      "rank": 31,
+      "player": "YLD宇峰",
+      "score": 1274,
+      "month_games": null,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FOiM-Na8wJcEUg2cRSqNSkyCeZxqDBzVoT8QHDV0L4bxHYTivdSSyypU0e88Js5E_qU4qgo5vM8zahG921QibhNNUrEykEW_LZf0tta0tOuaIqvtOise1AVlYgbrYcr5E-C89oapCfX3n-6hDfiZNH19S-XvX0341lK_yvrTPjWv0ErUTuYZWUCmn7VShCgpXvy0pT90_UNLgAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOiM-Na8wJcEUg2cRSqNSkyCeZxqDBzVoT8QHDV0L4bxHYTivdSSyypU0e88Js5E_qU4qgo5vM8zahG921QibhNNUrEykEW_LZf0tta0tOuaIqvtOise1AVlYgbrYcr5E-C89oapCfX3n-6hDfiZNH19S-XvX0341lK_yvrTPjWv0ErUTuYZWUCmn7VShCgpXvy0pT90_UNLgAA&name=YLD%E5%AE%87%E5%B3%B0"
+      }
+    },
+    {
+      "rank": 32,
+      "player": "嘟噜大铺",
+      "score": 1273,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "E-eM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R184r3UqMdicJZZUqbORP73MMrJPpN1DgnSrdtUIm2CdKuxMpBF3IzOrwTpYSW2taWnXNEWCdKYZWIG6hqkJ9fef7rZO9IG7KddseF71bpGgim_GspwTpVS-sj21f5X1pnxrXkFcVbqDBzWObzPKpQhQVPAJ90p-6f",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E-eM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R184r3UqMdicJZZUqbORP73MMrJPpN1DgnSrdtUIm2CdKuxMpBF3IzOrwTpYSW2taWnXNEWCdKYZWIG6hqkJ9fef7rZO9IG7KddseF71bpGgim_GspwTpVS-sj21f5X1pnxrXkFcVbqDBzWObzPKpQhQVPAJ90p-6f&name=%E5%98%9F%E5%99%9C%E5%A4%A7%E9%93%BA"
+      }
+    },
+    {
+      "rank": 33,
+      "player": "玛卡巴卡不卡手",
+      "score": 1267,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FOrYEuCNgnSfnBOlAL5HF3aE_EB4J0n-G8R2M4r3U2MdidJZZUrbORP73MMrJPpN1DgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa-sE6UwnwXntDVIT6-8_3Wyd6QMPeoRbpGgim_GspF78i7gnSql9ZHtq_yvrV2HhkmfGtfUGDmrGOxOmNiCzqUEQegU0_aqUIUFTwCfnKfunw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOrYEuCNgnSfnBOlAL5HF3aE_EB4J0n-G8R2M4r3U2MdidJZZUrbORP73MMrJPpN1DgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa-sE6UwnwXntDVIT6-8_3Wyd6QMPeoRbpGgim_GspF78i7gnSql9ZHtq_yvrV2HhkmfGtfUGDmrGOxOmNiCzqUEQegU0_aqUIUFTwCfnKfunw&name=%E7%8E%9B%E5%8D%A1%E5%B7%B4%E5%8D%A1%E4%B8%8D%E5%8D%A1%E6%89%8B"
+      }
+    },
+    {
+      "rank": 34,
+      "player": "火渡凯",
+      "score": 1267,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FfdM-NbOwJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupsY7E5SyypU2cif5uYZWVcwys0wRuPOCdKt21Qib4J0q6wTpXeJlIIvBOlhJba1padi164J0phpBroKGqQn195_utk70gRkvP43ZTrpN-NZSL35F3BOlVL6yPaV_lfW3mTGmM-NbMgrirWMdicwKaftVKEKCp4BPzlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FfdM-NbOwJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupsY7E5SyypU2cif5uYZWVcwys0wRuPOCdKt21Qib4J0q6wTpXeJlIIvBOlhJba1padi164J0phpBroKGqQn195_utk70gRkvP43ZTrpN-NZSL35F3BOlVL6yPaV_lfW3mTGmM-NbMgrirWMdicwKaftVKEKCp4BPzlP3T4&name=%E7%81%AB%E6%B8%A1%E5%87%AF"
+      }
+    },
+    {
+      "rank": 35,
+      "player": "无佗",
+      "score": 1266,
+      "month_games": 1,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "G_JhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R164r3UqMdicJZZUqRKVOBC81QFs5E_rcwyskw8iXq57UrX1HR-o41XiewIdWJlIIkt9A8Jns3ZQqaok0OLVZY9qAqdrEXl8yYwojqWqTsYjiqnI75fh48qoV8Y1H3HBrmMmTQfAQYnlkNWLio8tQStRA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_JhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R164r3UqMdicJZZUqRKVOBC81QFs5E_rcwyskw8iXq57UrX1HR-o41XiewIdWJlIIkt9A8Jns3ZQqaok0OLVZY9qAqdrEXl8yYwojqWqTsYjiqnI75fh48qoV8Y1H3HBrmMmTQfAQYnlkNWLio8tQStRA&name=%E6%97%A0%E4%BD%97"
+      }
+    },
+    {
       "rank": 36,
+      "player": "lustttt",
+      "score": 1261,
+      "month_games": 1,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "GfdXYeGTDOTE9FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16lBEHkssqVYvNUBbORP73MMrJMPIl6ue1K-IkJ4qONV4XsCHViZSCJLfQPCFTVEmhxarJ2sReXzJjC0yZa5YTA3CdjEcVU5HfMFDBdVCvjG1r1mhD5Mbi5jJk0HwEGJ5ZDVTPjWuicpqdcV7qSCmn7Wd_hTKlCFBU8An2A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfdXYeGTDOTE9FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16lBEHkssqVYvNUBbORP73MMrJMPIl6ue1K-IkJ4qONV4XsCHViZSCJLfQPCFTVEmhxarJ2sReXzJjC0yZa5YTA3CdjEcVU5HfMFDBdVCvjG1r1mhD5Mbi5jJk0HwEGJ5ZDVTPjWuicpqdcV7qSCmn7Wd_hTKlCFBU8An2A&name=lustttt"
+      }
+    },
+    {
+      "rank": 37,
+      "player": "真银河眼究极龙",
+      "score": 1258,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "城之内",
+        "main_category": "城之内",
+        "categories": [
+          "城之内"
+        ],
+        "code": "FZhXYeGWZ8a18JT3q8nkqqZI3ulYJ0omUGDmq-RxeIbxHXzivdTYx2J0pQRB5LLKlTZyJ_e5hlZy71E5wX4Fvpl8yWkilji-Ggbq5GZ1ZBxem8E6U42LqutB8BBiCuapE341lb6yPbVAbdouYJ41TNHB0Y4DvVQYOa0bEFngU0_bqwzBVfUdIEJlIIw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FZhXYeGWZ8a18JT3q8nkqqZI3ulYJ0omUGDmq-RxeIbxHXzivdTYx2J0pQRB5LLKlTZyJ_e5hlZy71E5wX4Fvpl8yWkilji-Ggbq5GZ1ZBxem8E6U42LqutB8BBiCuapE341lb6yPbVAbdouYJ41TNHB0Y4DvVQYOa0bEFngU0_bqwzBVfUdIEJlIIw&name=%E7%9C%9F%E9%93%B6%E6%B2%B3%E7%9C%BC%E7%A9%B6%E6%9E%81%E9%BE%99"
+      }
+    },
+    {
+      "rank": 38,
+      "player": "灼热的记忆",
+      "score": 1258,
+      "month_games": 2,
+      "month_win_rate": 50.0,
+      "deck": {
+        "name": "60巨大战舰水晶机巧地机FTK",
+        "main_category": "FTK",
+        "categories": [
+          "巨大战舰",
+          "水晶机巧",
+          "地机",
+          "FTK"
+        ],
+        "code": "ItNTy-Mqr5qbUaB-H01YH9y4qPMhOJfhVg18yKHQZG5ncH4NGd6YWyJmg0N_iMVWrqpdSmUjgfzLohVd1Bg5r0ErURLJpLXPk_o8IRJtw3iOwb26PglllSps5E_qKmIu9krKzs2qnFjA047xEhPHCV1vWeFzPevlqLsib-ZZ0BEWvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjr0xcsHcV7qWCmn7QA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=ItNTy-Mqr5qbUaB-H01YH9y4qPMhOJfhVg18yKHQZG5ncH4NGd6YWyJmg0N_iMVWrqpdSmUjgfzLohVd1Bg5r0ErURLJpLXPk_o8IRJtw3iOwb26PglllSps5E_qKmIu9krKzs2qnFjA047xEhPHCV1vWeFzPevlqLsib-ZZ0BEWvw8eVsCleKkk8YtsjCrpeOiKVQbw0lWJ8VAEenSKDxfGUf9mJaXjUU-cjr0xcsHcV7qWCmn7QA&name=%E7%81%BC%E7%83%AD%E7%9A%84%E8%AE%B0%E5%BF%86"
+      }
+    },
+    {
+      "rank": 39,
+      "player": "星辰是我",
+      "score": 1258,
+      "month_games": 9,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "G_thnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWoJWokN4jsFxXuppZZUqheaoC2cif1uYZWSYeRL1GBI2L6jo_kcarwvYEOpEykEaW-geOIkJ5IVNUSaHFqsse1AVO1iLy-ZMYk7GI4qpyO_YKGC6qFfGNrXrNCHyY3FzGTJoPgIMTfjWWnlkNVE5TU64r3UlxXuppdfdObmGVlApp-1nf4UypQhQUr35aKeAT8qGlwCA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_thnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWoJWokN4jsFxXuppZZUqheaoC2cif1uYZWSYeRL1GBI2L6jo_kcarwvYEOpEykEaW-geOIkJ5IVNUSaHFqsse1AVO1iLy-ZMYk7GI4qpyO_YKGC6qFfGNrXrNCHyY3FzGTJoPgIMTfjWWnlkNVE5TU64r3UlxXuppdfdObmGVlApp-1nf4UypQhQUr35aKeAT8qGlwCA&name=%E6%98%9F%E8%BE%B0%E6%98%AF%E6%88%91"
+      }
+    },
+    {
+      "rank": 40,
       "player": "无情飞",
-      "score": 1513,
-      "month_games": 81,
-      "month_win_rate": 70.37037037037037,
+      "score": 1256,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60巨大战舰水晶机巧地机FTK",
         "main_category": "FTK",
@@ -627,11 +699,11 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 41,
       "player": "薛達",
-      "score": 1511,
-      "month_games": 212,
-      "month_win_rate": 63.20754716981132,
+      "score": 1255,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -644,29 +716,29 @@
       }
     },
     {
-      "rank": 38,
-      "player": "liberal",
-      "score": 1511,
-      "month_games": 272,
-      "month_win_rate": 63.60294117647059,
+      "rank": 42,
+      "player": "ire",
+      "score": 1255,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "60混沌幻影骑士团FTK",
-        "main_category": "FTK",
+        "name": "鹰身城之内亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "混沌",
-          "幻影骑士团",
-          "FTK"
+          "鹰身",
+          "城之内",
+          "亚马逊"
         ],
-        "code": "KPlTLpAKX_lP68OaeK_h68S3yLBiPm0fG7msaalCu43SP56gwc1WN8mWzUgGJebsGur8DwmsfFR5ha8p59kEKor1BqG8R16WWVKkNq16rYxQn7nlLQ2cif1ujeI7DJLiVT7VkoqYi7i6oBcn0m6hdnR6jFhAOWbVTiqALFt8E6V2w4w3Bop2VDeP9zUvNNHJhb_yXFMV0gYvaVHuQszK0KhEZLz-Ic-CqQmeaEmj6-puxoHSkkOv0y6ZQquyb_XJRA6jIJpFb_XdkZ8a11PAq9JcVHlUL41LApp-1IpufelBOD-IqcTJXvy0",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=KPlTLpAKX_lP68OaeK_h68S3yLBiPm0fG7msaalCu43SP56gwc1WN8mWzUgGJebsGur8DwmsfFR5ha8p59kEKor1BqG8R16WWVKkNq16rYxQn7nlLQ2cif1ujeI7DJLiVT7VkoqYi7i6oBcn0m6hdnR6jFhAOWbVTiqALFt8E6V2w4w3Bop2VDeP9zUvNNHJhb_yXFMV0gYvaVHuQszK0KhEZLz-Ic-CqQmeaEmj6-puxoHSkkOv0y6ZQquyb_XJRA6jIJpFb_XdkZ8a11PAq9JcVHlUL41LApp-1IpufelBOD-IqcTJXvy0&name=liberal"
+        "code": "GthM-NbMwJcEYJT3qsnkqqlUalIkE8zjUGDmrQStRGhPxAcNXQvhvEdelllSps5E_vcwys0pxVBJ9JuoQX4Fvpl8yVbUI3u2qETeIkJ4skUscwmmqUiZSCNfDQNzcjM6og4vTxkXtSadi181fadFpBroKfBee0NUhPoCN2WbJ3pAhDfiZN-NZaL35F19ZHtxnxrZzHAd7UErURBTT9td6ic1ShCgqeAT8ZT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GthM-NbMwJcEYJT3qsnkqqlUalIkE8zjUGDmrQStRGhPxAcNXQvhvEdelllSps5E_vcwys0pxVBJ9JuoQX4Fvpl8yVbUI3u2qETeIkJ4skUscwmmqUiZSCNfDQNzcjM6og4vTxkXtSadi181fadFpBroKfBee0NUhPoCN2WbJ3pAhDfiZN-NZaL35F19ZHtxnxrZzHAd7UErURBTT9td6ic1ShCgqeAT8ZT90-A&name=ire"
       }
     },
     {
-      "rank": 39,
+      "rank": 43,
       "player": "s9hy_sky",
-      "score": 1509,
-      "month_games": 308,
-      "month_win_rate": 63.96103896103896,
+      "score": 1254,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "杀手旋律耀圣",
         "main_category": "耀圣",
@@ -679,45 +751,10 @@
       }
     },
     {
-      "rank": 40,
-      "player": "火渡凯",
-      "score": 1506,
-      "month_games": 179,
-      "month_win_rate": 66.4804469273743,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FfdM-NbOwJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupsY7E5SyypU2cif5uYZWVcwys0wRuPOCdKt21Qib4J0q6wTpXeJlIIvBOlhJba1padi164J0phpBroKGqQn195_utk70gRkvP43ZTrpN-NZSL35F3BOlVL6yPaV_lfW3mTGmM-NbMgrirWMdicwKaftVKEKCp4BPzlP3T4",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FfdM-NbOwJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupsY7E5SyypU2cif5uYZWVcwys0wRuPOCdKt21Qib4J0q6wTpXeJlIIvBOlhJba1padi164J0phpBroKGqQn195_utk70gRkvP43ZTrpN-NZSL35F3BOlVL6yPaV_lfW3mTGmM-NbMgrirWMdicwKaftVKEKCp4BPzlP3T4&name=%E7%81%AB%E6%B8%A1%E5%87%AF"
-      }
-    },
-    {
-      "rank": 41,
-      "player": "无佗",
-      "score": 1506,
-      "month_games": 459,
-      "month_win_rate": 60.348583877995644,
-      "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
-        "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
-        ],
-        "code": "G_phnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzVoJWokN4jr1xXupUY7E4SyypUiUqcCF5qgLZyJ_Uw8iXq57UrX1HR-o41XiewIdWJlIIkt9A8Jns3ZQqaok0OLVZY9qAqdrEXl8yYwojqWqTsYjiqnI75fh48qoV8Y1H3HBuCdKlQfAQYnlkNWLio8qJymp4uMwVxjgO9aCVqI0xcsGBTT9tgnSu1ShCgqeAT7A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_phnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzVoJWokN4jr1xXupUY7E4SyypUiUqcCF5qgLZyJ_Uw8iXq57UrX1HR-o41XiewIdWJlIIkt9A8Jns3ZQqaok0OLVZY9qAqdrEXl8yYwojqWqTsYjiqnI75fh48qoV8Y1H3HBuCdKlQfAQYnlkNWLio8qJymp4uMwVxjgO9aCVqI0xcsGBTT9tgnSu1ShCgqeAT7A&name=%E6%97%A0%E4%BD%97"
-      }
-    },
-    {
-      "rank": 42,
-      "player": "YLD宇峰",
-      "score": 1502,
-      "month_games": null,
+      "rank": 44,
+      "player": "洛花依人",
+      "score": 1253,
+      "month_games": 0,
       "month_win_rate": null,
       "deck": {
         "name": "鹰身亚马逊",
@@ -726,34 +763,34 @@
           "鹰身",
           "亚马逊"
         ],
-        "code": "FOiM-Na8wJcEXBOk-2CdJ-8E6UBqDBzVoT8QHgnSf4bxHYTivdSSyypU0e88Js5E_rgnSrY5vM87aoRNsE6VdYJ0rvEykEXgnSwktta0tOuaIsE6Uwse1AVlYgbrYcr5E-C89oapCfX3n-6hDfiZNH19S-XvX0341lK_yvrTPjWv0ErUTuYZWUCmn7VShCgpXvy0pT90_UNLgAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOiM-Na8wJcEXBOk-2CdJ-8E6UBqDBzVoT8QHgnSf4bxHYTivdSSyypU0e88Js5E_rgnSrY5vM87aoRNsE6VdYJ0rvEykEXgnSwktta0tOuaIsE6Uwse1AVlYgbrYcr5E-C89oapCfX3n-6hDfiZNH19S-XvX0341lK_yvrTPjWv0ErUTuYZWUCmn7VShCgpXvy0pT90_UNLgAA&name=YLD%E5%AE%87%E5%B3%B0"
+        "code": "FNlM-NbWwJcEXBOk-2CdJ-sE6UBqDBzVoT8QHgnSf4bxHYsY7E6SyypW2cif1wTpVu2qETWleqtWCdKu8E6V3iZSCPuRmdPgnSwotta02CdKYX7mzEmkWidhrpBiGqQn195_upo-vqTfjWU3I6h9wTpVS-sj2lf5X2MsEbajHAd7App-3u9ROclBOEFShCgrgxBRU8An5Sn7p8A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FNlM-NbWwJcEXBOk-2CdJ-sE6UBqDBzVoT8QHgnSf4bxHYsY7E6SyypW2cif1wTpVu2qETWleqtWCdKu8E6V3iZSCPuRmdPgnSwotta02CdKYX7mzEmkWidhrpBiGqQn195_upo-vqTfjWU3I6h9wTpVS-sj2lf5X2MsEbajHAd7App-3u9ROclBOEFShCgrgxBRU8An5Sn7p8A&name=%E6%B4%9B%E8%8A%B1%E4%BE%9D%E4%BA%BA"
       }
     },
     {
-      "rank": 43,
-      "player": "天一8023",
-      "score": 1502,
-      "month_games": 125,
-      "month_win_rate": 64.0,
+      "rank": 45,
+      "player": "影之诗好玩",
+      "score": 1251,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
+        "name": "60黑魔导混沌魔女术",
+        "main_category": "魔女术",
         "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
+          "黑魔导",
+          "混沌",
+          "魔女术"
         ],
-        "code": "GPqhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6ue1K_BOldqONV4XsCHUlvoHhCpqiTQ4tVlj2oCp2sReXzJjCiOpapOxiOKqcjv2ChguqhXxjUfccGh8mNxwTpUqD4CDE8shqonKan6CVqJOK91KjHYnECmn7UwRuPKlCFBSvflop4BPtlP3T4",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPqhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6ue1K_BOldqONV4XsCHUlvoHhCpqiTQ4tVlj2oCp2sReXzJjCiOpapOxiOKqcjv2ChguqhXxjUfccGh8mNxwTpUqD4CDE8shqonKan6CVqJOK91KjHYnECmn7UwRuPKlCFBSvflop4BPtlP3T4&name=%E5%A4%A9%E4%B8%808023"
+        "code": "IenM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOatBK1EhvEdelllSphtLYCHTU8V7g0ddzylobORP93MMrNujeI7DJLilT7VlZdUAukpHT7tzu5FQBYtsGot50qgHicZAeBZO8iB4J0rvPbWj2JlII0vNNHKQRGrXFMV1CSiLVhXKHSVysj2kKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs1FxUeaoJWokCmn7VDRaI13qJzVKEKCp4BPthQjEvKfunw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IenM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOatBK1EhvEdelllSphtLYCHTU8V7g0ddzylobORP93MMrNujeI7DJLilT7VlZdUAukpHT7tzu5FQBYtsGot50qgHicZAeBZO8iB4J0rvPbWj2JlII0vNNHKQRGrXFMV1CSiLVhXKHSVysj2kKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs1FxUeaoJWokCmn7VDRaI13qJzVKEKCp4BPthQjEvKfunw&name=%E5%BD%B1%E4%B9%8B%E8%AF%97%E5%A5%BD%E7%8E%A9"
       }
     },
     {
-      "rank": 44,
-      "player": "1261367861",
-      "score": 1499,
-      "month_games": 115,
-      "month_win_rate": 67.82608695652173,
+      "rank": 46,
+      "player": "zaijiuke",
+      "score": 1251,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "烙印阿不思星辰",
         "main_category": "星辰",
@@ -762,16 +799,16 @@
           "阿不思",
           "星辰"
         ],
-        "code": "GOdM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGs0toWa2LpHagwc1aCVqIhwi_uG8R2FGOxOUssqVVzDKzQu8f0nwpd5VJ2Qcc3mefBOldoUuGqYVifuzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4NOuaIZgfMuhM7MRlYgbqb8ayoz41srmClIaCVqIxjsTnA8kNSCmn7Uh28WgA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GOdM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGs0toWa2LpHagwc1aCVqIhwi_uG8R2FGOxOUssqVVzDKzQu8f0nwpd5VJ2Qcc3mefBOldoUuGqYVifuzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4NOuaIZgfMuhM7MRlYgbqb8ayoz41srmClIaCVqIxjsTnA8kNSCmn7Uh28WgA&name=1261367861"
+        "code": "GNRM-Na8qa_-qHLQ44Ft1R48O5owUvuujMzGq0toWK2LpG6gwc1qCVqIhwi_uG8R16WWVKmzkT_NzDKzgPJDUhd4_pPhS7yqTsg45vM88RITxQpcNUzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMus3if9lYgbqZ8a12glaiNzDKzSvfloA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GNRM-Na8qa_-qHLQ44Ft1R48O5owUvuujMzGq0toWK2LpG6gwc1qCVqIhwi_uG8R16WWVKmzkT_NzDKzgPJDUhd4_pPhS7yqTsg45vM88RITxQpcNUzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMus3if9lYgbqZ8a12glaiNzDKzSvfloA&name=zaijiuke"
       }
     },
     {
-      "rank": 45,
-      "player": "双心切换",
-      "score": 1495,
-      "month_games": 248,
-      "month_win_rate": 63.306451612903224,
+      "rank": 47,
+      "player": "血魔者",
+      "score": 1250,
+      "month_games": 4,
+      "month_win_rate": 25.0,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -779,90 +816,34 @@
           "鹰身",
           "亚马逊"
         ],
-        "code": "E_RM-NbOwJcEbBOk_OCdKA1Bg5q0J-IDwTpP8N4jsKMdicpZZUr7mGVmn0m6hwTpVu2qETbBOlXWCdK7xMpBF3IzOnwTpYSW2taWnYteuCdKYaQa6CnwXntDVIT6-8_3Wyd6QMPeoRTfjWWi9-RdwTpVS-sj21f5X1t5kxpTPjWzmOA71s5E_yCmn7Q",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_RM-NbOwJcEbBOk_OCdKA1Bg5q0J-IDwTpP8N4jsKMdicpZZUr7mGVmn0m6hwTpVu2qETbBOlXWCdK7xMpBF3IzOnwTpYSW2taWnYteuCdKYaQa6CnwXntDVIT6-8_3Wyd6QMPeoRTfjWWi9-RdwTpVS-sj21f5X1t5kxpTPjWzmOA71s5E_yCmn7Q&name=%E5%8F%8C%E5%BF%83%E5%88%87%E6%8D%A2"
-      }
-    },
-    {
-      "rank": 46,
-      "player": "帕梅拉",
-      "score": 1492,
-      "month_games": 327,
-      "month_win_rate": 62.691131498470945,
-      "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
-        "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
-        ],
-        "code": "G_thnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWoJWokN4jsGMdicMY7E5SyypUiUqcDF5qgLZyJ_Uw8iXqMCRsVz2pXYJ0ruRxqvC9gQ6kt9A8IVNUSaHFqsse1AVO1iLy-ZMYWmTLXJ2MRxVTkd-vw8eVgoYLqoV8Y1H3HBuCdKlQfAQYnlkNVM-Na6Jymp4uMwVxjgO9aCVqJXMMrKBTT9qpQhQUr35aKeAT7bB0LiA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_thnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWoJWokN4jsGMdicMY7E5SyypUiUqcDF5qgLZyJ_Uw8iXqMCRsVz2pXYJ0ruRxqvC9gQ6kt9A8IVNUSaHFqsse1AVO1iLy-ZMYWmTLXJ2MRxVTkd-vw8eVgoYLqoV8Y1H3HBuCdKlQfAQYnlkNVM-Na6Jymp4uMwVxjgO9aCVqJXMMrKBTT9qpQhQUr35aKeAT7bB0LiA&name=%E5%B8%95%E6%A2%85%E6%8B%89"
-      }
-    },
-    {
-      "rank": 47,
-      "player": "星辰是我",
-      "score": 1491,
-      "month_games": 61,
-      "month_win_rate": 75.40983606557377,
-      "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
-        "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
-        ],
-        "code": "GfphnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rDeI7DcV7qaWWVKoXmqAtnIn97mGVkmHkS9RgSNi-o6P_BOldyONV4XsCHUiZSCNLfQPCFTVEmhxarLHtQFTtYi8vmTGJOxiOKqcjv2ChguqhXxja16zQh8mNxwTpUqD4CDE341lp5ZDVi4qPKicpqdoJWokCmn7XBOlaomUgjVKEKCle_LRTwCflKfunwA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfphnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rDeI7DcV7qaWWVKoXmqAtnIn97mGVkmHkS9RgSNi-o6P_BOldyONV4XsCHUiZSCNLfQPCFTVEmhxarLHtQFTtYi8vmTGJOxiOKqcjv2ChguqhXxja16zQh8mNxwTpUqD4CDE341lp5ZDVi4qPKicpqdoJWokCmn7XBOlaomUgjVKEKCle_LRTwCflKfunwA&name=%E6%98%9F%E8%BE%B0%E6%98%AF%E6%88%91"
+        "code": "FejYEuCMqjUpIgnmcagwc1XyOLw0J-IDhq6F8N4jsFxXuqJZZUrbORP9XMMrJKcVQSfSbp45vM8zahG921QiaxEhPHCaapWJlII65GZ0pba1padc0RVfadFsEha7KxA3UNUhPr7z_dYe9QijJefxDnwVTHhe9U341lJT97KX1ke0mfGtroJWomCmn7VDRaIqlCFBXBiCip4BPzlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FejYEuCMqjUpIgnmcagwc1XyOLw0J-IDhq6F8N4jsFxXuqJZZUrbORP9XMMrJKcVQSfSbp45vM8zahG921QiaxEhPHCaapWJlII65GZ0pba1padc0RVfadFsEha7KxA3UNUhPr7z_dYe9QijJefxDnwVTHhe9U341lJT97KX1ke0mfGtroJWomCmn7VDRaIqlCFBXBiCip4BPzlP3T4&name=%E8%A1%80%E9%AD%94%E8%80%85"
       }
     },
     {
       "rank": 48,
-      "player": "浮沉2333",
-      "score": 1490,
-      "month_games": 213,
-      "month_win_rate": 59.624413145539904,
+      "player": "Tsion",
+      "score": 1250,
+      "month_games": 5,
+      "month_win_rate": 60.0,
       "deck": {
-        "name": "60黑魔导罪宝混沌归光",
-        "main_category": "归光",
+        "name": "鹰身城之内亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "黑魔导",
-          "罪宝",
-          "混沌",
-          "归光"
+          "鹰身",
+          "城之内",
+          "亚马逊"
         ],
-        "code": "I_pSmK6Ssz0rldh4ZZnxrXbw5p41HeJTidhAqW-RYNQYOa9BK1E6Ex-shsGGGG8R16lBEHkssqVdzylobORP63RvEfWdPR6p9qykXZV64lPX34ncR82nOpRQBYtqVQDxNMvmS6dvUSZO8iAzRmOrwTpXa_QXSFYQrKr4aBuS800ckHF6ZSCI1S4piukExxdsX99aVh-Z0jJefxDnwVSaPr6kJhhRquyb_TfjWUo7koVfWR7av8r60sDxCTivdSYx2JxjkW9GBTT9sYI3HlShCgrgxBRSvflop4BPsA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I_pSmK6Ssz0rldh4ZZnxrXbw5p41HeJTidhAqW-RYNQYOa9BK1E6Ex-shsGGGG8R16lBEHkssqVdzylobORP63RvEfWdPR6p9qykXZV64lPX34ncR82nOpRQBYtqVQDxNMvmS6dvUSZO8iAzRmOrwTpXa_QXSFYQrKr4aBuS800ckHF6ZSCI1S4piukExxdsX99aVh-Z0jJefxDnwVSaPr6kJhhRquyb_TfjWUo7koVfWR7av8r60sDxCTivdSYx2JxjkW9GBTT9sYI3HlShCgrgxBRSvflop4BPsA&name=%E6%B5%AE%E6%B2%892333"
+        "code": "GdiYEuCMEp71WTyVVSqNSkSCeZxqDBzVoJWojQn4gKGroXw3iOvSyypU2cif3uYZWaU4qgk-k3UIL8C30y-ZKtqEb3bVCJtESE8WSKWOYTTVKRMpBGvhoG5uRmdUQcXp4yL2pNOxa-avtOi2CQtdpBroKEN-JkZLz-Ic-CqY8L3qm_GstF78i6-sj20z41s1BK1EQU0_bXeonNUoQoKV78tFPAJ-Mp-6fA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GdiYEuCMEp71WTyVVSqNSkSCeZxqDBzVoJWojQn4gKGroXw3iOvSyypU2cif3uYZWaU4qgk-k3UIL8C30y-ZKtqEb3bVCJtESE8WSKWOYTTVKRMpBGvhoG5uRmdUQcXp4yL2pNOxa-avtOi2CQtdpBroKEN-JkZLz-Ic-CqY8L3qm_GstF78i6-sj20z41s1BK1EQU0_bXeonNUoQoKV78tFPAJ-Mp-6fA&name=Tsion"
       }
     },
     {
       "rank": 49,
-      "player": "wwt111",
-      "score": 1488,
-      "month_games": 116,
-      "month_win_rate": 70.6896551724138,
-      "deck": {
-        "name": "黑魔导罪宝混沌归光",
-        "main_category": "归光",
-        "categories": [
-          "黑魔导",
-          "罪宝",
-          "混沌",
-          "归光"
-        ],
-        "code": "IPpSmK6Ssz0v1dh4ZZcVHmbw5p4xOwgRidhAqW-RYNQYOatCY_WQ2DDDDeI69SgiDyWWVKu55S0NnIn9bo3iPrOno9hklxSp9qykXZV6olPX34ncR82nOpRQBYtqVQDxNO3qJM0Zjqn6C6QrCFZWTP5JaXmmjlIIjVrimK6QTHF2xf31pWH5nSMl5_EOfBVJo-vqQmGFGq7Jv9D8NVKb8aylHclCL6yPbV_lfWlgeISoJWoiCmn7dWGYKt3qJzkoJweyd5EBUoQoK4MQUVPAJ-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IPpSmK6Ssz0v1dh4ZZcVHmbw5p4xOwgRidhAqW-RYNQYOatCY_WQ2DDDDeI69SgiDyWWVKu55S0NnIn9bo3iPrOno9hklxSp9qykXZV6olPX34ncR82nOpRQBYtqVQDxNO3qJM0Zjqn6C6QrCFZWTP5JaXmmjlIIjVrimK6QTHF2xf31pWH5nSMl5_EOfBVJo-vqQmGFGq7Jv9D8NVKb8aylHclCL6yPbV_lfWlgeISoJWoiCmn7dWGYKt3qJzkoJweyd5EBUoQoK4MQUVPAJ-A&name=wwt111"
-      }
-    },
-    {
-      "rank": 50,
       "player": "放过我!导导爆大人",
-      "score": 1485,
-      "month_games": 277,
-      "month_win_rate": 61.73285198555957,
+      "score": 1250,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "60混沌耀圣刻魔奥义荷鲁斯光道FTK",
         "main_category": "FTK",
@@ -880,11 +861,133 @@
       }
     },
     {
+      "rank": 50,
+      "player": "天一8023",
+      "score": 1249,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "GPqhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6ue1K-IkJ4qONV4XsCHUlvoHhCpqiTQ4tVlj2oCp2sReXzJjCiOpapOxiOKqcjv2ChguqhXxjUfccGh8mNxcxkyaD4CDE8shqonKan6CVqJOK91KjHYnECmn7UwRuPKlCFBSvflop4BPtlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPqhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6ue1K-IkJ4qONV4XsCHUlvoHhCpqiTQ4tVlj2oCp2sReXzJjCiOpapOxiOKqcjv2ChguqhXxjUfccGh8mNxcxkyaD4CDE8shqonKan6CVqJOK91KjHYnECmn7UwRuPKlCFBSvflop4BPtlP3T4&name=%E5%A4%A9%E4%B8%808023"
+      }
+    },
+    {
       "rank": 51,
+      "player": "ToSeeYouAG",
+      "score": 1249,
+      "month_games": 7,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "烙印阿不思混沌",
+        "main_category": "混沌",
+        "categories": [
+          "烙印",
+          "阿不思",
+          "混沌"
+        ],
+        "code": "GeTvDmnjCc7n0wi278LXhpi3yLAwUvuujMzGq0toWFzBSkNsXSNV-CBDqDBzWG8R16WWVKu55S0NnIn9YZJcSqfasnA8kNWXVALpAFi25yPmGjm8zyyd5ECLzTRyqGeeGSOt1JfC_dYnZScp3Ti5Yg5eFTrmiFm8T_pXKyOYotPsxvV5dlYgbrYz60WX1oaxnxrXox2JwqUIUHlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GeTvDmnjCc7n0wi278LXhpi3yLAwUvuujMzGq0toWFzBSkNsXSNV-CBDqDBzWG8R16WWVKu55S0NnIn9YZJcSqfasnA8kNWXVALpAFi25yPmGjm8zyyd5ECLzTRyqGeeGSOt1JfC_dYnZScp3Ti5Yg5eFTrmiFm8T_pXKyOYotPsxvV5dlYgbrYz60WX1oaxnxrXox2JwqUIUHlP3T4&name=ToSeeYouAG"
+      }
+    },
+    {
+      "rank": 52,
+      "player": "集换社Pro灵久",
+      "score": 1248,
+      "month_games": 7,
+      "month_win_rate": 71.42857142857143,
+      "deck": {
+        "name": "60阿不思烙印",
+        "main_category": "烙印",
+        "categories": [
+          "阿不思",
+          "烙印"
+        ],
+        "code": "KtpM-Na6XFR5swi27rSljnXLnJezqsH6eBd4y8C7x2Cl92UZmY1STR-0q2CStV4Pc00toWVzBSkNsXSNbYukdWgXQFJGyS2oMHNUbxHXo3iOxSyypWouIots5E_uB5IakVMRd5gjceUK_dFIaLRBVBeEKqTsg2QAV_M2qnFzkfMNHN5nlReFXzO57WFShCgs363QSHbxbxEhPJSgb4SqGeeKSOt1MNETES-F-6xTdUZA6MPindOLliDl4VOuaIY3q8uysQN1ee87SZ8a10z41spcVHm6CVqIuK91NcV7qkCmn7Uim59KGi0Q7vUTmA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=KtpM-Na6XFR5swi27rSljnXLnJezqsH6eBd4y8C7x2Cl92UZmY1STR-0q2CStV4Pc00toWVzBSkNsXSNbYukdWgXQFJGyS2oMHNUbxHXo3iOxSyypWouIots5E_uB5IakVMRd5gjceUK_dFIaLRBVBeEKqTsg2QAV_M2qnFzkfMNHN5nlReFXzO57WFShCgs363QSHbxbxEhPJSgb4SqGeeKSOt1MNETES-F-6xTdUZA6MPindOLliDl4VOuaIY3q8uysQN1ee87SZ8a10z41spcVHm6CVqIuK91NcV7qkCmn7Uim59KGi0Q7vUTmA&name=%E9%9B%86%E6%8D%A2%E7%A4%BEPro%E7%81%B5%E4%B9%85"
+      }
+    },
+    {
+      "rank": 53,
+      "player": "浮沉2333",
+      "score": 1245,
+      "month_games": 1,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "60黑魔导罪宝混沌归光",
+        "main_category": "归光",
+        "categories": [
+          "黑魔导",
+          "罪宝",
+          "混沌",
+          "归光"
+        ],
+        "code": "I_pSmK6Ssz0rldh4ZZnxrXbw5p41HeJTidhAqW-RYNQYOa9BK1E6Ex-shsGGGG8R16lBEHkssqVdzylobORP63RvEfWdPR6p9qykXZV64lPX34ncR82nOpRQBYtqVQDxNMvmS6dvUS4iQniyd5EBmjMdS_QXSFYQrKr4aBuS800ckHF6ZSCI1S4piukExxdsX99aVh-Z0jJefxDnwVSaPr6kJhhRquyb_TfjWUo7koVfWR7av8r60sDxCZzpYVnFe6kxjsTiBTT9sYI3HlShCgrgxBRSvflop4BPsA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I_pSmK6Ssz0rldh4ZZnxrXbw5p41HeJTidhAqW-RYNQYOa9BK1E6Ex-shsGGGG8R16lBEHkssqVdzylobORP63RvEfWdPR6p9qykXZV64lPX34ncR82nOpRQBYtqVQDxNMvmS6dvUS4iQniyd5EBmjMdS_QXSFYQrKr4aBuS800ckHF6ZSCI1S4piukExxdsX99aVh-Z0jJefxDnwVSaPr6kJhhRquyb_TfjWUo7koVfWR7av8r60sDxCZzpYVnFe6kxjsTiBTT9sYI3HlShCgrgxBRSvflop4BPsA&name=%E6%B5%AE%E6%B2%892333"
+      }
+    },
+    {
+      "rank": 54,
+      "player": "Your_D2",
+      "score": 1245,
+      "month_games": 3,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "阿不思混沌",
+        "main_category": "混沌",
+        "categories": [
+          "阿不思",
+          "混沌"
+        ],
+        "code": "FufvDmnnC14aYt8iwMFL7sozMxqtLaFrX4IEOoMHNYbxHXpZZUq7nlLQ2cif5hklxSp9qysuqAXSALFtjm8zzpl8yVk7yIC-GgbkvNNHMRITySDi9OqhnnhkjrdSndOLliDl4NOuaISuVkeysQN2kixmaMeJRFv7iJtjPrRZfWhqr_K-uM-Na8XFR5pBXFW1BK1EgU0_a3eonNLzTRw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FufvDmnnC14aYt8iwMFL7sozMxqtLaFrX4IEOoMHNYbxHXpZZUq7nlLQ2cif5hklxSp9qysuqAXSALFtjm8zzpl8yVk7yIC-GgbkvNNHMRITySDi9OqhnnhkjrdSndOLliDl4NOuaISuVkeysQN2kixmaMeJRFv7iJtjPrRZfWhqr_K-uM-Na8XFR5pBXFW1BK1EgU0_a3eonNLzTRw&name=Your_D2"
+      }
+    },
+    {
+      "rank": 55,
+      "player": "无刺有刺粉丝",
+      "score": 1244,
+      "month_games": 11,
+      "month_win_rate": 72.72727272727273,
+      "deck": {
+        "name": "绚岚",
+        "main_category": "绚岚",
+        "categories": [
+          "绚岚"
+        ],
+        "code": "FbhM-NbTRXPekXQ6zrNt-ryBGw8oKfubUGDmvMzpv9nRS6pp4UShvEdelllSps5E_su9ROcKJP4ZOPDRTF6eJHN5nngAMPvcjM6Vmo_AdOuaIZWIG62rUoBh41K7D3qEW3UlNq7Ut2TqCAYm_GstrKONWlhPPYz41tdBK1EjTwokxjsTiBTT9td6ic2zfMzQ73Zv",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FbhM-NbTRXPekXQ6zrNt-ryBGw8oKfubUGDmvMzpv9nRS6pp4UShvEdelllSps5E_su9ROcKJP4ZOPDRTF6eJHN5nngAMPvcjM6Vmo_AdOuaIZWIG62rUoBh41K7D3qEW3UlNq7Ut2TqCAYm_GstrKONWlhPPYz41tdBK1EjTwokxjsTiBTT9td6ic2zfMzQ73Zv&name=%E6%97%A0%E5%88%BA%E6%9C%89%E5%88%BA%E7%B2%89%E4%B8%9D"
+      }
+    },
+    {
+      "rank": 56,
+      "player": "珏瑜",
+      "score": 1243,
+      "month_games": 8,
+      "month_win_rate": 75.0,
+      "deck": {
+        "name": "60阿不思烙印",
+        "main_category": "烙印",
+        "categories": [
+          "阿不思",
+          "烙印"
+        ],
+        "code": "J9jM-NbKYRbd1pSxzs6rB-3gXeOwUvuyjMzGqSaP2lWwSVqvB7mmltCyuYKUhti6RzaBdAUkbJLagwc1hvEdhRjsThLLKlSi4ii2zkT-9zDKzwPJDUipiLtMEbjyhX7olDRaIKoLwhVSdkGyACv5m1U4vVaO185HzDRzeZ5UXhV8zue1jEykETN-t0Eh28WqUDfCVQzzxSR1upsS2J6TbDwmGiJiJfC_dQOjD4p3Ti5Yg5eFTrmiGN6vLsrEDdUCSlBIK4q3oJWok4r3U4FNP213qJzh3uzeqUIUEA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=J9jM-NbKYRbd1pSxzs6rB-3gXeOwUvuyjMzGqSaP2lWwSVqvB7mmltCyuYKUhti6RzaBdAUkbJLagwc1hvEdhRjsThLLKlSi4ii2zkT-9zDKzwPJDUipiLtMEbjyhX7olDRaIKoLwhVSdkGyACv5m1U4vVaO185HzDRzeZ5UXhV8zue1jEykETN-t0Eh28WqUDfCVQzzxSR1upsS2J6TbDwmGiJiJfC_dQOjD4p3Ti5Yg5eFTrmiGN6vLsrEDdUCSlBIK4q3oJWok4r3U4FNP213qJzh3uzeqUIUEA&name=%E7%8F%8F%E7%91%9C"
+      }
+    },
+    {
+      "rank": 57,
       "player": "Shwijdhwiwihd",
-      "score": 1485,
-      "month_games": 283,
-      "month_win_rate": 61.48409893992933,
+      "score": 1242,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "三幻魔",
         "main_category": "三幻魔",
@@ -896,27 +999,100 @@
       }
     },
     {
-      "rank": 52,
-      "player": "lustttt",
-      "score": 1480,
-      "month_games": 199,
-      "month_win_rate": 63.81909547738694,
+      "rank": 58,
+      "player": "机械帝",
+      "score": 1240,
+      "month_games": 7,
+      "month_win_rate": 57.142857142857146,
       "deck": {
-        "name": "三幻魔",
-        "main_category": "三幻魔",
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "三幻魔"
+          "鹰身",
+          "亚马逊"
         ],
-        "code": "FPZXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R16lBEHkssqVbhmHCbORP73MMrJDW-6Wk-tiWrMMD-CdK7wJnMXPs9lrEykESv0x50PDtZI6VToYa6QYjJefxuynXSHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eLmCeNbPJNjmfGtfcV7qWCmn7VPAJ98p-6fqGlwAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPZXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R16lBEHkssqVbhmHCbORP73MMrJDW-6Wk-tiWrMMD-CdK7wJnMXPs9lrEykESv0x50PDtZI6VToYa6QYjJefxuynXSHPgqkJnmhKsF0VTR9fUt1kAVN-NZShXlZU533eLmCeNbPJNjmfGtfcV7qWCmn7VPAJ98p-6fqGlwAA&name=lustttt"
+        "code": "FOHYEuCMqjUpEgnmcb5HF4aE_EBQ1dC-G8R164r3U6MdidJZZUqbORP9XMMrNKcVQSfSbqJtQje7aoRN4iQnjhNNUrEykEfcjM6ktta01X2nRbBIWuvvP91GS8_jdlOu0OfBVMeF71QmGFGgrmqRN-NZazaC119ZHtK_yvs1Bg5q",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOHYEuCMqjUpEgnmcb5HF4aE_EBQ1dC-G8R164r3U6MdidJZZUqbORP9XMMrNKcVQSfSbqJtQje7aoRN4iQnjhNNUrEykEfcjM6ktta01X2nRbBIWuvvP91GS8_jdlOu0OfBVMeF71QmGFGgrmqRN-NZazaC119ZHtK_yvs1Bg5q&name=%E6%9C%BA%E6%A2%B0%E5%B8%9D"
       }
     },
     {
-      "rank": 53,
+      "rank": 59,
+      "player": "gorapaduck",
+      "score": 1239,
+      "month_games": 1,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "耀圣狱神奥义神艺",
+        "main_category": "神艺",
+        "categories": [
+          "耀圣",
+          "狱神",
+          "奥义",
+          "神艺"
+        ],
+        "code": "IOZhnJiaZ8a14hU_dKnWu9kUuN-u3qd1vkPwig8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypUlrm8xs5E_qYeRL1GBI2K57UrY0qkRxEhPFAiPd0jjVeGOiuFM7_CmxMpBEloGhJrQzr6qlhklmNqaJns3ZXnvOzRyytlD5Mbi5jJk18m5noPgIMTfjWUxPxbJuIjvq-sj2lf5X1p5ZDVi4qPLUErURcV7qVGOxOEFNP2qUE4QA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IOZhnJiaZ8a14hU_dKnWu9kUuN-u3qd1vkPwig8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypUlrm8xs5E_qYeRL1GBI2K57UrY0qkRxEhPFAiPd0jjVeGOiuFM7_CmxMpBEloGhJrQzr6qlhklmNqaJns3ZXnvOzRyytlD5Mbi5jJk18m5noPgIMTfjWUxPxbJuIjvq-sj2lf5X1p5ZDVi4qPLUErURcV7qVGOxOEFNP2qUE4QA&name=gorapaduck"
+      }
+    },
+    {
+      "rank": 60,
+      "player": "南工程小新",
+      "score": 1239,
+      "month_games": 2,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FulM-Na-wJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupMY7E5SyypW2cif2uYZWSfSbpnBOlWy3mld21QibYJ0q7EykEVcjM6fBOlhOCdLDS21rS07Fr1wTpTVgnSmEhNk4oapCfX3n-62TvSBGS8_jdlOuk341lovfkXcE6VUvrI9tM-Na_QStRGMdicoKaftrvUTnDvdm9UoQoKngE--U_dPgA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FulM-Na-wJcEbBOk_WCdKA1Bg5q0J-IDwTpP8N4jr1xXupMY7E5SyypW2cif2uYZWSfSbpnBOlWy3mld21QibYJ0q7EykEVcjM6fBOlhOCdLDS21rS07Fr1wTpTVgnSmEhNk4oapCfX3n-62TvSBGS8_jdlOuk341lovfkXcE6VUvrI9tM-Na_QStRGMdicoKaftrvUTnDvdm9UoQoKngE--U_dPgA&name=%E5%8D%97%E5%B7%A5%E7%A8%8B%E5%B0%8F%E6%96%B0"
+      }
+    },
+    {
+      "rank": 61,
+      "player": "超高校级の雷火大王",
+      "score": 1239,
+      "month_games": 6,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "黑魔导混沌",
+        "main_category": "混沌",
+        "categories": [
+          "黑魔导",
+          "混沌"
+        ],
+        "code": "GvlWZ6WqZ8a14uKjzd4c08ajvEmlvkWDUGDmqGwYYYbxHXpZZUq7nlLQ2cif1ujeI7DJLiVT7Vkouyr1y6oBc3D-gxQBYtqVQDxNO3qIsneRAVoR4RiZSCKTP5JcXmmjlIIjVtEelSWUp7WuKYrpfubMTQ4tVkOfBVNIUTETR9fUhMMKNV2Tf6b8aylHclCL6yPaV_lfWmfGtfoJWokCmn7dWGYKqlCFBSvflop4BPulP3T7Q0uAAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvlWZ6WqZ8a14uKjzd4c08ajvEmlvkWDUGDmqGwYYYbxHXpZZUq7nlLQ2cif1ujeI7DJLiVT7Vkouyr1y6oBc3D-gxQBYtqVQDxNO3qIsneRAVoR4RiZSCKTP5JcXmmjlIIjVtEelSWUp7WuKYrpfubMTQ4tVkOfBVNIUTETR9fUhMMKNV2Tf6b8aylHclCL6yPaV_lfWmfGtfoJWokCmn7dWGYKqlCFBSvflop4BPulP3T7Q0uAAA&name=%E8%B6%85%E9%AB%98%E6%A0%A1%E7%BA%A7%E3%81%AE%E9%9B%B7%E7%81%AB%E5%A4%A7%E7%8E%8B"
+      }
+    },
+    {
+      "rank": 62,
+      "player": "电子龙小糕手",
+      "score": 1238,
+      "month_games": 2,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "60巨大战舰水晶机巧地机FTK",
+        "main_category": "FTK",
+        "categories": [
+          "巨大战舰",
+          "水晶机巧",
+          "地机",
+          "FTK"
+        ],
+        "code": "I9VTy-Mqr5qbUZ4M9I0D8PpqwP7lxUeZCcS_CrBr5kUOgyNzO4PwaM70wtkTJBob_EYqtXVS6lMpHA_mXRCq7qDBzWoJWoiWTSWufJ_R4QiTbhvEdi3t0fBLLKlbZyJ_kVMRd7JWVnZtVOLGBpx3CV1vWeFzPevlqLsib-Z4iQnkzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HXM-NbOXGYK2glaiasMwVxMpBEA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I9VTy-Mqr5qbUZ4M9I0D8PpqwP7lxUeZCcS_CrBr5kUOgyNzO4PwaM70wtkTJBob_EYqtXVS6lMpHA_mXRCq7qDBzWoJWoiWTSWufJ_R4QiTbhvEdi3t0fBLLKlbZyJ_kVMRd7JWVnZtVOLGBpx3CV1vWeFzPevlqLsib-Z4iQnkzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HXM-NbOXGYK2glaiasMwVxMpBEA&name=%E7%94%B5%E5%AD%90%E9%BE%99%E5%B0%8F%E7%B3%95%E6%89%8B"
+      }
+    },
+    {
+      "rank": 63,
       "player": "泰阿",
-      "score": 1479,
-      "month_games": 82,
-      "month_win_rate": 69.51219512195122,
+      "score": 1238,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -930,45 +1106,63 @@
       }
     },
     {
-      "rank": 54,
-      "player": "黑暗之星",
-      "score": 1476,
-      "month_games": 150,
-      "month_win_rate": 62.0,
+      "rank": 64,
+      "player": "命运的说书",
+      "score": 1238,
+      "month_games": 5,
+      "month_win_rate": 80.0,
       "deck": {
-        "name": "黑魔导",
-        "main_category": "黑魔导",
+        "name": "海皇亚特兰蒂斯",
+        "main_category": "亚特兰蒂斯",
         "categories": [
-          "黑魔导"
+          "海皇",
+          "亚特兰蒂斯"
         ],
-        "code": "FOtWZ6V3Ud4lNQYOa1BK1Ew2DDDDeI69cV7qSWWVKq6N4j4uyr1TBG49FUA8SK-hvGmXzJdO3qJWCdK7VoR4TCZSCOTP5Ji-Ggbkg4vTqQRGraI9KlOKYrpfubMTQ4tVl-HjyonoaWTR9fUhMMKNV2Tf6b8ay1HclCr6yPdjPjWulxUeVcV7qVGOxOIFNP213qJzVKEKCle_LRTwCfbKfun2hpcAAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOtWZ6V3Ud4lNQYOa1BK1Ew2DDDDeI69cV7qSWWVKq6N4j4uyr1TBG49FUA8SK-hvGmXzJdO3qJWCdK7VoR4TCZSCOTP5Ji-Ggbkg4vTqQRGraI9KlOKYrpfubMTQ4tVl-HjyonoaWTR9fUhMMKNV2Tf6b8ay1HclCr6yPdjPjWulxUeVcV7qVGOxOIFNP213qJzVKEKCle_LRTwCfbKfun2hpcAAA&name=%E9%BB%91%E6%9A%97%E4%B9%8B%E6%98%9F"
+        "code": "G8xM-NbLemSZF7OJr9XslQZRv1FP_GkGjbzHSjX7CJ5FO4ygwc1qCVqJI6wWjOnk1kN4jsEssqVpSRAFbORP62TZR1bVjru-vPtoCcTDtgLk6Uk58JCZSCKTP5Ji9Qet6IkJ5Lm21BRIH4RAGuOyrTTO6Ml5_JPSk_srwVyZbt4qxenddtmVICjuShU6ij0xcVHmY31QfUxcsFBbUqaCmn7W71E5qUE4QQx5p8qUIUFcGIKKV78tFPAJ9g",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G8xM-NbLemSZF7OJr9XslQZRv1FP_GkGjbzHSjX7CJ5FO4ygwc1qCVqJI6wWjOnk1kN4jsEssqVpSRAFbORP62TZR1bVjru-vPtoCcTDtgLk6Uk58JCZSCKTP5Ji9Qet6IkJ5Lm21BRIH4RAGuOyrTTO6Ml5_JPSk_srwVyZbt4qxenddtmVICjuShU6ij0xcVHmY31QfUxcsFBbUqaCmn7W71E5qUE4QQx5p8qUIUFcGIKKV78tFPAJ9g&name=%E5%91%BD%E8%BF%90%E7%9A%84%E8%AF%B4%E4%B9%A6"
       }
     },
     {
-      "rank": 55,
-      "player": "此恨绵绵无绝期",
-      "score": 1475,
-      "month_games": 137,
-      "month_win_rate": 64.96350364963503,
+      "rank": 65,
+      "player": "冰糖雪黎",
+      "score": 1237,
+      "month_games": 4,
+      "month_win_rate": 75.0,
       "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
+        "name": "黑魔导混沌",
+        "main_category": "混沌",
         "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
+          "黑魔导",
+          "混沌"
         ],
-        "code": "GfdXYeGTDOTE9FLjfzt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R19GOxOVKCIPJZZUqxeaoDXMMrJMEbjyYeRL1GBI2WCdK7kcarwvYEOpLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5MbjgnSpUHwEGJ5ZDVjPjWuicpqeQVxVtQStRFShCgtaGdfU8An2A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfdXYeGTDOTE9FLjfzt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R19GOxOVKCIPJZZUqxeaoDXMMrJMEbjyYeRL1GBI2WCdK7kcarwvYEOpLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5MbjgnSpUHwEGJ5ZDVjPjWuicpqeQVxVtQStRFShCgtaGdfU8An2A&name=%E6%AD%A4%E6%81%A8%E7%BB%B5%E7%BB%B5%E6%97%A0%E7%BB%9D%E6%9C%9F"
+        "code": "F_xWZ6WmXFR5e8OaeJb5FglBg5rUErURDYMMMN4jr0ssqVdzylobORP63RvEdhklxKp9qyUXZV65dUAuUAWLalUA8TTt6iLJ3kQMTKQRSZ_JLi800cpBEapoj0qS4piul-5sxNDi1WRkvP4hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUvrI9tX-V9ahJVm1dh4ZL-Z1rVBg5q0ErURjYgs6lBEHoFNP2qGi0Q1YZgq3eonNUoQoKV78tAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F_xWZ6WmXFR5e8OaeJb5FglBg5rUErURDYMMMN4jr0ssqVdzylobORP63RvEdhklxKp9qyUXZV65dUAuUAWLalUA8TTt6iLJ3kQMTKQRSZ_JLi800cpBEapoj0qS4piul-5sxNDi1WRkvP4hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUvrI9tX-V9ahJVm1dh4ZL-Z1rVBg5q0ErURjYgs6lBEHoFNP2qGi0Q1YZgq3eonNUoQoKV78tAA&name=%E5%86%B0%E7%B3%96%E9%9B%AA%E9%BB%8E"
       }
     },
     {
-      "rank": 56,
+      "rank": 66,
+      "player": "第一枪，相思！",
+      "score": 1237,
+      "month_games": 1,
+      "month_win_rate": 0.0,
+      "deck": {
+        "name": "60黑魔导城之内混沌",
+        "main_category": "混沌",
+        "categories": [
+          "黑魔导",
+          "城之内",
+          "混沌"
+        ],
+        "code": "JOlM-Na6XFR5e8OaedR3iUi3yLApEVuHCU96tJ5KqlfggQygwc16CVqJDeI69cV7qbGOxOEssqVdzylobORP63RvEdhklxSp9qykXZV65dUAukAWLagvwLdKoB4iV9DeI5vM86ZfMl07eojSRSxxk7yICtCPCF8NA3IJ8VRS800dREhPJIOL06kERqmiPSpLimK6jIvak065ohlYgbqaPr6kJhhRpvxrLUdyUIvrI9pX-V9aylPbIz41rxcVHlX8zrXIK4q1UGDmsCmn7a71E5qlCFBpT90-",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=JOlM-Na6XFR5e8OaedR3iUi3yLApEVuHCU96tJ5KqlfggQygwc16CVqJDeI69cV7qbGOxOEssqVdzylobORP63RvEdhklxSp9qykXZV65dUAukAWLagvwLdKoB4iV9DeI5vM86ZfMl07eojSRSxxk7yICtCPCF8NA3IJ8VRS800dREhPJIOL06kERqmiPSpLimK6jIvak065ohlYgbqaPr6kJhhRpvxrLUdyUIvrI9pX-V9aylPbIz41rxcVHlX8zrXIK4q1UGDmsCmn7a71E5qlCFBpT90-&name=%E7%AC%AC%E4%B8%80%E6%9E%AA%EF%BC%8C%E7%9B%B8%E6%80%9D%EF%BC%81"
+      }
+    },
+    {
+      "rank": 67,
       "player": "笑敢与他换名姓发誓言",
-      "score": 1474,
-      "month_games": 107,
-      "month_win_rate": 72.89719626168224,
+      "score": 1237,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "耀圣奥义狱神",
         "main_category": "狱神",
@@ -982,11 +1176,29 @@
       }
     },
     {
-      "rank": 57,
+      "rank": 68,
+      "player": "你不要过来啊123",
+      "score": 1236,
+      "month_games": 8,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "G_WhnJiaZ8a2dFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrNMPIl6jAkbFc9qVqONV4XsCHUzv8KaEykESW-geKIkJ5Jns3ZQqaok0OLVZY9qAqdrEXl8yYxJ2MRxVTkd-wUMF1UK-Maj7jg0PkxuLmMmTQfAQYnlkNWLio81QStRGMdicwKaftYiQnkA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G_WhnJiaZ8a2dFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrNMPIl6jAkbFc9qVqONV4XsCHUzv8KaEykESW-geKIkJ5Jns3ZQqaok0OLVZY9qAqdrEXl8yYxJ2MRxVTkd-wUMF1UK-Maj7jg0PkxuLmMmTQfAQYnlkNWLio81QStRGMdicwKaftYiQnkA&name=%E4%BD%A0%E4%B8%8D%E8%A6%81%E8%BF%87%E6%9D%A5%E5%95%8A123"
+      }
+    },
+    {
+      "rank": 69,
       "player": "强丶少",
-      "score": 1473,
-      "month_games": 262,
-      "month_win_rate": 60.30534351145038,
+      "score": 1236,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -1000,11 +1212,28 @@
       }
     },
     {
-      "rank": 58,
+      "rank": 70,
+      "player": "艾恩亚菈",
+      "score": 1236,
+      "month_games": 2,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "E-eM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr0ssqVNnIn97mGVkn0m6ZwTpVu2qETbBOlXeCdK7xMpBF3IzOrwTpYSW2tabBOlMNgkLXQ1SE-vvP91snekDD3qEUZLz-Ic-CqY8L3qm_GspwTpVS-sj3Ff5X16gwc1ox2Jxgpp-1UoQoKV78tFPAJ90p-6f",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E-eM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr0ssqVNnIn97mGVkn0m6ZwTpVu2qETbBOlXeCdK7xMpBF3IzOrwTpYSW2tabBOlMNgkLXQ1SE-vvP91snekDD3qEUZLz-Ic-CqY8L3qm_GspwTpVS-sj3Ff5X16gwc1ox2Jxgpp-1UoQoKV78tFPAJ90p-6f&name=%E8%89%BE%E6%81%A9%E4%BA%9A%E8%8F%88"
+      }
+    },
+    {
+      "rank": 72,
       "player": "lu神",
-      "score": 1471,
-      "month_games": 77,
-      "month_win_rate": 79.22077922077922,
+      "score": 1235,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "耀圣奥义狱神",
         "main_category": "狱神",
@@ -1018,27 +1247,45 @@
       }
     },
     {
-      "rank": 59,
-      "player": "rnrztnj",
-      "score": 1471,
-      "month_games": 284,
-      "month_win_rate": 58.098591549295776,
+      "rank": 73,
+      "player": "lijiong262",
+      "score": 1235,
+      "month_games": 10,
+      "month_win_rate": 70.0,
       "deck": {
-        "name": "升月",
-        "main_category": "升月",
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
         "categories": [
-          "升月"
+          "狱神",
+          "奥义",
+          "耀圣"
         ],
-        "code": "FMmExLaHGxjRIUPZQ8hqv8xWd6prZzGXWszpMN4jsFxXuppZZUrbmGVk3MMrNBTT9qYI3HlDQafqISYo1mdX1HN5nnizHO2I7c02nXNENDi1WZWIG61kIZhNgmHylONk17Q_Cq5frFQvREI18DLii2jDWJC3_W_Pv1agwc1qCVqIuK91Rs5E_zcwys4FNP2qlCFB5T90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FMmExLaHGxjRIUPZQ8hqv8xWd6prZzGXWszpMN4jsFxXuppZZUrbmGVk3MMrNBTT9qYI3HlDQafqISYo1mdX1HN5nnizHO2I7c02nXNENDi1WZWIG61kIZhNgmHylONk17Q_Cq5frFQvREI18DLii2jDWJC3_W_Pv1agwc1qCVqIuK91Rs5E_zcwys4FNP2qlCFB5T90-A&name=rnrztnj"
+        "code": "GvhhnJieXFR5ZFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6jAkbFc9qV0RITxUcarwvYEOpnf4UyW-geEKmqJNDi1WWPagKnaxF5fMmMKwmBuE7GI4qpyO-X4ePKwUMF1UK-Maj7jg1zGTJoPgIMTyyGqmfGtdE5TU9QStRKMdicIKaftUNFogqUIUFTwCfg",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvhhnJieXFR5ZFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R16WWVKkSlTgYvNUBbORP73MMrJMPIl6jAkbFc9qV0RITxUcarwvYEOpnf4UyW-geEKmqJNDi1WWPagKnaxF5fMmMKwmBuE7GI4qpyO-X4ePKwUMF1UK-Maj7jg1zGTJoPgIMTyyGqmfGtdE5TU9QStRKMdicIKaftUNFogqUIUFTwCfg&name=lijiong262"
       }
     },
     {
-      "rank": 60,
+      "rank": 74,
+      "player": "Saiyaren",
+      "score": 1235,
+      "month_games": 3,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "三幻魔"
+        ],
+        "code": "E_SM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R19GOxOEssqVbhmHCbORP73MMrJDW-6Wk-tiarMMD4EzmLn2ey1iZSCJX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmx6CVqJOK91KBTT9uYI3Hg",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_SM-Na-v7FJe3w4wJbATLStc-fqDBzWG8R19GOxOEssqVbhmHCbORP73MMrJDW-6Wk-tiarMMD4EzmLn2ey1iZSCJX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmx6CVqJOK91KBTT9uYI3Hg&name=Saiyaren"
+      }
+    },
+    {
+      "rank": 75,
       "player": "Mr123",
-      "score": 1469,
-      "month_games": 62,
-      "month_win_rate": 74.19354838709677,
+      "score": 1234,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -1051,99 +1298,63 @@
       }
     },
     {
-      "rank": 61,
-      "player": "zaijiuke",
-      "score": 1468,
-      "month_games": 107,
-      "month_win_rate": 66.35514018691589,
+      "rank": 76,
+      "player": "rnrztnj",
+      "score": 1234,
+      "month_games": 4,
+      "month_win_rate": 25.0,
       "deck": {
-        "name": "烙印阿不思星辰",
-        "main_category": "星辰",
+        "name": "升月",
+        "main_category": "升月",
         "categories": [
-          "烙印",
-          "阿不思",
-          "星辰"
+          "升月"
         ],
-        "code": "GNhM-Na6qa_-qHLQ44Ft1R48O5owUvuujMzGq0toWK2LpG6gwc1qCVqIhwi_uG8R16WWVKmzkT_NzDKzwPJDUhd4_pPhS7yqTsg45vM8-CdK7QpcNUzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMus3if9lYgbsZ8a15BXFW1zDKzQU0_bXeonNUoQoLCsT90r35aAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GNhM-Na6qa_-qHLQ44Ft1R48O5owUvuujMzGq0toWK2LpG6gwc1qCVqIhwi_uG8R16WWVKmzkT_NzDKzwPJDUhd4_pPhS7yqTsg45vM8-CdK7QpcNUzH4WGQGTYyqGed2SOt1I0Zfbatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMus3if9lYgbsZ8a15BXFW1zDKzQU0_bXeonNUoQoLCsT90r35aAA&name=zaijiuke"
+        "code": "FMmExLaHGxjRIUPZQ8hqv8xWd6prZzGXWszpMN4jsFxXuppZZUrbmGVk3MMrNBTT9qYI3HlDQafqISYo1mdX1HN5nnizHO2I7c02nXNENDi1WZWIG61kIZhNgmHylONk17Q_Cq5frFQvREI18DLii2jDWJC3_W_Pv1agwc1qCVqIuK91Rs5E_zcwys4FNP2qlCFB5T90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FMmExLaHGxjRIUPZQ8hqv8xWd6prZzGXWszpMN4jsFxXuppZZUrbmGVk3MMrNBTT9qYI3HlDQafqISYo1mdX1HN5nnizHO2I7c02nXNENDi1WZWIG61kIZhNgmHylONk17Q_Cq5frFQvREI18DLii2jDWJC3_W_Pv1agwc1qCVqIuK91Rs5E_zcwys4FNP2qlCFB5T90-A&name=rnrztnj"
       }
     },
     {
-      "rank": 63,
-      "player": "珏瑜",
-      "score": 1464,
-      "month_games": 229,
-      "month_win_rate": 64.62882096069869,
+      "rank": 77,
+      "player": "此恨绵绵无绝期",
+      "score": 1234,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "60阿不思烙印",
-        "main_category": "烙印",
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
         "categories": [
-          "阿不思",
-          "烙印"
+          "狱神",
+          "奥义",
+          "耀圣"
         ],
-        "code": "J9jM-NbKYRbd1pSxzs6rB-3gXeOwUvuyjMzGqSaP2lWwSVqvB7mmltCyuYKUhti6RzaBdAUkbJLagwc1hvEdhRjsThLLKlSi4ii2zkT-9zDKzwPJDUipiLtMEbjyhX7olDRaIKoLwhVSdkGyACv5m1U4vVaO185HzDRzeZ5UXhV8zue1jEykETN-t0Eh28WqUDfCVQzzxSR1upsS2J6TbDwmGiJiJfC_dQOjD4p3Ti5Yg5eFTrmiGN6vLsrEDdUCSlBIK4q3oJWok4r3U4FNP213qJzh3uzeqUIUEA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=J9jM-NbKYRbd1pSxzs6rB-3gXeOwUvuyjMzGqSaP2lWwSVqvB7mmltCyuYKUhti6RzaBdAUkbJLagwc1hvEdhRjsThLLKlSi4ii2zkT-9zDKzwPJDUipiLtMEbjyhX7olDRaIKoLwhVSdkGyACv5m1U4vVaO185HzDRzeZ5UXhV8zue1jEykETN-t0Eh28WqUDfCVQzzxSR1upsS2J6TbDwmGiJiJfC_dQOjD4p3Ti5Yg5eFTrmiGN6vLsrEDdUCSlBIK4q3oJWok4r3U4FNP213qJzh3uzeqUIUEA&name=%E7%8F%8F%E7%91%9C"
+        "code": "GfpXYeGTDOTE9FLjfzt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R19GOxOVKCIPJZZUqxeaoDXMMrJMEbjyYeRL1GBI2WCdK7kcarwvYEOpLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5MbjgnSpUHwEGJ5ZDVjPjWuicpqeQVxVqY4DveglaiLivdTgU0_aqUIUFrQzr6ngE-wA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfpXYeGTDOTE9FLjfzt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaroS7hqDBzWG8R19GOxOVKCIPJZZUqxeaoDXMMrJMEbjyYeRL1GBI2WCdK7kcarwvYEOpLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5MbjgnSpUHwEGJ5ZDVjPjWuicpqeQVxVqY4DveglaiLivdTgU0_aqUIUFrQzr6ngE-wA&name=%E6%AD%A4%E6%81%A8%E7%BB%B5%E7%BB%B5%E6%97%A0%E7%BB%9D%E6%9C%9F"
       }
     },
     {
-      "rank": 64,
-      "player": "小梦白",
-      "score": 1464,
-      "month_games": 214,
-      "month_win_rate": 60.2803738317757,
+      "rank": 78,
+      "player": "aoliao",
+      "score": 1233,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "60刻魔混沌巳剑",
-        "main_category": "巳剑",
+        "name": "奥义神艺狱神",
+        "main_category": "狱神",
         "categories": [
-          "刻魔",
-          "混沌",
-          "巳剑"
+          "奥义",
+          "神艺",
+          "狱神"
         ],
-        "code": "IvjLio83eHNPOFrw0xb5FgXPmOCzvKpZNvAL2mqj_0iq0GpNbBJ1Bg5r0ErUSG8R16WWVKu55S0N0gsqbORP9EvosFhklxSp9qyrBOlK4y3DNWmpZojHGpjLqgFzeAERVAFi2q9rFU5uQVeqxQ0Rk7yIHgnSu0iPw8peaaOVj1hQmtbxhc1PzKVysj2KLT7NjPrRZfWhqy9_OhWTYcKD4CDGM83FJvxrLV8dj2vrI9pBLMGWCmn7Uim59Rgjce7vUTmqUIUFcGIKKngE_OU_dPg",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IvjLio83eHNPOFrw0xb5FgXPmOCzvKpZNvAL2mqj_0iq0GpNbBJ1Bg5r0ErUSG8R16WWVKu55S0N0gsqbORP9EvosFhklxSp9qyrBOlK4y3DNWmpZojHGpjLqgFzeAERVAFi2q9rFU5uQVeqxQ0Rk7yIHgnSu0iPw8peaaOVj1hQmtbxhc1PzKVysj2KLT7NjPrRZfWhqy9_OhWTYcKD4CDGM83FJvxrLV8dj2vrI9pBLMGWCmn7Uim59Rgjce7vUTmqUIUFcGIKKngE_OU_dPg&name=%E5%B0%8F%E6%A2%A6%E7%99%BD"
+        "code": "HsRhnJicZ8a10TlNT5Cp-6VOtd6opcb9dvU7rfIfhFB4i6LofaBa1Uw1XQl3DUGDmsN4jr1xXupJZZUqS1zeY2cif2uYZWSYeRL1c9qVsaVSITQKyYgRHu5RxqvCxRrV2OiuFYmUgiS0DQkqpYZJZjamiZ7N2WnYtescsrZQtIHUw10gxeaBZ0D4CDEt9MZJvxrLX1ke0nlkNXoJWolGOxOG5hlZJXvy0A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HsRhnJicZ8a10TlNT5Cp-6VOtd6opcb9dvU7rfIfhFB4i6LofaBa1Uw1XQl3DUGDmsN4jr1xXupJZZUqS1zeY2cif2uYZWSYeRL1c9qVsaVSITQKyYgRHu5RxqvCxRrV2OiuFYmUgiS0DQkqpYZJZjamiZ7N2WnYtescsrZQtIHUw10gxeaBZ0D4CDEt9MZJvxrLX1ke0nlkNXoJWolGOxOG5hlZJXvy0A&name=aoliao"
       }
     },
     {
-      "rank": 65,
-      "player": "椰羊超棒男友",
-      "score": 1464,
-      "month_games": 158,
-      "month_win_rate": 60.12658227848101,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FefYEuCNgnSfrBOlAT5HF4aE_EB4J0n-G8R2K4r3UpxXuqJZZUqbORP9XMMrNMEbjyfSbqXBOlWxzeZ521QibYJ0q7EykEdcjM6fBOlhNOuaIsE6Uw2CQtdocWqzKxA3UX1bCthyvkX3n-6jJefxDnwVTHhe9WGgv9r5e9fV_lfXqDBzXoJWolTFywYFNP2qGi0QVKEKDyn7p8A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FefYEuCNgnSfrBOlAT5HF4aE_EB4J0n-G8R2K4r3UpxXuqJZZUqbORP9XMMrNMEbjyfSbqXBOlWxzeZ521QibYJ0q7EykEdcjM6fBOlhNOuaIsE6Uw2CQtdocWqzKxA3UX1bCthyvkX3n-6jJefxDnwVTHhe9WGgv9r5e9fV_lfXqDBzXoJWolTFywYFNP2qGi0QVKEKDyn7p8A&name=%E6%A4%B0%E7%BE%8A%E8%B6%85%E6%A3%92%E7%94%B7%E5%8F%8B"
-      }
-    },
-    {
-      "rank": 66,
-      "player": "影之诗好玩",
-      "score": 1463,
-      "month_games": 215,
-      "month_win_rate": 63.72093023255814,
-      "deck": {
-        "name": "60黑魔导混沌魔女术",
-        "main_category": "魔女术",
-        "categories": [
-          "黑魔导",
-          "混沌",
-          "魔女术"
-        ],
-        "code": "IenM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOatBK1EhvEdelllSphtLYCHTU8V7g0ddzylobORP93MMrNujeI7DJLilT7VlZdUAukpHT7tzu5FQBYtsGot50qgHicZAeBZO8iB4J0rvPbWj2JlII0vNNHKQRGrXFMV1CSiLVhXKHSVysj2kKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs1FxUeaoJWokCmn7VDRaI13qJzVKEKCp4BPthQjEvKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IenM-Na_eHNPGhNwqJb5FgwuUW6lLyqBcLxgCVk1FdQYOatBK1EhvEdelllSphtLYCHTU8V7g0ddzylobORP93MMrNujeI7DJLilT7VlZdUAukpHT7tzu5FQBYtsGot50qgHicZAeBZO8iB4J0rvPbWj2JlII0vNNHKQRGrXFMV1CSiLVhXKHSVysj2kKJiJo-vqQmGFGq7Jv9D8NVKJYlSU341lq_yvsUJKs1FxUeaoJWokCmn7VDRaI13qJzVKEKCp4BPthQjEvKfunw&name=%E5%BD%B1%E4%B9%8B%E8%AF%97%E5%A5%BD%E7%8E%A9"
-      }
-    },
-    {
-      "rank": 67,
-      "player": "宇佐见梅莉",
-      "score": 1462,
-      "month_games": 241,
-      "month_win_rate": 61.82572614107884,
+      "rank": 79,
+      "player": "祈夏",
+      "score": 1233,
+      "month_games": 2,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "海皇亚特兰蒂斯",
         "main_category": "亚特兰蒂斯",
@@ -1151,16 +1362,16 @@
           "海皇",
           "亚特兰蒂斯"
         ],
-        "code": "FKtvTJMi9nE12duTkdXslQcE6UXRt5jqRr9hG8incdQYOaw3iOvSyypVlJEAVs5E_uVwxFd9efbYE4mHUk58JiZSCKTP5Ja9Qet1zbagokD8IgDXHYwG2hSrTTO8npSf6V4K5Mt28VYvTuvYJ0qmM-Na7G-qD6glaiVMXLBnFe6kxjsThBTT9qGPNPlShCgqeAT7ZT90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FKtvTJMi9nE12duTkdXslQcE6UXRt5jqRr9hG8incdQYOaw3iOvSyypVlJEAVs5E_uVwxFd9efbYE4mHUk58JiZSCKTP5Ja9Qet1zbagokD8IgDXHYwG2hSrTTO8npSf6V4K5Mt28VYvTuvYJ0qmM-Na7G-qD6glaiVMXLBnFe6kxjsThBTT9qGPNPlShCgqeAT7ZT90-A&name=%E5%AE%87%E4%BD%90%E8%A7%81%E6%A2%85%E8%8E%89"
+        "code": "GsVvTJMi9nE1-r2SoMo36in_jSDRt5jpRr9hG8incdQYOa9BK1EUdYLRnTyayG8R2KWWVK0pIgCtnIn-bJso6mCNx5bVjru-vPtuIkJ4wE4mHbAXJ0pJz4STP5Ji9Qet1zbagokD8IgDXHZVppndGS8_knpSf2V4K5Mt28VYvTuu2zKkBR3JQqdRR6Yz41tRzpYVgU0_aoaLRFu9ROY",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GsVvTJMi9nE1-r2SoMo36in_jSDRt5jpRr9hG8incdQYOa9BK1EUdYLRnTyayG8R2KWWVK0pIgCtnIn-bJso6mCNx5bVjru-vPtuIkJ4wE4mHbAXJ0pJz4STP5Ji9Qet1zbagokD8IgDXHZVppndGS8_knpSf2V4K5Mt28VYvTuu2zKkBR3JQqdRR6Yz41tRzpYVgU0_aoaLRFu9ROY&name=%E7%A5%88%E5%A4%8F"
       }
     },
     {
-      "rank": 68,
-      "player": "玩一辈子乐队",
-      "score": 1462,
-      "month_games": 78,
-      "month_win_rate": 67.94871794871794,
+      "rank": 80,
+      "player": "takashiroaya",
+      "score": 1233,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -1169,134 +1380,16 @@
           "奥义",
           "耀圣"
         ],
-        "code": "GvqhnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rUErUSG8R19GOxOEssqVIlKnAxeaoC2cif3uYZWSYeRL1c9qV-CdK7UcarwvYEOpwTpWqW-geEKmqJNDi1WWPagKnaxF5fMmMKdjEcVU5HfMFDBdVCvjGo-44ND5MbjgnSpUHwEGJvxrKTyyGrGfGtdE5TU67ep3ZxXupQKaftkoJweqUIUFK9-WingE-6U_dPg",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvqhnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rUErUSG8R19GOxOEssqVIlKnAxeaoC2cif3uYZWSYeRL1c9qV-CdK7UcarwvYEOpwTpWqW-geEKmqJNDi1WWPagKnaxF5fMmMKdjEcVU5HfMFDBdVCvjGo-44ND5MbjgnSpUHwEGJvxrKTyyGrGfGtdE5TU67ep3ZxXupQKaftkoJweqUIUFK9-WingE-6U_dPg&name=%E7%8E%A9%E4%B8%80%E8%BE%88%E5%AD%90%E4%B9%90%E9%98%9F"
+        "code": "GPihnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16WWVK8XmqAtnIn-7mGVkmHkS9XPaldESE8VHGq8L2BDqxMpBElvoHhM9m7KFTVEmhxarJ2sReXzJjC0yZa5OxiOKqcjv2ChguqhXxja16zQh8mNxcxkyaD4CDE8shq5cVHlROU1PUErUSBTT9rd6ic1ShCgqeAT8pT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPihnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R16WWVK8XmqAtnIn-7mGVkmHkS9XPaldESE8VHGq8L2BDqxMpBElvoHhM9m7KFTVEmhxarJ2sReXzJjC0yZa5OxiOKqcjv2ChguqhXxja16zQh8mNxcxkyaD4CDE8shq5cVHlROU1PUErUSBTT9rd6ic1ShCgqeAT8pT90-A&name=takashiroaya"
       }
     },
     {
-      "rank": 69,
-      "player": "超高校级の雷火大王",
-      "score": 1459,
-      "month_games": 92,
-      "month_win_rate": 66.30434782608695,
-      "deck": {
-        "name": "黑魔导混沌",
-        "main_category": "混沌",
-        "categories": [
-          "黑魔导",
-          "混沌"
-        ],
-        "code": "GfhWZ6WqZ8a18uKjzd4c08ajvEmlvkWDUGDmtQStRENgwww3iOvSyypV3PKWhs5E_rdG8R2GSXEqn2rJRdlXrl1QC5uH9BigCxbUqgHiadvURZO8iArQjwiLzTRykERq2iPSpLimK6X7mzE0OLVZDnwVTSFExE0fX1ITDCjVdk3-h-GqlN-NZSjuShF9ZHtK_yvrTPjWu0ErUSBTT9urDMFe71E5qlCFBU8An3yn7p8",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfhWZ6WqZ8a18uKjzd4c08ajvEmlvkWDUGDmtQStRENgwww3iOvSyypV3PKWhs5E_rdG8R2GSXEqn2rJRdlXrl1QC5uH9BigCxbUqgHiadvURZO8iArQjwiLzTRykERq2iPSpLimK6X7mzE0OLVZDnwVTSFExE0fX1ITDCjVdk3-h-GqlN-NZSjuShF9ZHtK_yvrTPjWu0ErUSBTT9urDMFe71E5qlCFBU8An3yn7p8&name=%E8%B6%85%E9%AB%98%E6%A0%A1%E7%BA%A7%E3%81%AE%E9%9B%B7%E7%81%AB%E5%A4%A7%E7%8E%8B"
-      }
-    },
-    {
-      "rank": 70,
-      "player": "吕paul",
-      "score": 1458,
-      "month_games": 118,
-      "month_win_rate": 66.94915254237289,
-      "deck": {
-        "name": "三幻魔",
-        "main_category": "三幻魔",
-        "categories": [
-          "三幻魔"
-        ],
-        "code": "E_vX9ikvb4cYEtgJlpWufP1Bg5rDeI69Y0FlO4r3UkssqVbhmHCbORP73MMrLSfWxNVmGB_BOld4EzmLn2ey1CZSCJX6Y86Hh2s0dKp0LZGFXYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eNnkmxV2HhlGOA72oJWojGxBZ1KCIPQKaftjBG48qUIUFTwCfbKfun2hpcAAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_vX9ikvb4cYEtgJlpWufP1Bg5rDeI69Y0FlO4r3UkssqVbhmHCbORP73MMrLSfWxNVmGB_BOld4EzmLn2ey1CZSCJX6Y86Hh2s0dKp0LZGFXYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eNnkmxV2HhlGOA72oJWojGxBZ1KCIPQKaftjBG48qUIUFTwCfbKfun2hpcAAA&name=%E5%90%95paul"
-      }
-    },
-    {
-      "rank": 71,
-      "player": "1板蓝根",
-      "score": 1458,
-      "month_games": 223,
-      "month_win_rate": 63.228699551569505,
-      "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
-        "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
-        ],
-        "code": "GPehnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVQvNUBbORP6mHkS9RgSNngnSu5HGq8L2BDqcE6VqlvoHhCpqiTQ4tVlj2oCp2sReXzJjCnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ayk8shqonKanox2Jx3MMrKBTT9qpQhQVPAJ91DS4AA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPehnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVQvNUBbORP6mHkS9RgSNngnSu5HGq8L2BDqcE6VqlvoHhCpqiTQ4tVlj2oCp2sReXzJjCnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ayk8shqonKanox2Jx3MMrKBTT9qpQhQVPAJ91DS4AA&name=1%E6%9D%BF%E8%93%9D%E6%A0%B9"
-      }
-    },
-    {
-      "rank": 62,
-      "player": "主流的犬",
-      "score": 1465,
-      "month_games": 150,
-      "month_win_rate": 62.666666666666664,
-      "deck": {
-        "name": "三幻魔",
-        "main_category": "三幻魔",
-        "categories": [
-          "三幻魔"
-        ],
-        "code": "E_hXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R2ClBEHkssqV7hmHCbORP93MMrPSfWxPVmGB7BOld4EzmLn2ey1iZSCNX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxjPjWzlxUeZoJWolGOxOoFNP2qlCFBU8An5Sn7p8A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_hXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R2ClBEHkssqV7hmHCbORP93MMrPSfWxPVmGB7BOld4EzmLn2ey1iZSCNX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxjPjWzlxUeZoJWolGOxOoFNP2qlCFBU8An5Sn7p8A&name=%E4%B8%BB%E6%B5%81%E7%9A%84%E7%8A%AC"
-      }
-    },
-    {
-      "rank": 72,
-      "player": "光子卿",
-      "score": 1455,
-      "month_games": 102,
-      "month_win_rate": 64.70588235294117,
-      "deck": {
-        "name": "刻魔破械",
-        "main_category": "破械",
-        "categories": [
-          "刻魔",
-          "破械"
-        ],
-        "code": "HO1M-Na6B4BZmC5Jr6dCQHajneIufMcHPCRxTaus0028AvSgwc1aCVqImQVpBPEAbizI9yUkPcIQ3iOvSyypU2cif3NEkHyqC8IWIjdaIQIAYUPP2yvqOj_wTpXdAqXm8TKQRrLxbfZypX2rHrChNa3jDL386F95_utmot3Xybme2MW81KNq1ifdoRIuSpEq-Ox7YiUdEglmDJM-Na6oMHNUuvunQKaftUNFog3eonNCBADCGPNPpM_klqlCFBSvfloprldtlP3T4A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HO1M-Na6B4BZmC5Jr6dCQHajneIufMcHPCRxTaus0028AvSgwc1aCVqImQVpBPEAbizI9yUkPcIQ3iOvSyypU2cif3NEkHyqC8IWIjdaIQIAYUPP2yvqOj_wTpXdAqXm8TKQRrLxbfZypX2rHrChNa3jDL386F95_utmot3Xybme2MW81KNq1ifdoRIuSpEq-Ox7YiUdEglmDJM-Na6oMHNUuvunQKaftUNFog3eonNCBADCGPNPpM_klqlCFBSvfloprldtlP3T4A&name=%E5%85%89%E5%AD%90%E5%8D%BF"
-      }
-    },
-    {
-      "rank": 73,
-      "player": "愿者",
-      "score": 1455,
-      "month_games": 94,
-      "month_win_rate": 70.2127659574468,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FOdM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr1xXupJZZUqbORP73MMrJPpN0zgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa9sE6UwnwXntDVIT6-8_3WHvUIoyXn8bsp10m_GspF78i7gnSql9ZHtK_yvrjPjWvqDBzWjHYnECmn7VPAJ98p-6fqGlwAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOdM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr1xXupJZZUqbORP73MMrJPpN0zgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa9sE6UwnwXntDVIT6-8_3WHvUIoyXn8bsp10m_GspF78i7gnSql9ZHtK_yvrjPjWvqDBzWjHYnECmn7VPAJ98p-6fqGlwAA&name=%E6%84%BF%E8%80%85"
-      }
-    },
-    {
-      "rank": 74,
-      "player": "集换社Pro123",
-      "score": 1454,
-      "month_games": 327,
-      "month_win_rate": 61.46788990825688,
-      "deck": {
-        "name": "刻魔破械",
-        "main_category": "破械",
-        "categories": [
-          "刻魔",
-          "破械"
-        ],
-        "code": "GdlA8AszBck15OhIDtRzvEXPmODnhI4ptXWaabeAXtQYOapkFaQTxAG4syPcmG8R164r3UmMdicJZZUqbORP7miSD6VBeEKh5-2fBOld8CpebxMpBFJn8ktZeLb7OVK-1Y9YUMvfzoX3n-6nB0WFs1Fu6-Tcz2xi3mp92hEy5KkSr47HtiJR0SCWYMoz41rrivdS7mGVkgpp-1u9ROeECAGFShCgpXvy0pT90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GdlA8AszBck15OhIDtRzvEXPmODnhI4ptXWaabeAXtQYOapkFaQTxAG4syPcmG8R164r3UmMdicJZZUqbORP7miSD6VBeEKh5-2fBOld8CpebxMpBFJn8ktZeLb7OVK-1Y9YUMvfzoX3n-6nB0WFs1Fu6-Tcz2xi3mp92hEy5KkSr47HtiJR0SCWYMoz41rrivdS7mGVkgpp-1u9ROeECAGFShCgpXvy0pT90-A&name=%E9%9B%86%E6%8D%A2%E7%A4%BEPro123"
-      }
-    },
-    {
-      "rank": 75,
+      "rank": 81,
       "player": "南尘0313",
-      "score": 1454,
-      "month_games": 108,
-      "month_win_rate": 66.66666666666667,
+      "score": 1232,
+      "month_games": 3,
+      "month_win_rate": 33.333333333333336,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -1310,173 +1403,29 @@
       }
     },
     {
-      "rank": 76,
-      "player": "羽炎",
-      "score": 1453,
-      "month_games": 105,
-      "month_win_rate": 62.857142857142854,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FepM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R164r3VGMdicJZZUqbORP9XMMrNPpN0zgnSrZbzSu7aoRNsE6VdYJ0rvEykEXcjM6fBOlhWCdKYbBIWuiziEhaHEvy-8_3Wyd6QMPeoRRkvP43ZTrtDnwVTHhe9U341lr6yPaV_lfWmfGteLio82oMHNaglaiNMXLBgU0_apQThBwTpXapQhQVPAJ9gA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FepM-Na-wJcEbBOk_WCdKAaE_EB4J0n-G8R164r3VGMdicJZZUqbORP9XMMrNPpN0zgnSrZbzSu7aoRNsE6VdYJ0rvEykEXcjM6fBOlhWCdKYbBIWuiziEhaHEvy-8_3Wyd6QMPeoRRkvP43ZTrtDnwVTHhe9U341lr6yPaV_lfWmfGteLio82oMHNaglaiNMXLBgU0_apQThBwTpXapQhQVPAJ9gA&name=%E7%BE%BD%E7%82%8E"
-      }
-    },
-    {
-      "rank": 77,
-      "player": "gorapaduck",
-      "score": 1451,
-      "month_games": 167,
-      "month_win_rate": 64.07185628742515,
-      "deck": {
-        "name": "耀圣狱神奥义神艺",
-        "main_category": "神艺",
-        "categories": [
-          "耀圣",
-          "狱神",
-          "奥义",
-          "神艺"
-        ],
-        "code": "IOthnJiaZ8a14hU_dKnWu9kUuN-u3qd1vkPwig8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypUlrm8xs5E_qYeRL1GBI2K57UrY0qkR4J0rtAiPd0jjVeGOiuFOCdK1xMpBEloGhJrQzr6qlhklmNqaJns3ZcE6U1RyytlD5Mbi-Tcz3BOlSoPgIMTfjWUxPxbJwTpUy-sj2lf5X1p5ZDVTPjWvFxUeWoJWoi4r3UqMdicIKaftTBG48pQThBUoQoKngE-6hpcAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IOthnJiaZ8a14hU_dKnWu9kUuN-u3qd1vkPwig8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypUlrm8xs5E_qYeRL1GBI2K57UrY0qkR4J0rtAiPd0jjVeGOiuFOCdK1xMpBEloGhJrQzr6qlhklmNqaJns3ZcE6U1RyytlD5Mbi-Tcz3BOlSoPgIMTfjWUxPxbJwTpUy-sj2lf5X1p5ZDVTPjWvFxUeWoJWoi4r3UqMdicIKaftTBG48pQThBUoQoKngE-6hpcAA&name=gorapaduck"
-      }
-    },
-    {
-      "rank": 78,
-      "player": "电子龙小糕手",
-      "score": 1449,
-      "month_games": 123,
-      "month_win_rate": 63.41463414634146,
-      "deck": {
-        "name": "60巨大战舰水晶机巧地机FTK",
-        "main_category": "FTK",
-        "categories": [
-          "巨大战舰",
-          "水晶机巧",
-          "地机",
-          "FTK"
-        ],
-        "code": "I9ZTy-Mqr5qbUZ4M9I0D8PpqwP7lxUeZCcS_CrBr5kUOgyNzO4PwaM70wtkTJBob_EYqtXVS6lMpHA_mXRCq7qDBzWoJWoiWTSWufJ_R4QiTbhvEdi3t0fBLLKlbZyJ_kVMRd7JWVnZtVOLGBpx3wTpXeErres8Lme9fLUXZE38yzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HXM-NbOXGYK2glaiUY7E61YZgriZSCI",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I9ZTy-Mqr5qbUZ4M9I0D8PpqwP7lxUeZCcS_CrBr5kUOgyNzO4PwaM70wtkTJBob_EYqtXVS6lMpHA_mXRCq7qDBzWoJWoiWTSWufJ_R4QiTbhvEdi3t0fBLLKlbZyJ_kVMRd7JWVnZtVOLGBpx3wTpXeErres8Lme9fLUXZE38yzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HXM-NbOXGYK2glaiUY7E61YZgriZSCI&name=%E7%94%B5%E5%AD%90%E9%BE%99%E5%B0%8F%E7%B3%95%E6%89%8B"
-      }
-    },
-    {
-      "rank": 79,
-      "player": "南工程小新",
-      "score": 1447,
-      "month_games": 226,
-      "month_win_rate": 61.50442477876106,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FulM-Na-wJcEbBOk_WCdKA1Bg5qvkcXhoT8QHgnSf4bxHXrivdSYx2JylllSts5E_qfSbpnBOlW7aoRNsE6Vd4J0ruEykEVcjM6fBOlhOCdLDS21rTYJ0phsEha6GqQn195_utk70gYe9QijJefxDnwVTHhe9U341luCdKqX1ke2r_K-tM-Na8grirYxwHe1BK1EYx2JzApp-1UoQoKngE--U_dPgA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FulM-Na-wJcEbBOk_WCdKA1Bg5qvkcXhoT8QHgnSf4bxHXrivdSYx2JylllSts5E_qfSbpnBOlW7aoRNsE6Vd4J0ruEykEVcjM6fBOlhOCdLDS21rTYJ0phsEha6GqQn195_utk70gYe9QijJefxDnwVTHhe9U341luCdKqX1ke2r_K-tM-Na8grirYxwHe1BK1EYx2JzApp-1UoQoKngE--U_dPgA&name=%E5%8D%97%E5%B7%A5%E7%A8%8B%E5%B0%8F%E6%96%B0"
-      }
-    },
-    {
-      "rank": 80,
-      "player": "龟则胜利",
-      "score": 1447,
-      "month_games": 52,
-      "month_win_rate": 78.84615384615384,
-      "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
-        "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
-        ],
-        "code": "GvlhnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R1-4r3UkssqVIlKnAxeaoC2cif3uYZWSYeRL1GBI2K57UrsE6V2o41XhewIdSW-geEKmqJNDi1WWPagKnaxF5fMmMLTJlrk7GI4qpyO-YKGC6qFfGNR9xwaHyY3HBOlSoPgIMTyyGrGfGtdE5TU8Y4DvaglaiUY7E4gU0_aqUIUFTwCfdKfunwA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvlhnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R1-4r3UkssqVIlKnAxeaoC2cif3uYZWSYeRL1GBI2K57UrsE6V2o41XhewIdSW-geEKmqJNDi1WWPagKnaxF5fMmMLTJlrk7GI4qpyO-YKGC6qFfGNR9xwaHyY3HBOlSoPgIMTyyGrGfGtdE5TU8Y4DvaglaiUY7E4gU0_aqUIUFTwCfdKfunwA&name=%E9%BE%9F%E5%88%99%E8%83%9C%E5%88%A9"
-      }
-    },
-    {
-      "rank": 81,
-      "player": "久 远",
-      "score": 1446,
-      "month_games": 317,
-      "month_win_rate": 64.98422712933754,
-      "deck": {
-        "name": "60巨大战舰水晶机巧地机FTK",
-        "main_category": "FTK",
-        "categories": [
-          "巨大战舰",
-          "水晶机巧",
-          "地机",
-          "FTK"
-        ],
-        "code": "I9ZTy-Mqr5qbUaB-H81YH9gnEvwqwa-ZFDoMjczuD8GjO9MLZEyQaG_xGKrV1UupTKRwP5l0Qqu6gwc1SyaS1z5P6PCESbbe3R8EssqVtnIn9RUxF2mCNx7ZKys699IjmLCAcs2qnFjA0474J0rvCV1vWeFzPdTX2L9fLUXZE38yzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HWoJWolTFywe5hlZasMwVxMpBEle_LQ",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I9ZTy-Mqr5qbUaB-H81YH9gnEvwqwa-ZFDoMjczuD8GjO9MLZEyQaG_xGKrV1UupTKRwP5l0Qqu6gwc1SyaS1z5P6PCESbbe3R8EssqVtnIn9RUxF2mCNx7ZKys699IjmLCAcs2qnFjA0474J0rvCV1vWeFzPdTX2L9fLUXZE38yzoCItfh48rYFK8VJJ4xbZGFXS8dEUqg3hpKsT4qAI9OkUHi-Mo_7MS0vGop85HWoJWolTFywe5hlZasMwVxMpBEle_LQ&name=%E4%B9%85%20%E8%BF%9C"
-      }
-    },
-    {
       "rank": 82,
-      "player": "集换社Pro灵久",
-      "score": 1444,
-      "month_games": 62,
-      "month_win_rate": 72.58064516129032,
+      "player": "小梦白",
+      "score": 1232,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "60阿不思烙印",
-        "main_category": "烙印",
+        "name": "60刻魔混沌巳剑",
+        "main_category": "巳剑",
         "categories": [
-          "阿不思",
-          "烙印"
+          "刻魔",
+          "混沌",
+          "巳剑"
         ],
-        "code": "KtlM-NbKXFR5swi27rSljnXLnJezqsH6eBd4y8C7x2Cl92UZmY1STR-0q2CStV4Pc00toWVzBSkNsXSNbYukdWgXQFJGyS2oMHNUbxHXo3iOxSyypWouIots5E_uB5IakVMRd5gjceUK_dFIaLRBVBeEKqTsg2QAV_M2qnFzkfMNHN5nlReFXzO57WPBOldqlCFBZv1ugkO3i1Sgb4SqGeeKSOt1MNETES-F-6xTdUZwTpTSB0YfFO6cXLEHLwqdc0QxvV5dlYgbsZ8a10uKjzdBK1EXFe6muK91SBTT9qRTc-lDRaId3qJz",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=KtlM-NbKXFR5swi27rSljnXLnJezqsH6eBd4y8C7x2Cl92UZmY1STR-0q2CStV4Pc00toWVzBSkNsXSNbYukdWgXQFJGyS2oMHNUbxHXo3iOxSyypWouIots5E_uB5IakVMRd5gjceUK_dFIaLRBVBeEKqTsg2QAV_M2qnFzkfMNHN5nlReFXzO57WPBOldqlCFBZv1ugkO3i1Sgb4SqGeeKSOt1MNETES-F-6xTdUZwTpTSB0YfFO6cXLEHLwqdc0QxvV5dlYgbsZ8a10uKjzdBK1EXFe6muK91SBTT9qRTc-lDRaId3qJz&name=%E9%9B%86%E6%8D%A2%E7%A4%BEPro%E7%81%B5%E4%B9%85"
+        "code": "IvjLio83eHNPOFrw0xb5FgXPmOCzvKpZNvAL2mqj_0iq0GpNbBJ1Bg5r0ErUSG8R16WWVKu55S0N0gsqbORP9EvosFhklxSp9qyrBOlK4y3DNWmpZojHGpjLqgFzeAERVAFi2q9rFU5uQVeqxQ0Rk7yIHgnSu0iPw8peaaOVj1hQmtbxhc1PzKVysj2KLT7NjPrRZfWhqy9_OhWTYcKD4CDGM83FJvxrLV8dj2vrI9pBLMGWCmn7Uim59Rgjce7vUTmqUIUFcGIKKngE_OU_dPg",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IvjLio83eHNPOFrw0xb5FgXPmOCzvKpZNvAL2mqj_0iq0GpNbBJ1Bg5r0ErUSG8R16WWVKu55S0N0gsqbORP9EvosFhklxSp9qyrBOlK4y3DNWmpZojHGpjLqgFzeAERVAFi2q9rFU5uQVeqxQ0Rk7yIHgnSu0iPw8peaaOVj1hQmtbxhc1PzKVysj2KLT7NjPrRZfWhqy9_OhWTYcKD4CDGM83FJvxrLV8dj2vrI9pBLMGWCmn7Uim59Rgjce7vUTmqUIUFcGIKKngE_OU_dPg&name=%E5%B0%8F%E6%A2%A6%E7%99%BD"
       }
     },
     {
       "rank": 83,
-      "player": "我绽放像野火燎原",
-      "score": 1443,
-      "month_games": 140,
-      "month_win_rate": 59.285714285714285,
-      "deck": {
-        "name": "刻魔破械",
-        "main_category": "破械",
-        "categories": [
-          "刻魔",
-          "破械"
-        ],
-        "code": "GvVM-Na6B4BZmC5JrydCQHajneIufMcHPCRxTaus0028Avagwc1TIK0gniANxZke5MN4jsVxXupMY7E5SyypW2cif3NEkHyqC8IVDz9s-CdK74FS83iZSCKTP5Jay8W32cqV9qx6woZe_nQvvP91ODosLZqLd18m5ntjFvNT7tCIlyVIlLkqRTAi5AFfHY9sRKOiQSzBlUErUSBTT9qpQhQUr35aUp-6fA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvVM-Na6B4BZmC5JrydCQHajneIufMcHPCRxTaus0028Avagwc1TIK0gniANxZke5MN4jsVxXupMY7E5SyypW2cif3NEkHyqC8IVDz9s-CdK74FS83iZSCKTP5Jay8W32cqV9qx6woZe_nQvvP91ODosLZqLd18m5ntjFvNT7tCIlyVIlLkqRTAi5AFfHY9sRKOiQSzBlUErUSBTT9qpQhQUr35aUp-6fA&name=%E6%88%91%E7%BB%BD%E6%94%BE%E5%83%8F%E9%87%8E%E7%81%AB%E7%87%8E%E5%8E%9F"
-      }
-    },
-    {
-      "rank": 84,
-      "player": "aoliao",
-      "score": 1441,
-      "month_games": 125,
-      "month_win_rate": 63.2,
-      "deck": {
-        "name": "耀圣奥义狱神神艺",
-        "main_category": "神艺",
-        "categories": [
-          "耀圣",
-          "奥义",
-          "狱神",
-          "神艺"
-        ],
-        "code": "HtxhnJiaZ8a18hU_dKnWu9UUuN-u3qd1vkPwkg8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypVFrm8xs5E_qYeRL1GBI2MaVSITQKyYgRHu5RxqvDHRXCnBOla4mUgiS0DQkqpYZJZjamiZ7N2WFaZatOxa9o5ZWyvNAs5wTpUsD4CDE341luCdKmX1ke0nlkNVs8k2KZ8a1-glaiMY7E4hyLeg3MMrJMEbjyhotEUuWPhKlCFBa0M6-uDEFFK9-WgA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HtxhnJiaZ8a18hU_dKnWu9UUuN-u3qd1vkPwkg8RdFxpIULofaBa1Uw1XQl3DUGDmrc68gobxHXrivdSSyypVFrm8xs5E_qYeRL1GBI2MaVSITQKyYgRHu5RxqvDHRXCnBOla4mUgiS0DQkqpYZJZjamiZ7N2WFaZatOxa9o5ZWyvNAs5wTpUsD4CDE341luCdKmX1ke0nlkNVs8k2KZ8a1-glaiMY7E4hyLeg3MMrJMEbjyhotEUuWPhKlCFBa0M6-uDEFFK9-WgA&name=aoliao"
-      }
-    },
-    {
-      "rank": 85,
-      "player": "takashiroaya",
-      "score": 1440,
-      "month_games": 137,
-      "month_win_rate": 63.503649635036496,
+      "player": "玩一辈子乐队",
+      "score": 1231,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "狱神奥义耀圣",
         "main_category": "耀圣",
@@ -1485,170 +1434,119 @@
           "奥义",
           "耀圣"
         ],
-        "code": "F_ihnJieXFR5dFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVYvNUBbORP8mHkS9XPalfgnSu5HGq8L2BDqS30DwmezdlCpqiTQ4tVk7WIvL5kxhaZMtcnYxHFVOR37BQwXVQr4xta9ZoQ-TG44J0qVB8BBieWQ1UTlNT4Kaft7vUTm4J0rVUoQoKngE_OU_dP1DS4BA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F_ihnJieXFR5dFLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVYvNUBbORP8mHkS9XPalfgnSu5HGq8L2BDqS30DwmezdlCpqiTQ4tVk7WIvL5kxhaZMtcnYxHFVOR37BQwXVQr4xta9ZoQ-TG44J0qVB8BBieWQ1UTlNT4Kaft7vUTm4J0rVUoQoKngE_OU_dP1DS4BA&name=takashiroaya"
+        "code": "GvqhnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rUErUSG8R19GOxOEssqVIlKnAxeaoC2cif3uYZWSYeRL1c9qV-CdK7UcarwvYEOpwTpWqW-geEKmqJNDi1WWPagKnaxF5fMmMKdjEcVU5HfMFDBdVCvjGo-44ND5MbjgnSpUHwEGJvxrKTyyGrGfGtdE5TU67ep3ZxXupQKaftkoJweqUIUFK9-WingE-6U_dPg",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvqhnJieilxv129Tut8h-ERnviyuNJCho_zBm2BwymtVMNN0Jdw1Bg5rUErUSG8R19GOxOEssqVIlKnAxeaoC2cif3uYZWSYeRL1c9qV-CdK7UcarwvYEOpwTpWqW-geEKmqJNDi1WWPagKnaxF5fMmMKdjEcVU5HfMFDBdVCvjGo-44ND5MbjgnSpUHwEGJvxrKTyyGrGfGtdE5TU67ep3ZxXupQKaftkoJweqUIUFK9-WingE-6U_dPg&name=%E7%8E%A9%E4%B8%80%E8%BE%88%E5%AD%90%E4%B9%90%E9%98%9F"
       }
     },
     {
-      "rank": 86,
-      "player": "鄠县桑诗云",
-      "score": 1437,
-      "month_games": 151,
-      "month_win_rate": 64.90066225165563,
+      "rank": 84,
+      "player": "浴缸战神玲奈子",
+      "score": 1229,
+      "month_games": 6,
+      "month_win_rate": 66.66666666666667,
       "deck": {
-        "name": "升月",
-        "main_category": "升月",
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
         "categories": [
-          "升月"
-        ],
-        "code": "FMpM-Na_GxjRMUPZQq_h695DVf5is71TWzmMutZnSYbxHXrGgspSyypU2cif1MEbj0hoNP1EJMUKubco1mdX1HN5nnizHO0I7c02nXNENwoRjaHFqsysQN1rIQzTYO2KE2CYfSU42TXtD8KheiISi2jDUJC3_Uz41rpcVHl1Bg5q0ErURpi5YK4r3UmMdidQKaftQgQAxSn7p8A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FMpM-Na_GxjRMUPZQq_h695DVf5is71TWzmMutZnSYbxHXrGgspSyypU2cif1MEbj0hoNP1EJMUKubco1mdX1HN5nnizHO0I7c02nXNENwoRjaHFqsysQN1rIQzTYO2KE2CYfSU42TXtD8KheiISi2jDUJC3_Uz41rpcVHl1Bg5q0ErURpi5YK4r3UmMdidQKaftQgQAxSn7p8A&name=%E9%84%A0%E5%8E%BF%E6%A1%91%E8%AF%97%E4%BA%91"
-      }
-    },
-    {
-      "rank": 87,
-      "player": "我发动魔法卡融合",
-      "score": 1436,
-      "month_games": 104,
-      "month_win_rate": 68.26923076923077,
-      "deck": {
-        "name": "耀圣奥义狱神神艺",
-        "main_category": "神艺",
-        "categories": [
-          "耀圣",
-          "奥义",
           "狱神",
-          "神艺"
+          "奥义",
+          "耀圣"
         ],
-        "code": "HthhnJiaZ8a10uKjyxCp-6VOtd7Ipcb9dvU7rfIfhJB4i6LjSQoXQ-0C1qphquhLuGoMHNW515BQ3iOwSyypVFrm8xs5E_qYeRL1GBI2K57UrY0qkR4J0rtAiPd0jjVeGOiuFOCdK1S0DQkqpYZJP0J26zG1NEz2bstOxa-o5ZWyh8mNxwTpUsD4CDE341luCdKmX1ke6nlkNVs8k2KZ8a14uKjy6CuKtgU0_bXeonNUoQoKngE--U_dPg",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HthhnJiaZ8a10uKjyxCp-6VOtd7Ipcb9dvU7rfIfhJB4i6LjSQoXQ-0C1qphquhLuGoMHNW515BQ3iOwSyypVFrm8xs5E_qYeRL1GBI2K57UrY0qkR4J0rtAiPd0jjVeGOiuFOCdK1S0DQkqpYZJP0J26zG1NEz2bstOxa-o5ZWyh8mNxwTpUsD4CDE341luCdKmX1ke6nlkNVs8k2KZ8a14uKjy6CuKtgU0_bXeonNUoQoKngE--U_dPg&name=%E6%88%91%E5%8F%91%E5%8A%A8%E9%AD%94%E6%B3%95%E5%8D%A1%E8%9E%8D%E5%90%88"
+        "code": "GfhhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R19GOxOUssqVYvNUBbORP93MMrJMPIl6ue1K-IkJ4qONV4XsCHUiZSCJLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5Mbi5jJk0HwEGJ5ZDVROU1PIK4q2cV7qcCmn7Wd_hTKlCFBU8An3UNLgE",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfhhnJicZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R19GOxOUssqVYvNUBbORP93MMrJMPIl6ue1K-IkJ4qONV4XsCHUiZSCJLfQPCFTVEmhxarLHtQFTtYi8vmTGJpky1ydjEcVU5HfMFDBdVCvjG1r1mhD5Mbi5jJk0HwEGJ5ZDVROU1PIK4q2cV7qcCmn7Wd_hTKlCFBU8An3UNLgE&name=%E6%B5%B4%E7%BC%B8%E6%88%98%E7%A5%9E%E7%8E%B2%E5%A5%88%E5%AD%90"
       }
     },
     {
-      "rank": 88,
-      "player": "蜜柑的蜜瓜包",
-      "score": 1434,
-      "month_games": 183,
-      "month_win_rate": 60.10928961748634,
-      "deck": {
-        "name": "鹰身亚马逊",
-        "main_category": "亚马逊",
-        "categories": [
-          "鹰身",
-          "亚马逊"
-        ],
-        "code": "FPbYEuCNgnSfrBOlAT5HF3aE_EBYJ0n-G8R2CxoLKUssqVNnIn-7mGVmn0m6hoJ7x7gnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0oRg6Sadi164J0phDVIT6-8_3Wyd6QMPeoRbpGgim_GstF78i7gnSql9ZHut5kxpXME8bqDBzWcV7qcCmn7VShCgqeAT75T90-A",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPbYEuCNgnSfrBOlAT5HF3aE_EBYJ0n-G8R2CxoLKUssqVNnIn-7mGVmn0m6hoJ7x7gnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0oRg6Sadi164J0phDVIT6-8_3Wyd6QMPeoRbpGgim_GstF78i7gnSql9ZHut5kxpXME8bqDBzWcV7qcCmn7VShCgqeAT75T90-A&name=%E8%9C%9C%E6%9F%91%E7%9A%84%E8%9C%9C%E7%93%9C%E5%8C%85"
-      }
-    },
-    {
-      "rank": 89,
-      "player": "三云",
-      "score": 1434,
-      "month_games": 158,
-      "month_win_rate": 62.65822784810127,
-      "deck": {
-        "name": "自奏",
-        "main_category": "自奏",
-        "categories": [
-          "自奏"
-        ],
-        "code": "GNdM-NbSrYaP2zI5SIPeEpTVAA6wtkTLhSe_23KAxNQYOapRyxRhvEdglllSts5E_3cwys5EJMUM2qnGaCe8fHN5nlfUdIHXy1F2sVS24mUgjkz-SYgKvZlnQERbTrmiGViButZCGYbMDlahz4KpjrVbjInh9o6on_pvxrLRkE0ivrI92XSWC6Z8a2pxXupQKaftrvUTmhAgBhTwCflKfunw",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GNdM-NbSrYaP2zI5SIPeEpTVAA6wtkTLhSe_23KAxNQYOapRyxRhvEdglllSts5E_3cwys5EJMUM2qnGaCe8fHN5nlfUdIHXy1F2sVS24mUgjkz-SYgKvZlnQERbTrmiGViButZCGYbMDlahz4KpjrVbjInh9o6on_pvxrLRkE0ivrI92XSWC6Z8a2pxXupQKaftrvUTmhAgBhTwCflKfunw&name=%E4%B8%89%E4%BA%91"
-      }
-    },
-    {
-      "rank": 90,
-      "player": "sskn",
-      "score": 1432,
-      "month_games": 76,
-      "month_win_rate": 68.42105263157895,
+      "rank": 85,
+      "player": "吕paul",
+      "score": 1229,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "三幻魔",
         "main_category": "三幻魔",
         "categories": [
           "三幻魔"
         ],
-        "code": "E_lXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R184r3UlKCIPJZZUq3DMOE2cif3SfWxPVmGB_BOld4EzmLn2ey1iZSCJX6Y86Hh2skdKp0MNdIMRkvP43ZTrpDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxTPjWvRjsTjuYZWSCmn7UwRuPKGi0QVKEKCp4BPuoaXAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_lXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R184r3UlKCIPJZZUq3DMOE2cif3SfWxPVmGB_BOld4EzmLn2ey1iZSCJX6Y86Hh2skdKp0MNdIMRkvP43ZTrpDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxTPjWvRjsTjuYZWSCmn7UwRuPKGi0QVKEKCp4BPuoaXAA&name=sskn"
+        "code": "E_vX9ikvb4cYEtgJlpWufP1Bg5rDeI69Y0FlO4r3UkssqVbhmHCbORP73MMrLSfWxNVmGB_BOld4EzmLn2ey1CZSCJX6Y86Hh2s0dKp0LZGFXYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eNnkmxV2HhlGOA72oJWojGxBZ1KCIPQKaftjBG48qUIUFTwCfbKfun2hpcAAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_vX9ikvb4cYEtgJlpWufP1Bg5rDeI69Y0FlO4r3UkssqVbhmHCbORP73MMrLSfWxNVmGB_BOld4EzmLn2ey1CZSCJX6Y86Hh2s0dKp0LZGFXYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eNnkmxV2HhlGOA72oJWojGxBZ1KCIPQKaftjBG48qUIUFTwCfbKfun2hpcAAA&name=%E5%90%95paul"
       }
     },
     {
-      "rank": 91,
-      "player": "克利西亚·米泽·凛",
-      "score": 1430,
-      "month_games": 246,
-      "month_win_rate": 66.66666666666667,
+      "rank": 86,
+      "player": "1板蓝根",
+      "score": 1229,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
-        "name": "魔女术伟贤妖精传姬",
-        "main_category": "妖精传姬",
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
         "categories": [
-          "魔女术",
-          "伟贤",
-          "妖精传姬"
+          "狱神",
+          "奥义",
+          "耀圣"
         ],
-        "code": "HdlM-NbSmL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzVG8R2CN4jsVxXuqJZZUrXuDR02cif5uYZWTcwys0DhPqJgjcekpHT6km5pXjIDwPgnSu5A7feM5QqemwyDYo4jYVRG5ZyD1vS2U0DtT9zZiTSLROmlo4hEIS1bHOrxE0fX1LrO_dSeChzISVZtM-NbVQStRGmLlgsY7E5Yx2J1App-2W80r1Kfun6hpcAg",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HdlM-NbSmL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzVG8R2CN4jsVxXuqJZZUrXuDR02cif5uYZWTcwys0DhPqJgjcekpHT6km5pXjIDwPgnSu5A7feM5QqemwyDYo4jYVRG5ZyD1vS2U0DtT9zZiTSLROmlo4hEIS1bHOrxE0fX1LrO_dSeChzISVZtM-NbVQStRGmLlgsY7E5Yx2J1App-2W80r1Kfun6hpcAg&name=%E5%85%8B%E5%88%A9%E8%A5%BF%E4%BA%9A%C2%B7%E7%B1%B3%E6%B3%BD%C2%B7%E5%87%9B"
+        "code": "GPehnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVQvNUBbORP6mHkS9RgSNngnSu5HGq8L2BDqcE6VqlvoHhCpqiTQ4tVlj2oCp2sReXzJjCnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ayk8shqonKanox2Jx3MMrKBTT9qpQhQVPAJ91DS4AA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GPehnJieZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzXoJWokN4jr0ssqVQvNUBbORP6mHkS9RgSNngnSu5HGq8L2BDqcE6VqlvoHhCpqiTQ4tVlj2oCp2sReXzJjCnYxHFVOR3zBQwXVQr4xta9ZoQ-TG44J0qVB8BBib8ayk8shqonKanox2Jx3MMrKBTT9qpQhQVPAJ91DS4AA&name=1%E6%9D%BF%E8%93%9D%E6%A0%B9"
       }
     },
     {
-      "rank": 92,
-      "player": "原石人",
-      "score": 1429,
-      "month_games": 250,
-      "month_win_rate": 59.6,
+      "rank": 71,
+      "player": "有救了！电子龙！",
+      "score": 1236,
+      "month_games": 4,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "黑魔导伟贤魔女术",
-        "main_category": "魔女术",
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "黑魔导",
-          "伟贤",
-          "魔女术"
+          "鹰身",
+          "亚马逊"
         ],
-        "code": "GNlXYeGWXFR5sLlFuoDVw0Sl5VBqJLoVikfSyVk1FdQYOaw3iOvnFe6kpQRB5LLKlTDaWwEOmp4r3Bo6bORP6pSOn3bndyMGot50qgHicZAeBz21o8woRiVSCI1ajiNhVxTFdQkoi1YVyh0v3NmJNItE6aPr6kJhhRpPBQ5TfjWWr_K-yQkqzcZ8a2sxwHe1BK1ErmGVlApp-1UoQoLWo0l1PAJ-Mp-6fA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GNlXYeGWXFR5sLlFuoDVw0Sl5VBqJLoVikfSyVk1FdQYOaw3iOvnFe6kpQRB5LLKlTDaWwEOmp4r3Bo6bORP6pSOn3bndyMGot50qgHicZAeBz21o8woRiVSCI1ajiNhVxTFdQkoi1YVyh0v3NmJNItE6aPr6kJhhRpPBQ5TfjWWr_K-yQkqzcZ8a2sxwHe1BK1ErmGVlApp-1UoQoLWo0l1PAJ-Mp-6fA&name=%E5%8E%9F%E7%9F%B3%E4%BA%BA"
+        "code": "FeZM-Na-wJcEZVGpSJBPM41Bg5q0J-IDhq6F6N4jr0bxHYMY7E6SyypU2cif7uYZWSU4qgk-k3UTahG921QibREhPHCaapWJlII-5GZ1Jba1padi19VfadFDVIT6-8_3Wyd6QMPeoRTfjWUi9-RdKfvZS-sj2lf5X1t5kxpXME8amfGtfoJWojESE8VShCgqeAT7pT90-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FeZM-Na-wJcEZVGpSJBPM41Bg5q0J-IDhq6F6N4jr0bxHYMY7E6SyypU2cif7uYZWSU4qgk-k3UTahG921QibREhPHCaapWJlII-5GZ1Jba1padi19VfadFDVIT6-8_3Wyd6QMPeoRTfjWUi9-RdKfvZS-sj2lf5X1t5kxpXME8amfGtfoJWojESE8VShCgqeAT7pT90-A&name=%E6%9C%89%E6%95%91%E4%BA%86%EF%BC%81%E7%94%B5%E5%AD%90%E9%BE%99%EF%BC%81"
       }
     },
     {
-      "rank": 93,
-      "player": "冰糖雪黎",
-      "score": 1429,
-      "month_games": 138,
-      "month_win_rate": 60.14492753623188,
+      "rank": 87,
+      "player": "主流的犬",
+      "score": 1228,
+      "month_games": 4,
+      "month_win_rate": 50.0,
       "deck": {
-        "name": "黑魔导混沌",
+        "name": "三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "三幻魔"
+        ],
+        "code": "E_hXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R2ClBEHkssqV7hmHCbORP93MMrPSfWxPVmGB6IkJ44EzmLn2ey1iZSCNX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxy4qPNGOA71oJWolGOxOoFNP2qlCFBU8An5Sn7p8A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E_hXYeGWv7FJe3w4wJbATLStc-fqDBzWG8R2ClBEHkssqV7hmHCbORP93MMrPSfWxPVmGB6IkJ44EzmLn2ey1iZSCNX6Y86Hh2s0dKp0MNdIMRkvP43ZTrtDnwVSEzzQlWC6Kpo-vqW6yAKm_GstQrysqc77vFQG3aNnkmxy4qPNGOA71oJWolGOxOoFNP2qlCFBU8An5Sn7p8A&name=%E4%B8%BB%E6%B5%81%E7%9A%84%E7%8A%AC"
+      }
+    },
+    {
+      "rank": 88,
+      "player": "ozxdno",
+      "score": 1227,
+      "month_games": 10,
+      "month_win_rate": 60.0,
+      "deck": {
+        "name": "黑魔导罪宝混沌",
         "main_category": "混沌",
         "categories": [
           "黑魔导",
+          "罪宝",
           "混沌"
         ],
-        "code": "F_xWZ6WmXFR5e8OaeJb5FglBg5rUErURDYMMMN4jr0ssqVdzylobORP63RvEdhklxKp9qyUXZV65dUAuUAWLalUA8TTt6iLJ3kQMTKQRSZ_JLi800cpBEapoj0qS4piul-5sxNDi1WRkvP4hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUvrI9tX-V9ahJVm1dh4ZL-Z1rVBg5q0ErURjYgs6lBEHoFNP2qGi0Q1YZgq3eonNUoQoKV78tAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F_xWZ6WmXFR5e8OaeJb5FglBg5rUErURDYMMMN4jr0ssqVdzylobORP63RvEdhklxKp9qyUXZV65dUAuUAWLalUA8TTt6iLJ3kQMTKQRSZ_JLi800cpBEapoj0qS4piul-5sxNDi1WRkvP4hz4KpCZ5oSrBdFU0fX1LdZAFTfjWUvrI9tX-V9ahJVm1dh4ZL-Z1rVBg5q0ErURjYgs6lBEHoFNP2qGi0Q1YZgq3eonNUoQoKV78tAA&name=%E5%86%B0%E7%B3%96%E9%9B%AA%E9%BB%8E"
+        "code": "HPpM-Na6XFR5e8OaeNR3iTonYQHFvkWBX4IELKZX-4bxHYJZZUq7nlLQ2cif5ujeI7DJLiVT7Vkouyr1y6oBcqgvCFm1U4rac6lJAFi2pVAPEU7eoiyd5EBmjMdTgnSu5-gukReaaOUgiNUuKYrpi_vrSsPzOl-5sxNDi1WbF1XWjJefxDnwVSaPr6kJhhRquyb_TfjWUo7koRX-V9cXFR5XBOlG6gwc1aCVqIgpp-1u9RObfn39XBOld473ZvX5bL-A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HPpM-Na6XFR5e8OaeNR3iTonYQHFvkWBX4IELKZX-4bxHYJZZUq7nlLQ2cif5ujeI7DJLiVT7Vkouyr1y6oBcqgvCFm1U4rac6lJAFi2pVAPEU7eoiyd5EBmjMdTgnSu5-gukReaaOUgiNUuKYrpi_vrSsPzOl-5sxNDi1WbF1XWjJefxDnwVSaPr6kJhhRquyb_TfjWUo7koRX-V9cXFR5XBOlG6gwc1aCVqIgpp-1u9RObfn39XBOld473ZvX5bL-A&name=ozxdno"
       }
     },
     {
-      "rank": 94,
-      "player": "Saiyaren",
-      "score": 1428,
-      "month_games": 136,
-      "month_win_rate": 61.029411764705884,
-      "deck": {
-        "name": "60阿不思烙印",
-        "main_category": "烙印",
-        "categories": [
-          "阿不思",
-          "烙印"
-        ],
-        "code": "ItnMItu7Oqwft4F3jsFL7tozMxqkmj9pVsElarwe5ppbQtLmClIbYukc2gXQFJGyS2oMHNeglaiVMXLBhvEdilllStRcRRbZyJ_u5hlZYHkhqRUxF2mCNx5Qr90WhotEFUnZBsgAr-ZtVOLnI-YaObzPOi8KvsTKQRxDt4tUoG-EqhnnikjrdTYlsT2rYPZsNETEQaBQ6l8L91TunFyxBy8KnXNEMb1eXZWIG7mfGtdQJKUCCmn7a71E5qlCFBU1yu2p4BPzlP3T9Q0uAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=ItnMItu7Oqwft4F3jsFL7tozMxqkmj9pVsElarwe5ppbQtLmClIbYukc2gXQFJGyS2oMHNeglaiVMXLBhvEdilllStRcRRbZyJ_u5hlZYHkhqRUxF2mCNx5Qr90WhotEFUnZBsgAr-ZtVOLnI-YaObzPOi8KvsTKQRxDt4tUoG-EqhnnikjrdTYlsT2rYPZsNETEQaBQ6l8L91TunFyxBy8KnXNEMb1eXZWIG7mfGtdQJKUCCmn7a71E5qlCFBU1yu2p4BPzlP3T9Q0uAA&name=Saiyaren"
-      }
-    },
-    {
-      "rank": 95,
+      "rank": 89,
       "player": "凤尾侠",
-      "score": 1427,
-      "month_games": 96,
-      "month_win_rate": 69.79166666666667,
+      "score": 1227,
+      "month_games": 1,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -1661,47 +1559,11 @@
       }
     },
     {
-      "rank": 96,
-      "player": "随意干嘛",
-      "score": 1425,
-      "month_games": 118,
-      "month_win_rate": 65.2542372881356,
-      "deck": {
-        "name": "60城之内道化混沌",
-        "main_category": "混沌",
-        "categories": [
-          "城之内",
-          "道化",
-          "混沌"
-        ],
-        "code": "I-qM-NbPeHNPKctPv8LXhpi3yLAkpaQjCU96rJ5KqlfggQ6gwc1qCVqJDeI69cV7qaWWVKu55S0NnIn-bmGVm3RvEdhklxSp9qytRjuMoqYi7ScAcvF1QC6QBYtsc3medMvmS0kUscZO8iBT2CIhblW8q-GgbmFoFMtAjj4i800csxtTRIOL064piumnXNEJ4SmhYotPsysQN1sZ9aNY2012X1oati6rra4Ft6nLbwVR3JQkXFR5mKikqtC3SXaCVqJApp-2u9ROdgnSu1wYgoqeAT8pT90-",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=I-qM-NbPeHNPKctPv8LXhpi3yLAkpaQjCU96rJ5KqlfggQ6gwc1qCVqJDeI69cV7qaWWVKu55S0NnIn-bmGVm3RvEdhklxSp9qytRjuMoqYi7ScAcvF1QC6QBYtsc3medMvmS0kUscZO8iBT2CIhblW8q-GgbmFoFMtAjj4i800csxtTRIOL064piumnXNEJ4SmhYotPsysQN1sZ9aNY2012X1oati6rra4Ft6nLbwVR3JQkXFR5mKikqtC3SXaCVqJApp-2u9ROdgnSu1wYgoqeAT8pT90-&name=%E9%9A%8F%E6%84%8F%E5%B9%B2%E5%98%9B"
-      }
-    },
-    {
-      "rank": 97,
-      "player": "雨雨雨1",
-      "score": 1424,
-      "month_games": 20,
-      "month_win_rate": 90.0,
-      "deck": {
-        "name": "魔女术伟贤妖精传姬",
-        "main_category": "妖精传姬",
-        "categories": [
-          "魔女术",
-          "伟贤",
-          "妖精传姬"
-        ],
-        "code": "GtlM-Na6mL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzWG8R2CWWVKkOmp4r3Bo6bORP8gcJ9SSkdPqSbmleMgPA-CdK7kDt94zlCp6bDINmJlIIlHEbCqI3LOQet6WymgdqfubMSaRaJ00tHEIhCWrY51eImj6-pdZ37qTwUOZCSrNpnxrX6CVqJApp-1MEbj1d6ic5bzSvKlCFBU8An3Sn7p8",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GtlM-Na6mL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzWG8R2CWWVKkOmp4r3Bo6bORP8gcJ9SSkdPqSbmleMgPA-CdK7kDt94zlCp6bDINmJlIIlHEbCqI3LOQet6WymgdqfubMSaRaJ00tHEIhCWrY51eImj6-pdZ37qTwUOZCSrNpnxrX6CVqJApp-1MEbj1d6ic5bzSvKlCFBU8An3Sn7p8&name=%E9%9B%A8%E9%9B%A8%E9%9B%A81"
-      }
-    },
-    {
-      "rank": 98,
-      "player": "艾恩亚菈",
-      "score": 1424,
-      "month_games": 155,
-      "month_win_rate": 58.064516129032256,
+      "rank": 90,
+      "player": "愿者",
+      "score": 1227,
+      "month_games": 0,
+      "month_win_rate": null,
       "deck": {
         "name": "鹰身亚马逊",
         "main_category": "亚马逊",
@@ -1709,34 +1571,103 @@
           "鹰身",
           "亚马逊"
         ],
-        "code": "E-eM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr0ssqVNnIn97mGVkn0m6ZwTpVu2qETbBOlXeCdK7xMpBF3IzOrwTpYSW2tabBOlMNgkLXQ1SE-vvP91snekDD3qEUZLz-Ic-CqY8L3qm_GspwTpVS-sj3Ff5X16gwc1ox2Jxgpp-1UoQoKV78tFPAJ90p-6f",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E-eM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr0ssqVNnIn97mGVkn0m6ZwTpVu2qETbBOlXeCdK7xMpBF3IzOrwTpYSW2tabBOlMNgkLXQ1SE-vvP91snekDD3qEUZLz-Ic-CqY8L3qm_GspwTpVS-sj3Ff5X16gwc1ox2Jxgpp-1UoQoKV78tFPAJ90p-6f&name=%E8%89%BE%E6%81%A9%E4%BA%9A%E8%8F%88"
+        "code": "FOdM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr1xXupJZZUqbORP73MMrJPpN0zgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa9sE6UwnwXntDVIT6-8_3WHvUIoyXn8bsp10m_GspF78i7gnSql9ZHtK_yvrjPjWvqDBzWjHYnECmn7VPAJ98p-6fqGlwAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOdM-Na-wJcEbBOk_WCdKAXyOLu0J-IDwTpP8N4jr1xXupJZZUqbORP73MMrJPpN0zgnSrdtUIm2CdKu8E6V3iZSCLuRmdPgnSwktta0tOxa9sE6UwnwXntDVIT6-8_3WHvUIoyXn8bsp10m_GspF78i7gnSql9ZHtK_yvrjPjWvqDBzWjHYnECmn7VPAJ98p-6fqGlwAA&name=%E6%84%BF%E8%80%85"
       }
     },
     {
-      "rank": 99,
-      "player": "时雨沢",
-      "score": 1423,
-      "month_games": 51,
-      "month_win_rate": 74.50980392156863,
+      "rank": 91,
+      "player": "634849280",
+      "score": 1227,
+      "month_games": 3,
+      "month_win_rate": 100.0,
       "deck": {
-        "name": "狱神奥义耀圣",
-        "main_category": "耀圣",
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
         "categories": [
-          "狱神",
-          "奥义",
-          "耀圣"
+          "鹰身",
+          "亚马逊"
         ],
-        "code": "GfthnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R164r3UkssqVYvNUBbORP73MMrJMPIl6ue1K_BOldqONV4XsCHViZSCJLfQPCFTVEmhxarJ2sReXzJjE0yZa5OxiOKqcjvmChguqhXxja16zQh8mNxwTpUqD4CDE341lJ5ZDVjPjWuicpqdcV7qVGOxOYFNP2qGi0QcE6VqqUIUFK9-WingE-6hpcAA",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GfthnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R164r3UkssqVYvNUBbORP73MMrJMPIl6ue1K_BOldqONV4XsCHViZSCJLfQPCFTVEmhxarJ2sReXzJjE0yZa5OxiOKqcjvmChguqhXxja16zQh8mNxwTpUqD4CDE341lJ5ZDVjPjWuicpqdcV7qVGOxOYFNP2qGi0QcE6VqqUIUFK9-WingE-6hpcAA&name=%E6%97%B6%E9%9B%A8%E6%B2%A2"
+        "code": "E-bYEuCMqjUpMgnmcagwc1aE_EBw1dC-G8R184r3UqMdicJZZUqbORP73MMrJKcVQSfSbqJtQje7aoRNoiQnjhNNUqEykESW2taar7TotDi1WRfVsK2HK-RDVIT6-8_3Wyd6QN2U67Y8L3qw0F_tfL3r6b8aylf5X1xnxrXqCVqJApp-1TwCfdKfun2hpcAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=E-bYEuCMqjUpMgnmcagwc1aE_EBw1dC-G8R184r3UqMdicJZZUqbORP73MMrJKcVQSfSbqJtQje7aoRNoiQnjhNNUqEykESW2taar7TotDi1WRfVsK2HK-RDVIT6-8_3Wyd6QN2U67Y8L3qw0F_tfL3r6b8aylf5X1xnxrXqCVqJApp-1TwCfdKfun2hpcAA&name=634849280"
       }
     },
     {
-      "rank": 100,
-      "player": "Aissdeem",
-      "score": 1423,
-      "month_games": 131,
-      "month_win_rate": 60.30534351145038,
+      "rank": 92,
+      "player": "ATRI_01",
+      "score": 1227,
+      "month_games": 4,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "60混沌太阳神",
+        "main_category": "太阳神",
+        "categories": [
+          "混沌",
+          "太阳神"
+        ],
+        "code": "IffLio82PCpV0TEtFImJbQ7w5p4r-Hr2LfIsHPG76VWpuPZGXoLSwD4-zgxi_UGDmsN4jr0ssqVY5FvR7nlLQ2cif5ujeI7DJLilT7VkoqYi7T6TdQzaqcWQBYtq3s3JeIkJ4sneRAxYZ6t0dRW5UoY4kXmmjqX7ajomJbkXt7hCuKYrpK9aoDDXSDEOfBVITPNCbsaB0t1kAVBXNUib8ay1m0FrpT97KX1ke02eSbHM-Na9QStRIFNP293qJzVKEKCp4BPuoaXAAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=IffLio82PCpV0TEtFImJbQ7w5p4r-Hr2LfIsHPG76VWpuPZGXoLSwD4-zgxi_UGDmsN4jr0ssqVY5FvR7nlLQ2cif5ujeI7DJLilT7VkoqYi7T6TdQzaqcWQBYtq3s3JeIkJ4sneRAxYZ6t0dRW5UoY4kXmmjqX7ajomJbkXt7hCuKYrpK9aoDDXSDEOfBVITPNCbsaB0t1kAVBXNUib8ay1m0FrpT97KX1ke02eSbHM-Na9QStRIFNP293qJzVKEKCp4BPuoaXAAA&name=ATRI_01"
+      }
+    },
+    {
+      "rank": 93,
+      "player": "乾紗凪一番可愛",
+      "score": 1227,
+      "month_games": 11,
+      "month_win_rate": 72.72727272727273,
+      "deck": {
+        "name": "60刻魔混沌奥义荷鲁斯光道FTK",
+        "main_category": "FTK",
+        "categories": [
+          "刻魔",
+          "混沌",
+          "奥义",
+          "荷鲁斯",
+          "光道",
+          "FTK"
+        ],
+        "code": "J-fogMxStI1-FVP1X6KXG_Xb1O63yH4SLfIsC58xwVqF-cVaqYaroS7gmpQrtvp1ec4ub-k28AvUXJWR1Bg5rUxcsHuDRXc1kHBm2KKjw3iOwSyypWoXxqVs5E_rdG8R1T7VlIqYi7VQXhCrntStiwgHLNqpxe0-zFN4ARFUAWLap29RLiJCeMPwzNVHGq8LimK6Vj1hQkfhpti2-_ibBMPmLZLHqufoiQ58FU3Y0DqV2Tf6b8ay1fHY9p5ZDVQSzBlmfGtnLio83QStREFNP2qUE4QxMpBGle_LQA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=J-fogMxStI1-FVP1X6KXG_Xb1O63yH4SLfIsC58xwVqF-cVaqYaroS7gmpQrtvp1ec4ub-k28AvUXJWR1Bg5rUxcsHuDRXc1kHBm2KKjw3iOwSyypWoXxqVs5E_rdG8R1T7VlIqYi7VQXhCrntStiwgHLNqpxe0-zFN4ARFUAWLap29RLiJCeMPwzNVHGq8LimK6Vj1hQkfhpti2-_ibBMPmLZLHqufoiQ58FU3Y0DqV2Tf6b8ay1fHY9p5ZDVQSzBlmfGtnLio83QStREFNP2qUE4QxMpBGle_LQA&name=%E4%B9%BE%E7%B4%97%E5%87%AA%E4%B8%80%E7%95%AA%E5%8F%AF%E6%84%9B"
+      }
+    },
+    {
+      "rank": 94,
+      "player": "V6playmaker",
+      "score": 1226,
+      "month_games": 6,
+      "month_win_rate": 100.0,
+      "deck": {
+        "name": "升月",
+        "main_category": "升月",
+        "categories": [
+          "升月"
+        ],
+        "code": "F9xM-Na_GxjRMUPZQ8hqv8xWd6pLZzGXWszpMN4jsGMdicpZZUqQ8d_M3MMrNMEbjyhoNP1EJMUKubco1mdX0z_RwdAp5a6Vix3khCkS0WY52xHbmm3ChGNocWqydrEXmZM1Wp2MRxTYJh8vaH4VC9EQjXwMuEtsZ6UW0YahIW_6m_GstLio8yv4evdQYOarivdSbORP9XMMrNBTT9qRTc-1-ViRt3qJzQgQAwqUIUE",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=F9xM-Na_GxjRMUPZQ8hqv8xWd6pLZzGXWszpMN4jsGMdicpZZUqQ8d_M3MMrNMEbjyhoNP1EJMUKubco1mdX0z_RwdAp5a6Vix3khCkS0WY52xHbmm3ChGNocWqydrEXmZM1Wp2MRxTYJh8vaH4VC9EQjXwMuEtsZ6UW0YahIW_6m_GstLio8yv4evdQYOarivdSbORP9XMMrNBTT9qRTc-1-ViRt3qJzQgQAwqUIUE&name=V6playmaker"
+      }
+    },
+    {
+      "rank": 96,
+      "player": "鄠县桑诗云",
+      "score": 1225,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "升月",
+        "main_category": "升月",
+        "categories": [
+          "升月"
+        ],
+        "code": "FMpM-Na_GxjRMUPZQq_h695DVf5is71TWzmMutZnSYbxHXrGgspSyypU2cif1MEbj0hoNP1EJMUKubco1mdX1HN5nnizHO0I7c02nXNENwoRjaHFqsysQN1rIQzTYO2KE2CYfSU42TXtD8KheiISi2jDUJC3_Uz41rpcVHl1Bg5q0ErURpi5YK4r3UmMdidQKaftQgQAxSn7p8A",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FMpM-Na_GxjRMUPZQq_h695DVf5is71TWzmMutZnSYbxHXrGgspSyypU2cif1MEbj0hoNP1EJMUKubco1mdX1HN5nnizHO0I7c02nXNENwoRjaHFqsysQN1rIQzTYO2KE2CYfSU42TXtD8KheiISi2jDUJC3_Uz41rpcVHl1Bg5q0ErURpi5YK4r3UmMdidQKaftQgQAxSn7p8A&name=%E9%84%A0%E5%8E%BF%E6%A1%91%E8%AF%97%E4%BA%91"
+      }
+    },
+    {
+      "rank": 97,
+      "player": "无限泡影啊",
+      "score": 1224,
+      "month_games": 3,
+      "month_win_rate": 100.0,
       "deck": {
         "name": "烙印阿不思星辰",
         "main_category": "星辰",
@@ -1745,8 +1676,76 @@
           "阿不思",
           "星辰"
         ],
-        "code": "G9hM-Na6YRbd1U1_9UOWhxwLbqjx4dzRgpfddGZmNVpbQstsXSNbYukdqDBzVDhF_cN4jr6MdicNCQWISyypU2cif3uYZWSB5IakLvH9J8KXeVSdkHHN5nmwTpXaFLhqmY_CwyAybGUoG-EqhnndkjrdTVsHs0GgUOsU3VGU7pxcsQcvCp1zRDMD5l1m8T_srEDdTPjWvUErUSA8kNSCmn7UPxLCKlCFBYVifvSn7p8",
-        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=G9hM-Na6YRbd1U1_9UOWhxwLbqjx4dzRgpfddGZmNVpbQstsXSNbYukdqDBzVDhF_cN4jr6MdicNCQWISyypU2cif3uYZWSB5IakLvH9J8KXeVSdkHHN5nmwTpXaFLhqmY_CwyAybGUoG-EqhnndkjrdTVsHs0GgUOsU3VGU7pxcsQcvCp1zRDMD5l1m8T_srEDdTPjWvUErUSA8kNSCmn7UPxLCKlCFBYVifvSn7p8&name=Aissdeem"
+        "code": "GdlM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGq0toWa2LpHagwc1Q4Rf3DeI6-jHYnLQkFiEssqVNnIn97mGVmhd4_pPhS7yqTsg45vM80RITxQpcNUwrE_dmPwsMgMmxlUM88Mkdbqatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMuhM7MRlYgbqb8ay4z41s1BK1EWbxP_geSGpBTT9qhotEW71E5qlCFBSvfloA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GdlM-NbKqa_-qHLQ44Ft1R48O5owUvuyjMzGq0toWa2LpHagwc1Q4Rf3DeI6-jHYnLQkFiEssqVNnIn97mGVmhd4_pPhS7yqTsg45vM80RITxQpcNUwrE_dmPwsMgMmxlUM88Mkdbqatg9mg0Ch1im6oyndOLliDl4VOuaIZgfMuhM7MRlYgbqb8ay4z41s1BK1EWbxP_geSGpBTT9qhotEW71E5qlCFBSvfloA&name=%E6%97%A0%E9%99%90%E6%B3%A1%E5%BD%B1%E5%95%8A"
+      }
+    },
+    {
+      "rank": 98,
+      "player": "你害怕就对了",
+      "score": 1224,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "三幻魔",
+        "main_category": "三幻魔",
+        "categories": [
+          "三幻魔"
+        ],
+        "code": "FPNM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R164r3UmMdicpZZUq3DMOE2cif3uYZWek-tierMMD4EzmLn2ey1CZSCJX6Y89ESE8kPDtZo6VToYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eLmCeNbPJNjUErURjHYnMCmn7Q",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FPNM-NbOv7FJe3w4wJbATLStc-fqDBzWG8R164r3UmMdicpZZUq3DMOE2cif3uYZWek-tierMMD4EzmLn2ey1CZSCJX6Y89ESE8kPDtZo6VToYa6QYjJefxuynXaHPgqkJnmhKsF0VTR9fUt1kAVN-NZahXlZU533eLmCeNbPJNjUErURjHYnMCmn7Q&name=%E4%BD%A0%E5%AE%B3%E6%80%95%E5%B0%B1%E5%AF%B9%E4%BA%86"
+      }
+    },
+    {
+      "rank": 99,
+      "player": "光子卿",
+      "score": 1224,
+      "month_games": 5,
+      "month_win_rate": 40.0,
+      "deck": {
+        "name": "刻魔破械",
+        "main_category": "破械",
+        "categories": [
+          "刻魔",
+          "破械"
+        ],
+        "code": "HOdM-Na6B4BZmC5Jr6dCQHajneIufMcHPCRxTaus0028AvSgwc1aCVqImQVpBPEAbizI9yUkPcIQ3iOvSyypU2cif3NEkHyqC8IWIjdaIQIAYUPP2yvqOj_iJCeNAqXm8TKQRrLxbfZypX2rHrChNa3jDL386F95_utmot3Xybme2MW81KNq1ifdoRIuSpEq-Ox7YiUdEglmDJQ0WiCECAGEMeafSZ_JLVKEKCprldtlP3T4",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HOdM-Na6B4BZmC5Jr6dCQHajneIufMcHPCRxTaus0028AvSgwc1aCVqImQVpBPEAbizI9yUkPcIQ3iOvSyypU2cif3NEkHyqC8IWIjdaIQIAYUPP2yvqOj_iJCeNAqXm8TKQRrLxbfZypX2rHrChNa3jDL386F95_utmot3Xybme2MW81KNq1ifdoRIuSpEq-Ox7YiUdEglmDJQ0WiCECAGEMeafSZ_JLVKEKCprldtlP3T4&name=%E5%85%89%E5%AD%90%E5%8D%BF"
+      }
+    },
+    {
+      "rank": 100,
+      "player": "rong253",
+      "score": 1223,
+      "month_games": 9,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "鹰身亚马逊",
+        "main_category": "亚马逊",
+        "categories": [
+          "鹰身",
+          "亚马逊"
+        ],
+        "code": "FOdM-NbOwJcEZVGpSJBPM4XyOLw0J-IDhq6F8N4jsNxXuqMY7E4Yx2J0lllSvuYZWaU4qgptQje0RITxwmmqViZSCPuRmdW2qETktta01X2nRWPagKo1K5FDVIT6-8_3Wyd6QIQ34mbsp12mj6-pfL3r6b8aykp-9lK_yvslBg5r0ErUTBTT9qpQhQVPAJ-cp-6faGlwAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOdM-NbOwJcEZVGpSJBPM4XyOLw0J-IDhq6F8N4jsNxXuqMY7E4Yx2J0lllSvuYZWaU4qgptQje0RITxwmmqViZSCPuRmdW2qETktta01X2nRWPagKo1K5FDVIT6-8_3Wyd6QIQ34mbsp12mj6-pfL3r6b8aykp-9lK_yvslBg5r0ErUTBTT9qpQhQVPAJ-cp-6faGlwAA&name=rong253"
+      }
+    },
+    {
+      "rank": 101,
+      "player": "龟则胜利",
+      "score": 1223,
+      "month_games": 0,
+      "month_win_rate": null,
+      "deck": {
+        "name": "狱神奥义耀圣",
+        "main_category": "耀圣",
+        "categories": [
+          "狱神",
+          "奥义",
+          "耀圣"
+        ],
+        "code": "GvlhnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R1-4r3UkssqVIlKnAxeaoC2cif3uYZWSYeRL1GBI2K57UrsE6V2o41XhewIdSW-geEKmqJNDi1WWPagKnaxF5fMmMLTJlrk7GI4qpyO-YKGC6qFfGNR9xwaHyY3HBOlSoPgIMTyyGrGfGtdE5TU8Y4DvaglaiUY7E4gU0_aqUIUFTwCfdKfunwA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GvlhnJiaZ8a19FLjfrt6ndb5D8IjPfFlcaSFDR_mDNsDhlNaqYaboS7hqDBzWG8R1-4r3UkssqVIlKnAxeaoC2cif3uYZWSYeRL1GBI2K57UrsE6V2o41XhewIdSW-geEKmqJNDi1WWPagKnaxF5fMmMLTJlrk7GI4qpyO-YKGC6qFfGNR9xwaHyY3HBOlSoPgIMTyyGrGfGtdE5TU8Y4DvaglaiUY7E4gU0_aqUIUFTwCfdKfunwA&name=%E9%BE%9F%E5%88%99%E8%83%9C%E5%88%A9"
       }
     }
   ],
@@ -1828,6 +1827,24 @@
       "old": true,
       "last_seen_at": "2026-11-29T10:53:24+08:00"
     },
+    "Dark_Magician.html": {
+      "rank": 54,
+      "player": "黑暗之星",
+      "score": 1476,
+      "month_games": 150,
+      "month_win_rate": 62.0,
+      "deck": {
+        "name": "黑魔导",
+        "main_category": "黑魔导",
+        "categories": [
+          "黑魔导"
+        ],
+        "code": "FOtWZ6V3Ud4lNQYOa1BK1Ew2DDDDeI69cV7qSWWVKq6N4j4uyr1TBG49FUA8SK-hvGmXzJdO3qJWCdK7VoR4TCZSCOTP5Ji-Ggbkg4vTqQRGraI9KlOKYrpfubMTQ4tVl-HjyonoaWTR9fUhMMKNV2Tf6b8ay1HclCr6yPdjPjWulxUeVcV7qVGOxOIFNP213qJzVKEKCle_LRTwCfbKfun2hpcAAA",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=FOtWZ6V3Ud4lNQYOa1BK1Ew2DDDDeI69cV7qSWWVKq6N4j4uyr1TBG49FUA8SK-hvGmXzJdO3qJWCdK7VoR4TCZSCOTP5Ji-Ggbkg4vTqQRGraI9KlOKYrpfubMTQ4tVl-HjyonoaWTR9fUhMMKNV2Tf6b8ay1HclCr6yPdjPjWulxUeVcV7qVGOxOIFNP213qJzVKEKCle_LRTwCfbKfun2hpcAAA&name=%E9%BB%91%E6%9A%97%E4%B9%8B%E6%98%9F"
+      },
+      "old": true,
+      "last_seen_at": "2026-11-30T11:13:53+08:00"
+    },
     "DDD.html": {
       "rank": 89,
       "player": "klknsk",
@@ -1863,6 +1880,26 @@
       },
       "old": true,
       "last_seen_at": "2026-11-28T11:46:40+08:00"
+    },
+    "Fairy.html": {
+      "rank": 91,
+      "player": "克利西亚·米泽·凛",
+      "score": 1430,
+      "month_games": 246,
+      "month_win_rate": 66.66666666666667,
+      "deck": {
+        "name": "魔女术伟贤妖精传姬",
+        "main_category": "妖精传姬",
+        "categories": [
+          "魔女术",
+          "伟贤",
+          "妖精传姬"
+        ],
+        "code": "HdlM-NbSmL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzVG8R2CN4jsVxXuqJZZUrXuDR02cif5uYZWTcwys0DhPqJgjcekpHT6km5pXjIDwPgnSu5A7feM5QqemwyDYo4jYVRG5ZyD1vS2U0DtT9zZiTSLROmlo4hEIS1bHOrxE0fX1LrO_dSeChzISVZtM-NbVQStRGmLlgsY7E5Yx2J1App-2W80r1Kfun6hpcAg",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=HdlM-NbSmL8V0kg_XLUL84qXR90gNXDSt4q4iibUOpRJdCsUj6WSsmorqDBzVG8R2CN4jsVxXuqJZZUrXuDR02cif5uYZWTcwys0DhPqJgjcekpHT6km5pXjIDwPgnSu5A7feM5QqemwyDYo4jYVRG5ZyD1vS2U0DtT9zZiTSLROmlo4hEIS1bHOrxE0fX1LrO_dSeChzISVZtM-NbVQStRGmLlgsY7E5Yx2J1App-2W80r1Kfun6hpcAg&name=%E5%85%8B%E5%88%A9%E8%A5%BF%E4%BA%9A%C2%B7%E7%B1%B3%E6%B3%BD%C2%B7%E5%87%9B"
+      },
+      "old": true,
+      "last_seen_at": "2026-11-30T11:13:53+08:00"
     },
     "Kewl_Tune.html": {
       "rank": 32,
@@ -1938,6 +1975,24 @@
       },
       "old": true,
       "last_seen_at": "2026-11-27T11:58:46+08:00"
+    },
+    "Orcust.html": {
+      "rank": 89,
+      "player": "三云",
+      "score": 1434,
+      "month_games": 158,
+      "month_win_rate": 62.65822784810127,
+      "deck": {
+        "name": "自奏",
+        "main_category": "自奏",
+        "categories": [
+          "自奏"
+        ],
+        "code": "GNdM-NbSrYaP2zI5SIPeEpTVAA6wtkTLhSe_23KAxNQYOapRyxRhvEdglllSts5E_3cwys5EJMUM2qnGaCe8fHN5nlfUdIHXy1F2sVS24mUgjkz-SYgKvZlnQERbTrmiGViButZCGYbMDlahz4KpjrVbjInh9o6on_pvxrLRkE0ivrI92XSWC6Z8a2pxXupQKaftrvUTmhAgBhTwCflKfunw",
+        "link": "http://deck.ourygo.top/?ygotype=deck&v=1&d=GNdM-NbSrYaP2zI5SIPeEpTVAA6wtkTLhSe_23KAxNQYOapRyxRhvEdglllSts5E_3cwys5EJMUM2qnGaCe8fHN5nlfUdIHXy1F2sVS24mUgjkz-SYgKvZlnQERbTrmiGViButZCGYbMDlahz4KpjrVbjInh9o6on_pvxrLRkE0ivrI92XSWC6Z8a2pxXupQKaftrvUTmhAgBhTwCflKfunw&name=%E4%B8%89%E4%BA%91"
+      },
+      "old": true,
+      "last_seen_at": "2026-11-30T11:13:53+08:00"
     },
     "Rokket.html": {
       "rank": 64,
