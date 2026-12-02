@@ -1,0 +1,104 @@
+{
+  "name": "三幻魔",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "三幻魔",
+          "id": "sacred-beasts-ruling-own",
+          "page": "Sacred_Beasts.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无视召唤条件把怪兽特殊召唤的效果, 可以特召「罪祸之三幻魔-降雷皇 哈蒙」. 但是, 如果「罪祸之三幻魔-降雷皇 哈蒙」是在墓地/除外状态存在, 则必须曾一度正规出场过. 「无穷之三幻魔-幻魔皇 拉比艾尔」, 「劫火之三幻魔-神炎皇 乌利亚」, 「混沌之三幻魔」也一样."
+            },
+            {
+              "text": "存在两只「混沌之三幻魔」的场合, 同一个连锁上各可以发动一次②效果."
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "三幻魔",
+          "id": "sacred-beasts-notes-own",
+          "page": "Sacred_Beasts.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「罪祸之三幻魔-降雷皇 哈蒙」的②效果, 是必发效果."
+            },
+            {
+              "text": "「无穷之三幻魔-幻魔皇 拉比艾尔」的②效果可以在伤害步骤开始时, 伤害计算前发动."
+            },
+            {
+              "text": "「三幻魔的失乐园」①效果特召的怪兽不受对方发动的魔法/陷阱效果影响. 这个效果特召的怪兽只要曾一度不在怪兽区域表侧表示存在, 这个状态就不存在."
+            },
+            {
+              "text": "「三幻魔的失乐园」②效果只有原本等级是10的本家怪兽存在才能抽2."
+            },
+            {
+              "text": "「三幻魔合杀」①效果后续必须要有2只以上原本等级是10的本家才能适用."
+            },
+            {
+              "text": "「三幻魔合杀」②效果只能融合「幻魔」怪兽."
+            },
+            {
+              "text": "用●的方法特召「混沌之三幻魔」时, 不能送墓Token."
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "三幻魔",
+          "id": "sacred-beasts-continuous-effects-own",
+          "page": "Sacred_Beasts.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "三幻魔",
+          "id": "sacred-beasts-restrictions-own",
+          "page": "Sacred_Beasts.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「神鸣」拿的怪以及同名怪两个回合不能通召."
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "三幻魔",
+          "id": "sacred-beasts-summon-conditions-own",
+          "page": "Sacred_Beasts.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「虚空俏丽魔术师」要求Token以外相同种族的怪兽."
+            },
+            {
+              "text": "「完美电子多元驱动蛇·神龙」素材必须全是连接怪兽."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

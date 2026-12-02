@@ -1,0 +1,92 @@
+{
+  "name": "K9",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "K9",
+          "id": "embed-k9-ruling-own",
+          "page": "Embed_K9.html",
+          "own": true,
+          "entries": [],
+          "references": [
+            {
+              "page": "k9.html",
+              "groupId": "k9-ruling-own",
+              "section": "ruling"
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "K9",
+          "id": "embed-k9-notes-own",
+          "page": "Embed_K9.html",
+          "own": true,
+          "entries": [],
+          "references": [
+            {
+              "page": "k9.html",
+              "groupId": "k9-notes-own",
+              "section": "notes"
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "K9",
+          "id": "embed-k9-continuous-effects-own",
+          "page": "Embed_K9.html",
+          "own": true,
+          "entries": [],
+          "references": [
+            {
+              "page": "k9.html",
+              "groupId": "k9-continuous-effects-own",
+              "section": "continuous-effects"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "K9",
+          "id": "embed-k9-restrictions-own",
+          "page": "Embed_K9.html",
+          "own": true,
+          "entries": [],
+          "references": [
+            {
+              "page": "k9.html",
+              "groupId": "k9-restrictions-own",
+              "section": "restrictions"
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "K9",
+          "id": "embed-k9-summon-conditions-own",
+          "page": "Embed_K9.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

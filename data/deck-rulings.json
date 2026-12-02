@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "decks": {
+    "decks/Albaz.html": {
+      "name": "烙印",
+      "file": "Albaz.json"
+    },
+    "decks/Aleister.html": {
+      "name": "阿莱斯特/召唤兽",
+      "file": "Aleister.json"
+    },
+    "decks/Amazoness.html": {
+      "name": "亚马逊/鹰身女郎",
+      "file": "Amazoness.json"
+    },
+    "decks/Apophis.html": {
+      "name": "王家/利息德",
+      "file": "Apophis.json"
+    },
+    "decks/Artmage.html": {
+      "name": "神艺",
+      "file": "Artmage.json"
+    },
+    "decks/Ashtra.html": {
+      "name": "艮神鬼",
+      "file": "Ashtra.json"
+    },
+    "decks/Atlantis.html": {
+      "name": "亚特兰蒂斯",
+      "file": "Atlantis.json"
+    },
+    "decks/Blitzclique.html": {
+      "name": "雷盟",
+      "file": "Blitzclique.json"
+    },
+    "decks/Chaos.html": {
+      "name": "混沌",
+      "file": "Chaos.json"
+    },
+    "decks/ClownClan.html": {
+      "name": "道化之一座",
+      "file": "ClownClan.json"
+    },
+    "decks/Dark_Magician.html": {
+      "name": "黑魔导",
+      "file": "Dark_Magician.json"
+    },
+    "decks/DDD.html": {
+      "name": "DDD",
+      "file": "DDD.json"
+    },
+    "decks/Destiny_HERO.html": {
+      "name": "命运英雄",
+      "file": "Destiny_HERO.json"
+    },
+    "decks/DoomZ.html": {
+      "name": "终刻",
+      "file": "DoomZ.json"
+    },
+    "decks/DracotailBranded.html": {
+      "name": "星辰烙印",
+      "file": "DracotailBranded.json"
+    },
+    "decks/Earth_Machine.html": {
+      "name": "地机",
+      "file": "Earth_Machine.json"
+    },
+    "decks/Elfnote.html": {
+      "name": "耀圣",
+      "file": "Elfnote.json"
+    },
+    "decks/Embed_K9.html": {
+      "name": "K9",
+      "file": "Embed_K9.json"
+    },
+    "decks/Embed_Magistus.html": {
+      "name": "大贤者",
+      "file": "Embed_Magistus.json"
+    },
+    "decks/Enneacraft.html": {
+      "name": "纠罪巧",
+      "file": "Enneacraft.json"
+    },
+    "decks/Exosister.html": {
+      "name": "救祓少女",
+      "file": "Exosister.json"
+    },
+    "decks/Fairy.html": {
+      "name": "妖精传姬",
+      "file": "Fairy.json"
+    },
+    "decks/Hero.html": {
+      "name": "英雄",
+      "file": "Hero.json"
+    },
+    "decks/Hope.html": {
+      "name": "霍普",
+      "file": "Hope.json"
+    },
+    "decks/JackAtlas.html": {
+      "name": "红莲魔",
+      "file": "JackAtlas.json"
+    },
+    "decks/k9.html": {
+      "name": "K9",
+      "file": "k9.json"
+    },
+    "decks/Kewl_Tune.html": {
+      "name": "杀手旋律",
+      "file": "Kewl_Tune.json"
+    },
+    "decks/KV.html": {
+      "name": "征服斗魂K9",
+      "file": "KV.json"
+    },
+    "decks/Lunalight.html": {
+      "name": "月光",
+      "file": "Lunalight.json"
+    },
+    "decks/Magnet.html": {
+      "name": "磁石战士",
+      "file": "Magnet.json"
+    },
+    "decks/Maliss.html": {
+      "name": "码丽丝",
+      "file": "Maliss.json"
+    },
+    "decks/Mitsurugi.html": {
+      "name": "巳剑",
+      "file": "Mitsurugi.json"
+    },
+    "decks/Orcust.html": {
+      "name": "自奏圣乐",
+      "file": "Orcust.json"
+    },
+    "decks/Power_Patron.html": {
+      "name": "狱神",
+      "file": "Power_Patron.json"
+    },
+    "decks/Radiant_Typhoon.html": {
+      "name": "绚岚",
+      "file": "Radiant_Typhoon.json"
+    },
+    "decks/Raise_Moon.html": {
+      "name": "盈彩月夜",
+      "file": "Raise_Moon.json"
+    },
+    "decks/Reindsurm.html": {
+      "name": "轮回虫龙",
+      "file": "Reindsurm.json"
+    },
+    "decks/Rokket.html": {
+      "name": "弹丸",
+      "file": "Rokket.json"
+    },
+    "decks/Sacred_Beasts.html": {
+      "name": "三幻魔",
+      "file": "Sacred_Beasts.json"
+    },
+    "decks/Salamangreat.html": {
+      "name": "转生炎兽",
+      "file": "Salamangreat.json"
+    },
+    "decks/Shaddoll.html": {
+      "name": "影依",
+      "file": "Shaddoll.json"
+    },
+    "decks/Sky_Striker.html": {
+      "name": "闪刀",
+      "file": "Sky_Striker.json"
+    },
+    "decks/Solfachord.html": {
+      "name": "七音服",
+      "file": "Solfachord.json"
+    },
+    "decks/Sun_God.html": {
+      "name": "太阳神",
+      "file": "Sun_God.json"
+    },
+    "decks/SynchronizeGS.html": {
+      "name": "耀圣星尘同调均",
+      "file": "SynchronizeGS.json"
+    },
+    "decks/Tellarknight.html": {
+      "name": "星骑士",
+      "file": "Tellarknight.json"
+    },
+    "decks/Time_Dark_Magician.html": {
+      "name": "时间黑魔术师",
+      "file": "Time_Dark_Magician.json"
+    },
+    "decks/Toon.html": {
+      "name": "卡通",
+      "file": "Toon.json"
+    },
+    "decks/Umbral_Horror.html": {
+      "name": "阴影",
+      "file": "Umbral_Horror.json"
+    },
+    "decks/Unchained.html": {
+      "name": "破械",
+      "file": "Unchained.json"
+    },
+    "decks/White_Crow.html": {
+      "name": "白鸦",
+      "file": "White_Crow.json"
+    },
+    "decks/Witchcrafter.html": {
+      "name": "魔女术",
+      "file": "Witchcrafter.json"
+    },
+    "decks/Xenovader.html": {
+      "name": "异解△",
+      "file": "Xenovader.json"
+    },
+    "decks/Yummy.html": {
+      "name": "Yummy",
+      "file": "Yummy.json"
+    },
+    "decks/Zenet.html": {
+      "name": "归光",
+      "file": "Zenet.json"
+    }
+  }
+}

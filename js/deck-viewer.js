@@ -1003,7 +1003,7 @@
                 continue;
             }
 
-            if (parent.closest('script, style, textarea, code, pre, a, #deck-raw, #deck-render, #card-hover, #card-effect-hover')) {
+            if (parent.closest('script, style, textarea, code, pre, a, .card-effect-trigger, #deck-raw, #deck-render, #card-hover, #card-effect-hover')) {
                 continue;
             }
 
@@ -1013,104 +1013,52 @@
         return textNodes;
     }
 
-    function collectQuotedCardNames(roots) {
-        const names = new Set();
+    // 卡名查询期间保留原文，解析成功后逐张绑定。
+    const pendingQuotedNames = new WeakSet();
+    let bindQuotedCardTrigger;
 
-        roots.forEach((root) => {
+    function initQuotedCardEffectHover(contentRoots = Array.from(document.querySelectorAll('.entry__content'))) {
+        const occurrences = new Map();
+        contentRoots.forEach((root) => {
             collectQuotedTextNodes(root).forEach((node) => {
-                const text = node.nodeValue || '';
+                if (pendingQuotedNames.has(node)) return;
 
-                QUOTED_CARD_PATTERN.lastIndex = 0;
+                const fragment = document.createDocumentFragment();
+                const text = node.nodeValue;
+                let cursor = 0;
+                for (const match of text.matchAll(QUOTED_CARD_PATTERN)) {
+                    const cardName = match[1].trim();
+                    if (!isLikelyCardName(cardName)) continue;
 
-                let match = QUOTED_CARD_PATTERN.exec(text);
-
-                while (match) {
-                    const rawName = match[1].trim();
-
-                    if (isLikelyCardName(rawName)) {
-                        names.add(rawName);
-                    }
-
-                    match = QUOTED_CARD_PATTERN.exec(text);
+                    fragment.appendChild(document.createTextNode(text.slice(cursor, match.index)));
+                    const quoted = document.createTextNode(match[0]);
+                    fragment.appendChild(quoted);
+                    pendingQuotedNames.add(quoted);
+                    if (!occurrences.has(cardName)) occurrences.set(cardName, []);
+                    occurrences.get(cardName).push(quoted);
+                    cursor = match.index + match[0].length;
                 }
+                if (!cursor) return;
+                fragment.appendChild(document.createTextNode(text.slice(cursor)));
+                node.parentNode.replaceChild(fragment, node);
             });
         });
 
-        return Array.from(names);
-    }
+        occurrences.forEach((nodes, cardName) => {
+            resolveCardByName(cardName).then((card) => {
+                nodes.forEach((node) => {
+                    pendingQuotedNames.delete(node);
+                    if (!node.isConnected || !card?.id || !card.text) return;
 
-    async function buildResolvedCardMap(cardNames) {
-        const resolvedMap = new Map();
-        // 每批只维持两名查询任务，避免整页卡名一次性占满等待队列。
-        let nextIndex = 0;
-        const resolveNext = async () => {
-            while (nextIndex < cardNames.length) {
-                const cardName = cardNames[nextIndex++];
-                const card = await resolveCardByName(cardName);
-                if (card?.id && card?.text) {
-                    resolvedMap.set(normalizeCardName(cardName), card);
-                }
-            }
-        };
-        await Promise.all(Array.from({ length: Math.min(2, cardNames.length) }, resolveNext));
-
-        return resolvedMap;
-    }
-
-    function wrapQuotedCardNames(root, resolvedCardMap) {
-        const textNodes = collectQuotedTextNodes(root);
-
-        textNodes.forEach((node) => {
-            const text = node.nodeValue;
-
-            if (!text) {
-                return;
-            }
-
-            QUOTED_CARD_PATTERN.lastIndex = 0;
-
-            let cursor = 0;
-            let hasReplacement = false;
-            let match = QUOTED_CARD_PATTERN.exec(text);
-            const fragment = document.createDocumentFragment();
-
-            while (match) {
-                const fullMatch = match[0];
-                const rawName = match[1].trim();
-                const matchIndex = match.index;
-
-                if (matchIndex > cursor) {
-                    fragment.appendChild(document.createTextNode(text.slice(cursor, matchIndex)));
-                }
-
-                const resolvedCard = resolvedCardMap.get(normalizeCardName(rawName));
-
-                if (isLikelyCardName(rawName) && resolvedCard) {
                     const trigger = document.createElement('span');
                     trigger.className = 'card-effect-trigger';
-                    trigger.dataset.cardKey = normalizeCardName(rawName);
-                    trigger.dataset.cardName = resolvedCard.text.name || rawName;
-                    trigger.dataset.cardId = String(resolvedCard.id);
-                    trigger.textContent = fullMatch;
-                    fragment.appendChild(trigger);
-                    hasReplacement = true;
-                } else {
-                    fragment.appendChild(document.createTextNode(fullMatch));
-                }
-
-                cursor = matchIndex + fullMatch.length;
-                match = QUOTED_CARD_PATTERN.exec(text);
-            }
-
-            if (!hasReplacement) {
-                return;
-            }
-
-            if (cursor < text.length) {
-                fragment.appendChild(document.createTextNode(text.slice(cursor)));
-            }
-
-            node.parentNode.replaceChild(fragment, node);
+                    trigger.dataset.cardName = card.text.name || cardName;
+                    trigger.textContent = node.nodeValue;
+                    if (!bindQuotedCardTrigger) bindQuotedCardTrigger = createQuotedCardTooltip();
+                    bindQuotedCardTrigger(trigger, card);
+                    node.parentNode.replaceChild(trigger, node);
+                });
+            });
         });
     }
 
@@ -1171,25 +1119,9 @@
         return ['持续适用的效果', '召唤条件', '自肃'].includes(title);
     }
 
-    async function initQuotedCardEffectHover(contentRoots = Array.from(document.querySelectorAll('.entry__content'))) {
-
-        if (contentRoots.length === 0) {
-            return;
-        }
-
-        const candidateNames = collectQuotedCardNames(Array.from(contentRoots));
-        const resolvedCardMap = await buildResolvedCardMap(candidateNames);
-
-        if (resolvedCardMap.size === 0) {
-            return;
-        }
-
-        contentRoots.forEach((root) => wrapQuotedCardNames(root, resolvedCardMap));
-
+    // 所有异步插入的卡名共用同一个浮窗和关闭事件。
+    function createQuotedCardTooltip() {
         const tooltip = ensureEffectTooltip();
-        const triggers = contentRoots.flatMap((root) =>
-            Array.from(root.querySelectorAll('.card-effect-trigger'))
-        );
         let activeTrigger = null;
         let pinnedTrigger = null;
         let hideTimeout = null;
@@ -1219,26 +1151,9 @@
             }, 120);
         }
 
-        function getResolvedCard(trigger) {
-            const cardId = trigger.dataset.cardId;
-            const cardKey = trigger.dataset.cardKey;
-
-            if (!cardId || !cardKey) {
-                return null;
-            }
-
-            return resolvedCardMap.get(cardKey) || null;
-        }
-
-        triggers.forEach((trigger) => {
+        function bindTrigger(trigger, card) {
             trigger.addEventListener('mouseenter', (event) => {
                 if (pinnedTrigger && pinnedTrigger !== trigger) {
-                    return;
-                }
-
-                const card = getResolvedCard(trigger);
-
-                if (!card?.text) {
                     return;
                 }
 
@@ -1266,12 +1181,6 @@
                 event.preventDefault();
                 event.stopPropagation();
 
-                const card = getResolvedCard(trigger);
-
-                if (!card?.text) {
-                    return;
-                }
-
                 clearTimeout(hideTimeout);
                 activeTrigger = trigger;
                 pinnedTrigger = trigger;
@@ -1282,7 +1191,7 @@
                     showEffectTooltip(tooltip, trigger, card, undefined, undefined, { pin: true });
                 }
             });
-        });
+        }
 
         document.addEventListener('click', (event) => {
             if (event.target instanceof Element && event.target.closest('.card-effect-trigger')) {
@@ -1301,13 +1210,13 @@
 
             queueHideTooltip(true);
         });
+        return bindTrigger;
     }
 
     initDeckViewer();
     initQuotedCardEffectHover();
     document.addEventListener('rulinginclude:loaded', (event) => {
-        if (event instanceof CustomEvent && event.detail instanceof Element) {
-            initQuotedCardEffectHover([event.detail]);
-        }
+        const roots = Array.isArray(event.detail) ? event.detail : [event.detail];
+        initQuotedCardEffectHover(roots.filter((root) => root instanceof Element));
     });
 })();

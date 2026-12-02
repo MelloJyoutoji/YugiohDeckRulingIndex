@@ -1,0 +1,95 @@
+{
+  "name": "归光",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "归光",
+          "id": "zenet-ruling-own",
+          "page": "Zenet.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "自身效果当作通常怪兽, 未再次召唤的二重怪兽, 原本种类是魔陷卡的怪兽当作通常怪兽在怪兽区域. 这些卡不视为通常怪兽卡."
+            },
+            {
+              "text": "视为通常怪兽卡特召在怪兽区域的怪兽也是通常怪兽."
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "归光",
+          "id": "zenet-notes-own",
+          "page": "Zenet.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「塞尼特纳赫特·斯芬克斯」(狗头)有装备时, 不受对方发动的效果影响."
+            },
+            {
+              "text": "「塔乌塞尼特·阿贾特」(蛇)有装备时, 不会被效果破坏."
+            },
+            {
+              "text": "「塞尼特摩斯·尼库贝特」(鸟头)有装备时, 不会被战斗破坏."
+            },
+            {
+              "text": "「归光之契」发动的回合, 「塞尼特」场上的「鲜花女男爵」不是护航."
+            },
+            {
+              "text": "「光器之瀑布」②效果的发动条件是比3000高. 「光器之降雷」也一样."
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "归光",
+          "id": "zenet-continuous-effects-own",
+          "page": "Zenet.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "归光",
+          "id": "zenet-restrictions-own",
+          "page": "Zenet.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「归光之契」有不死族效果自肃, 且这个效果特召的怪兽不能直击."
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "归光",
+          "id": "zenet-summon-conditions-own",
+          "page": "Zenet.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

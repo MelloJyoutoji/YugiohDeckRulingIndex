@@ -1,0 +1,93 @@
+{
+  "name": "艮神鬼",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "艮神鬼",
+          "id": "ashtra-ruling-own",
+          "page": "Ashtra.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "艮神鬼",
+          "id": "ashtra-notes-own",
+          "page": "Ashtra.html",
+          "own": true,
+          "entries": [
+            {
+              "id": "477d8777f4f1c67b",
+              "text": "「金神之战鬼 朱沙」的①只能让自己场上的里侧表示卡回到手卡或额外卡组；②只能从自己手卡或自己场上的里侧表示卡中送去墓地1张陷阱卡。"
+            },
+            {
+              "id": "dba5849db852f36b",
+              "text": "「剑鬼之神域」的①选择效果无效时，要求对方场上没有里侧表示卡。"
+            },
+            {
+              "id": "b4b46a723416610c",
+              "text": "「鬼神 朱沙之王」的②只能以自己墓地或表侧除外的最多2张「艮神鬼」怪兽·陷阱卡为对象。"
+            },
+            {
+              "id": "2e97795d198beeae",
+              "text": "「鬼神 水子守命」的②只能以自己墓地或表侧除外的1张「艮神鬼」陷阱卡为对象；场上里侧表示卡至少3张时，才能改以自己墓地的1张陷阱卡为对象。"
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "艮神鬼",
+          "id": "ashtra-continuous-effects-own",
+          "page": "Ashtra.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "艮神鬼",
+          "id": "ashtra-restrictions-own",
+          "page": "Ashtra.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "艮神鬼",
+          "id": "ashtra-summon-conditions-own",
+          "page": "Ashtra.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

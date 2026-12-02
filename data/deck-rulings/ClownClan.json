@@ -1,0 +1,84 @@
+{
+  "name": "道化之一座",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "道化之一座",
+          "id": "clownclan-ruling-own",
+          "page": "ClownClan.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "道化之一座",
+          "id": "clownclan-notes-own",
+          "page": "ClownClan.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「道化一座『怪演』」(陷阱)②效果只能上级召唤本家怪兽."
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "道化之一座",
+          "id": "clownclan-continuous-effects-own",
+          "page": "ClownClan.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "道化之一座",
+          "id": "clownclan-restrictions-own",
+          "page": "ClownClan.html",
+          "own": true,
+          "intro": "系列自肃是: 卡组/额外卡组特召的怪兽效果不能发动.",
+          "entries": [
+            {
+              "text": "「道化一座『极艺』」(速攻)拉人后有两个回合的系列自肃. 「道化一座『开演』」(永续)也一样."
+            },
+            {
+              "text": "「道化一座『怪演』」(陷阱)只要卡发动了就有两个回合的系列自肃."
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "道化之一座",
+          "id": "clownclan-summon-conditions-own",
+          "page": "ClownClan.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

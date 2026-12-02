@@ -1,0 +1,101 @@
+{
+  "name": "霍普",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "霍普",
+          "id": "hope-ruling-own",
+          "page": "Hope.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「为让超量怪兽的效果发动而被取除」类效果, 这个发动的效果被发动无效的场合, 也可以发动这类效果."
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "霍普",
+          "id": "hope-notes-own",
+          "page": "Hope.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "①效果特殊召唤的「怒怒怒怒战士」在场上被无效后, 等级变回6, 攻击力变回2300."
+            },
+            {
+              "text": "「异热同心从者-升华贤者」只有作为「希望皇 霍普」怪兽的超量素材才能赋予效果."
+            },
+            {
+              "text": "「我我我我少女」只有在有口吃字段怪兽作为超量素材才能发动检索效果."
+            },
+            {
+              "text": "「未来No.0 未来皇 霍普·异热同心」的涨攻效果只计算自己场上与对方墓地."
+            },
+            {
+              "text": "自己没有可用的怪兽区域的场合, 也能发动「未来No.0 未来龙皇 霍普」的②效果. 处理时没有可用的怪兽区域的场合, 那个场上发动效果的怪兽破坏送去墓地."
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "霍普",
+          "id": "hope-continuous-effects-own",
+          "page": "Hope.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "霍普",
+          "id": "hope-restrictions-own",
+          "page": "Hope.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "「怒怒怒怒战士」自跳后有从额外卡组超量召唤自肃. 「隆隆隆哥布林德伯格」发动①效果后也一样."
+            },
+            {
+              "text": "「No.99 希望皇 霍普德拉戈纳」从额外卡组把怪兽特殊召唤的效果有全回合额外卡组特殊召唤超量怪兽誓约, 且只有自身可以直接攻击."
+            },
+            {
+              "text": "「异热同心从者-希望贤者」发动卡组特召人效果后有额外卡组特殊召唤超量怪兽自肃, 且只有「No.」怪兽可以攻击."
+            },
+            {
+              "text": "「圣王的粉碎」会影响: 「No.60 刻不知之杜加雷斯」, 「我我我我少女」, 「拟声蜥蜴」."
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "霍普",
+          "id": "hope-summon-conditions-own",
+          "page": "Hope.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

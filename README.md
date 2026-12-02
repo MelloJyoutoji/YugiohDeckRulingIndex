@@ -30,6 +30,19 @@
 | 排行同步 | Python 标准库、GitHub Actions |
 | 卡组代理 | Vercel Serverless Function（TypeScript） |
 
+### 卡组裁定接口
+
+卡组页面和外部调用方可以通过统一接口读取五个栏目。`deck` 支持卡组中文名、别名和页面文件名，`section` 可选。
+
+```text
+GET /api/deck-rulings?deck=影依&section=ruling
+GET /api/deck-rulings?deck=影依&section=裁定&format=json
+```
+
+可用的 `section` 值为 `ruling`、`notes`、`continuous-effects`、`restrictions` 和 `summon-conditions`，也支持对应的中文栏目名。省略 `section` 时返回五个栏目。
+
+默认的 `format=html` 保留原有响应结构，`content` 为 HTML 字符串，查询五栏时为按栏目键索引的 HTML 对象。使用 `format=json` 时返回 `version: 2`，单栏的条目位于 `content.groups[].entries[]`，五栏的条目位于 `content[栏目键].groups[].entries[]`。`references` 保存跨页引用的来源和条目 ID，调用方可按需查询来源栏目。`data/deck-rulings.json` 是卡组索引，正文在 `data/deck-rulings/` 下按卡组分别保存。
+
 ## 项目结构
 
 ```text
@@ -72,7 +85,18 @@ YugiohDeckRulingIndex/
 
 ### 更新已有卡组
 
-在 `decks/` 中对应的 HTML 页面修改裁定内容，并按需更新 `index.html` 中该卡组的 `data-updated` 标记。单卡裁定在 `cards/` 中维护。
+打开 `data/deck-rulings/页面名.json`，例如 `data/deck-rulings/Albaz.json`。根据 `sections` 下的栏目键找到对应的 `groups`，在该组的 `entries` 数组中新增或编辑条目。普通条目只需填写 `text`，确定的日期写入 `date`，效果原文逐条写入 `quotes`。正文中的 `\n` 显示为换行，`[文字](https://…)` 显示为链接。
+
+```json
+{
+  "id": "unique-entry-id",
+  "text": "裁定说明。",
+  "date": "2026-01-01",
+  "quotes": ["相关效果的完整原文。"]
+}
+```
+
+已有 `id` 的条目应保留原 ID。跨页引用在分组的 `references` 中维护，填写 `page`（相对于 `decks/`）、`section` 和来源分组的 `groupId`。填写 `entryIds` 可指定条目，省略则引用来源分组的全部条目。按需更新 `index.html` 中该卡组的 `data-updated` 标记。单卡裁定在 `cards/` 中维护。
 
 MyCard 构筑由同步脚本自动维护首页日期：按系列比较同步前后的构筑码集合，仅在构筑新增、删除或卡组码变化时，将对应卡组的 `data-updated` 更新为同步当天的北京时间日期（`YYYY-MM-DD`）。排名、积分、排列顺序或相同构筑的重复次数变化不会触发日期更新。首次同步没有旧快照时，按空构筑集合比较。
 
@@ -86,7 +110,7 @@ MyCard 构筑由同步脚本自动维护首页日期：按系列比较同步前�
 
 ### 新增卡组
 
-1. 参考已有卡组页面，在 `decks/` 中创建新的 HTML 文件，填写标题及裁定内容。页面中的公共样式、脚本和图标使用 `../css/`、`../js/` 等相对路径。
+1. 参考已有卡组页面，在 `decks/` 中创建新的 HTML 文件，填写标题并保留五栏的 `data-ruling-content` 容器。在 `data/deck-rulings/` 下创建该卡组的 JSON，再在 `data/deck-rulings.json` 的 `decks` 中登记页面路径、名称和 JSON 文件名。页面中的公共样式、脚本和图标使用 `../css/`、`../js/` 等相对路径。
 2. 在 `index.html` 中添加 `<deck-card data-page="decks/页面名.html">` 入口。
 3. 在 `header.html` 的卡组列表中添加 `decks/页面名.html` 链接。公共脚本按导航文件的位置解析链接，兼容根目录与子目录页面。
 4. 添加封面图片；按默认规则使用以下路径：
@@ -102,7 +126,7 @@ MyCard 构筑由同步脚本自动维护首页日期：按系列比较同步前�
 
 卡组页还会根据构筑名称自动引用单卡资料：先按 `data/mc-series-pages.json` 的主系列映射收集本页的全部有效前排构筑，无前排构筑时使用本页 `old_decks` 历史构筑。任一构筑的完整名称包含 `data/card-ruling-pages.json` 中某项 `aliases` 的名称，就从其 `page` 页面引入对应栏目。时间黑魔术师兼容“时间之黑魔术师”“城之内”，奥艺兼容“大艺术”，调和之天救龙按本名匹配；仅有卡号、没有名称的静态 YDK 不据此推断。
 
-自动引用保留裁定、注意、持续适用的效果、自肃、召唤条件及待核实的栏目归属、完整效果和来源链接；缺失栏目会自动补建，已有同来源、同栏目手工引用不会重复添加。此功能在浏览器加载时生效，读取配置指定的来源原文，不将正文复制写入引用方文件。新增来源时，在 `data/card-ruling-pages.json` 的 `cards` 数组中配置 `page`（相对站点根目录的路径）和非空名称数组 `aliases`；`cards/` 源页面栏目使用紧邻 `<h2>` 的带唯一 `id` 的 `.auto-number` 容器。时间黑魔术师在 `decks/Time_Dark_Magician.html` 中维护，各栏目以 `section.ruling-section` 包裹标题与正文，并在带唯一 `id` 的 `.auto-number` 容器上设置 `data-ruling-own="true"`，供其他卡组继续引用。
+自动引用保留裁定、注意、持续适用的效果、自肃、召唤条件及待核实的栏目归属、完整效果和来源链接；缺失栏目会自动补建，已有同来源、同栏目手工引用不会重复添加。此功能在浏览器加载时生效，读取配置指定的来源原文，不将正文复制写入引用方文件。新增来源时，在 `data/card-ruling-pages.json` 的 `cards` 数组中配置 `page`（相对站点根目录的路径）和非空名称数组 `aliases`；`cards/` 源页面栏目使用紧邻 `<h2>` 的带唯一 `id` 的 `.auto-number` 容器。时间黑魔术师的正文在 `data/deck-rulings/Time_Dark_Magician.json` 中维护。标记为 `own: true` 且带有 `id` 的分组，可供其他卡组自动引用。
 
 `Embed_K9.html` 与 `Embed_Magistus.html` 是卡组共享片段，保存在 `decks/`，由同目录的页面加载。图片继续保存在根目录的 `images/`。页面迁移后的访问地址为 `decks/页面名.html` 或 `cards/页面名.html`。
 

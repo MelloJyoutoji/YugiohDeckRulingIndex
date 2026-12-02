@@ -1,5 +1,6 @@
 <!-- article-content.html -->
 <link rel="stylesheet" href="../css/embed.css">
+<link rel="stylesheet" href="../css/deck-viewer.css">
 <div class="s-content content">
         <div class="content__page-header entry__header">
             <h1 class="display-1 entry__title">
@@ -17,16 +18,7 @@
                             <h2>裁定</h2>
                             <details class="ruling-fold">
                                 <summary>展开裁定</summary>
-                                <div class="ruling-fold__content">
-                                    <div class="ruling-axes">
-                                        <details class="ruling-axis" data-ruling-page="Embed_K9.html">
-                                            <summary>K9</summary>
-                                            <div class="auto-number" id="embed-k9-ruling-own" data-ruling-own="true">
-<!-- 旧片段入口沿用正式K9页面的栏目正文。 -->
-<div class="ruling-include" data-ruling-source="k9.html #k9-ruling-own &gt; *"></div>
-</div>
-                                        </details>
-                                    </div>
+                                <div class="ruling-fold__content" data-ruling-content>
                                 </div>
                             </details>
                         </section>
@@ -35,16 +27,7 @@
                             <h2>注意</h2>
                             <details class="ruling-fold">
                                 <summary>收起注意</summary>
-                                <div class="ruling-fold__content">
-                                    <div class="ruling-axes">
-                                        <details class="ruling-axis" data-ruling-page="Embed_K9.html">
-                                            <summary>K9</summary>
-                                            <div class="auto-number" id="embed-k9-notes-own" data-ruling-own="true">
-<!-- 旧片段入口沿用正式K9页面的栏目正文。 -->
-<div class="ruling-include" data-ruling-source="k9.html #k9-notes-own &gt; *"></div>
-</div>
-                                        </details>
-                                    </div>
+                                <div class="ruling-fold__content" data-ruling-content>
                                 </div>
                             </details>
                         </section>
@@ -54,16 +37,7 @@
                             <!-- 五栏统一使用整栏折叠，首次加载默认收起。 -->
                             <details class="ruling-fold">
                                 <summary>持续适用的效果</summary>
-                                <div class="ruling-fold__content">
-                                    <div class="ruling-axes">
-                                        <details class="ruling-axis" data-ruling-page="Embed_K9.html">
-                                            <summary>K9</summary>
-                                            <div class="auto-number" id="embed-k9-continuous-effects-own" data-ruling-own="true">
-        <!-- 旧片段入口沿用正式K9页面的栏目正文。 -->
-        <div class="ruling-include" data-ruling-source="k9.html #k9-continuous-effects-own &gt; *"></div>
-        </div>
-                                        </details>
-                                    </div>
+                                <div class="ruling-fold__content" data-ruling-content>
                                 </div>
                             </details>
                             </section>
@@ -73,16 +47,7 @@
                             <!-- 五栏统一使用整栏折叠，首次加载默认收起。 -->
                             <details class="ruling-fold">
                                 <summary>自肃</summary>
-                                <div class="ruling-fold__content">
-                                    <div class="ruling-axes">
-                                        <details class="ruling-axis" data-ruling-page="Embed_K9.html">
-                                            <summary>K9</summary>
-                                            <div class="auto-number" id="embed-k9-restrictions-own" data-ruling-own="true">
-        <!-- 旧片段入口沿用正式K9页面的栏目正文。 -->
-        <div class="ruling-include" data-ruling-source="k9.html #k9-restrictions-own &gt; *"></div>
-        </div>
-                                        </details>
-                                    </div>
+                                <div class="ruling-fold__content" data-ruling-content>
                                 </div>
                             </details>
                             </section>
@@ -92,16 +57,7 @@
                             <!-- 五栏统一使用整栏折叠，首次加载默认收起。 -->
                             <details class="ruling-fold">
                                 <summary>召唤条件</summary>
-                                <div class="ruling-fold__content">
-                                    <div class="ruling-axes">
-                                        <details class="ruling-axis" data-ruling-page="Embed_K9.html">
-                                            <summary>K9</summary>
-                                            <div class="auto-number" id="embed-k9-summon-conditions-own" data-ruling-own="true">
-        <!-- 旧片段入口沿用正式K9页面的栏目正文。 -->
-        <p>无</p>
-        </div>
-                                        </details>
-                                    </div>
+                                <div class="ruling-fold__content" data-ruling-content>
                                 </div>
                             </details>
                             </section>
@@ -110,12 +66,8 @@
 </div> <!-- end s-content -->
 
 <!-- 如果需要独立的JS，可以在这里添加 -->
-<script>
-// 如果需要初始化deck-viewer，可以在这里调用
-document.addEventListener('DOMContentLoaded', function() {
-    // 初始化deck-viewer的逻辑
-    if (typeof initDeckViewer === 'function') {
-        initDeckViewer();
-    }
-});
-</script>
+<script src="../js/jquery-3.2.1.min.js"></script>
+<script src="../js/plugins.js"></script>
+<script src="../js/main.js?v=20261201-ruling-data"></script>
+<!-- 与卡组页共用卡名浮窗及动态正文绑定。 -->
+<script src="../js/deck-viewer.js"></script>

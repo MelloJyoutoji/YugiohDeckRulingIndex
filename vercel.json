@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/deck-rulings.ts": {
+      "includeFiles": "data/deck-rulings/*.json"
+    }
+  }
+}

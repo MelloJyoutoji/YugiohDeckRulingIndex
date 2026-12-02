@@ -1,0 +1,80 @@
+{
+  "name": "白鸦",
+  "sections": {
+    "ruling": {
+      "groups": [
+        {
+          "name": "白鸦",
+          "id": "white-crow-ruling-own",
+          "page": "White_Crow.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "notes": {
+      "groups": [
+        {
+          "name": "白鸦",
+          "id": "white-crow-notes-own",
+          "page": "White_Crow.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "continuous-effects": {
+      "groups": [
+        {
+          "name": "白鸦",
+          "id": "white-crow-continuous-effects-own",
+          "page": "White_Crow.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "restrictions": {
+      "groups": [
+        {
+          "name": "白鸦",
+          "id": "white-crow-restrictions-own",
+          "page": "White_Crow.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    },
+    "summon-conditions": {
+      "groups": [
+        {
+          "name": "白鸦",
+          "id": "white-crow-summon-conditions-own",
+          "page": "White_Crow.html",
+          "own": true,
+          "entries": [
+            {
+              "text": "无"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

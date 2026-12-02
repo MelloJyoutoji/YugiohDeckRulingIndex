@@ -94,6 +94,82 @@
         
     };
 
+    // 本页与跨页引用共用请求。纯静态部署从同一份 JSON 读取资料。
+    var rulingRequests = new Map();
+    var rulingDataRequest;
+    var rulingRenderer;
+
+    // 接口和静态文件返回同一种数据，用相同的渲染入口生成正文。
+    function renderDeckRulingSections(sections) {
+        if (!rulingRenderer) {
+            rulingRenderer = import(new URL("js/deck-ruling-renderer.mjs", siteRoot).href);
+        }
+        return rulingRenderer.then(function(renderer) {
+            return Object.fromEntries(Object.entries(sections).map(function(pair) {
+                return [pair[0], renderer.renderRulingSection(pair[1])];
+            }));
+        });
+    }
+
+    function loadDeckRulingSections(pageUrl) {
+        var page = new URL(pageUrl);
+        var file = decodeURIComponent(page.pathname.split("/").pop() || "");
+        var key = "decks/" + (/\.html$/i.test(file) ? file : file + ".html");
+        if (!rulingRequests.has(key)) {
+            var apiUrl = new URL("api/deck-rulings", siteRoot);
+            apiUrl.searchParams.set("deck", key);
+            apiUrl.searchParams.set("format", "json");
+            rulingRequests.set(key, fetch(apiUrl.href).then(function(response) {
+                if (!response.ok) throw new Error("卡组接口返回 " + response.status);
+                return response.json();
+            }).then(function(payload) {
+                if (payload.page !== key || !payload.content) throw new Error("卡组接口未返回对应页面");
+                return payload.version === 2 ? renderDeckRulingSections(payload.content) : payload.content;
+            }).catch(function() {
+                if (!rulingDataRequest) {
+                    rulingDataRequest = fetch(new URL("data/deck-rulings.json", siteRoot).href).then(function(response) {
+                        if (!response.ok) throw new Error("静态资料返回 " + response.status);
+                        return response.json();
+                    });
+                }
+                return rulingDataRequest.then(function(data) {
+                    var deck = data.decks[key];
+                    if (!deck) throw new Error("静态资料缺少 " + key);
+                    // 旧缓存的数据仍可读。新索引只加载当前卡组及其实际引用的资料。
+                    if (deck.sections) return deck.sections;
+                    var dataUrl = new URL("data/deck-rulings/" + encodeURIComponent(deck.file), siteRoot);
+                    return fetch(dataUrl).then(function(response) {
+                        if (!response.ok) throw new Error("卡组数据返回 " + response.status);
+                        return response.json();
+                    }).then(function(data) {
+                        return renderDeckRulingSections(data.sections);
+                    });
+                });
+            }));
+        }
+        return rulingRequests.get(key);
+    }
+
+    // 还原跨页引用依赖的栏目选择器，单卡资料仍从其原页面读取。
+    function loadRulingSource(sourceUrl) {
+        if (!new URL(sourceUrl).pathname.startsWith(new URL("decks/", siteRoot).pathname)) {
+            return fetch(sourceUrl).then(function(response) {
+                if (!response.ok) throw new Error("无法读取裁定来源：" + response.status);
+                return response.text();
+            });
+        }
+        return loadDeckRulingSections(sourceUrl).then(function(sections) {
+            var titles = {
+                ruling: "裁定", notes: "注意", "continuous-effects": "持续适用的效果",
+                restrictions: "自肃", "summon-conditions": "召唤条件"
+            };
+            return '<div class="entry__content">' + Object.keys(titles).map(function(key) {
+                return '<section class="ruling-section" data-ruling-section="' + key + '"><h2>' +
+                    titles[key] + '</h2><div class="ruling-fold__content">' + sections[key] + '</div></section>';
+            }).join("") + '</div>';
+        });
+    }
+
    /* Load ruling includes
     * ------------------------------------------------------ */
     var ssLoadRulingIncludes = function() {
@@ -107,10 +183,7 @@
             var selector = source.slice(separator).trim();
             var selectedEntries = (include.getAttribute("data-ruling-entries") || "").split(/\s+/).filter(Boolean);
             if (!requests.has(sourceUrl)) {
-                requests.set(sourceUrl, fetch(sourceUrl, { cache: "no-store" }).then(function(response) {
-                    if (!response.ok) throw new Error("无法读取裁定来源：" + response.status);
-                    return response.text();
-                }));
+                requests.set(sourceUrl, loadRulingSource(sourceUrl));
             }
             requests.get(sourceUrl).then(function(html) {
                 // jQuery选择器兼容旧页面中的 :contains；来源脚本始终不执行。
@@ -135,6 +208,28 @@
             }).catch(function(error) {
                 console.error("加载裁定失败：", source, error);
             });
+        });
+    };
+
+    /** 只填充五栏正文容器，标题与大折叠沿用页面结构。 */
+    var ssLoadDeckRulingsApi = function() {
+        var targets = document.querySelectorAll("[data-ruling-content]");
+        if (!targets.length) return Promise.resolve();
+
+        return loadDeckRulingSections(window.location.href).then(function(sections) {
+            targets.forEach(function(target) {
+                var key = target.closest("[data-ruling-section]").getAttribute("data-ruling-section");
+                target.innerHTML = sections[key];
+            });
+            // 更新条数与卡片详情绑定，保留用户已经切换的整栏折叠状态。
+            document.dispatchEvent(new CustomEvent("rulinginclude:loaded", {
+                detail: Array.from(targets)
+            }));
+        }).catch(function(error) {
+            targets.forEach(function(target) {
+                target.textContent = "栏目加载失败，请刷新页面重试。";
+            });
+            console.error("卡组资料加载失败：", error);
         });
     };
 
@@ -358,7 +453,7 @@
             });
             // 按配置顺序写入，网络完成顺序不影响页面分组顺序。
             return Promise.all(sources.map(function(source) {
-                return fetchResource(source.page, false).then(function(html) {
+                return loadRulingSource(new URL(source.page, siteRoot).href).then(function(html) {
                     return { source: source, html: html };
                 }).catch(function(error) {
                     console.error("加载外轴资料失败:", source.page, error);
@@ -758,8 +853,15 @@
             // 先绑定动态内容通知，再初始化五栏折叠及启动公共内容加载。
             document.addEventListener("rulinginclude:loaded", ssFoldRulings);
             ssFoldRulings();
-            ssLoadRulingIncludes();
-            ssLoadMatchedCardRulings();
+            ssLoadDeckRulingsApi().then(function() {
+                ssLoadRulingIncludes();
+                ssLoadMatchedCardRulings();
+                // 原页面锚点可能位于异步插入的正文中。
+                if (window.location.hash) {
+                    var anchor = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+                    if (anchor) anchor.scrollIntoView();
+                }
+            });
             
             // 初始化其他功能
             ssPreloader();
