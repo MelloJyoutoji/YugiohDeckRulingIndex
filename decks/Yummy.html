@@ -66,7 +66,46 @@
                         </ul>
                     </div> <!-- end entry__header -->
 
-                    <div class="entry__content" data-ruling-layout="axes">
+                    <div class="entry__content" data-ruling-layout="axes" data-ruling-json="Yummy.json">
+                        <!-- 在对应栏目加载构筑使用的其他系列资料。 -->
+                        <template data-ruling-references>
+                            <div class="ruling-axis" data-ruling-reference-section="notes" data-ruling-axis="dark-magician" data-ruling-page="Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>黑魔导</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Dark_Magician.html #dark-magician-notes-own &gt; [data-ruling-entry]" data-ruling-json="Dark_Magician.json" data-ruling-entries="2695c9042a2d7704"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="continuous-effects" data-ruling-axis="dark-magician" data-ruling-page="Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>黑魔导</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Dark_Magician.html #dark-magician-continuous-effects-own &gt; *" data-ruling-json="Dark_Magician.json"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="continuous-effects" data-ruling-axis="time-dark-magician" data-ruling-page="Time_Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>时间黑魔术师</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Time_Dark_Magician.html #time-dark-magician-continuous-effects &gt; [data-ruling-entry]" data-ruling-json="Time_Dark_Magician.json" data-ruling-entries="10a4b7e79139508f 285ba1dcc2d56405"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="restrictions" data-ruling-axis="dark-magician" data-ruling-page="Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>黑魔导</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Dark_Magician.html #dark-magician-restrictions-own &gt; [data-ruling-entry]" data-ruling-json="Dark_Magician.json" data-ruling-entries="40c6d967b25f6416"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="summon-conditions" data-ruling-axis="dark-magician" data-ruling-page="Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>黑魔导</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Dark_Magician.html #dark-magician-summon-conditions-own &gt; *" data-ruling-json="Dark_Magician.json"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="summon-conditions" data-ruling-axis="time-dark-magician" data-ruling-page="Time_Dark_Magician.html">
+                                <p class="ruling-axis__title"><strong>时间黑魔术师</strong></p>
+                                <div class="auto-number">
+                                    <div class="ruling-include" data-ruling-source="Time_Dark_Magician.html #time-dark-magician-summon-conditions &gt; [data-ruling-entry]" data-ruling-json="Time_Dark_Magician.json" data-ruling-entries="225beba57f1909f1"></div>
+                                </div>
+                            </div>
+                        </template>
                         <!-- 各轴独立编号，通用及跨轴条目单独分组。 -->
                         <section class="ruling-section" data-ruling-section="ruling">
                             <h2>裁定</h2>
@@ -152,7 +191,7 @@
     <script src="../js/jquery-3.2.1.min.js"></script>
     <script src="../js/plugins.js"></script>
     <script src="../js/deck-names.js"></script>
-    <script src="../js/main.js?v=20261201-ruling-data"></script>
+    <script src="../js/main.js?v=20261208-ruling-json"></script>
     <script src="../js/deck-viewer.js"></script>
     <script src="../js/mc-deck-previews.js"></script>
 

@@ -58,7 +58,7 @@ function referenceHtml(reference) {
         attr('data-ruling-entries', reference.entryIds?.join(' ')) + '></div>';
 }
 
-function groupHtml(group, folded) {
+function groupHtml(group, grouped) {
     const content = [escape(group.intro), ...group.entries.map(entryHtml),
         ...(group.references ?? []).map(referenceHtml),
         ...(group.appendices ?? []).map((extra) =>
@@ -67,9 +67,11 @@ function groupHtml(group, folded) {
     const numbered = '<div class="auto-number"' + attr('id', group.id) +
         attr('data-ruling-own', group.own ? 'true' : undefined) + '>\n' + content + '\n</div>';
 
-    return folded ? '<details class="ruling-axis"' + attr('data-ruling-axis', group.axis) +
-        attr('data-ruling-page', group.page) + '>\n<summary>' + escape(group.name) +
-        '</summary>\n' + numbered + '\n</details>' : numbered;
+    // 保留空组的引用锚点，等动态引用补入条目时再显示标题。
+    return grouped ? '<div class="ruling-axis"' + attr('data-ruling-axis', group.axis) +
+        attr('data-ruling-page', group.page) + (content ? '' : ' hidden') +
+        '>\n<p class="ruling-axis__title"><strong>' +
+        escape(group.name) + '</strong></p>\n' + numbered + '\n</div>' : numbered;
 }
 
 export function renderRulingSection(section) {

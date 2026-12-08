@@ -12,7 +12,22 @@
             </ul>
         </div> <!-- end entry__header -->
 
-        <div class="entry__content" data-ruling-layout="axes">
+        <div class="entry__content" data-ruling-layout="axes" data-ruling-json="Embed_K9.json">
+                        <!-- 在对应栏目加载构筑使用的其他系列资料。 -->
+                        <template data-ruling-references>
+                            <div data-ruling-reference-section="ruling" data-ruling-reference-target="embed-k9-ruling-own">
+                                <div class="ruling-include" data-ruling-source="k9.html #k9-ruling-own &gt; *" data-ruling-json="k9.json"></div>
+                            </div>
+                            <div data-ruling-reference-section="notes" data-ruling-reference-target="embed-k9-notes-own">
+                                <div class="ruling-include" data-ruling-source="k9.html #k9-notes-own &gt; *" data-ruling-json="k9.json"></div>
+                            </div>
+                            <div data-ruling-reference-section="continuous-effects" data-ruling-reference-target="embed-k9-continuous-effects-own">
+                                <div class="ruling-include" data-ruling-source="k9.html #k9-continuous-effects-own &gt; *" data-ruling-json="k9.json"></div>
+                            </div>
+                            <div data-ruling-reference-section="restrictions" data-ruling-reference-target="embed-k9-restrictions-own">
+                                <div class="ruling-include" data-ruling-source="k9.html #k9-restrictions-own &gt; *" data-ruling-json="k9.json"></div>
+                            </div>
+                        </template>
 
             <section class="ruling-section" data-ruling-section="ruling">
                             <h2>裁定</h2>
@@ -68,6 +83,6 @@
 <!-- 如果需要独立的JS，可以在这里添加 -->
 <script src="../js/jquery-3.2.1.min.js"></script>
 <script src="../js/plugins.js"></script>
-<script src="../js/main.js?v=20261201-ruling-data"></script>
+<script src="../js/main.js?v=20261208-ruling-json"></script>
 <!-- 与卡组页共用卡名浮窗及动态正文绑定。 -->
 <script src="../js/deck-viewer.js"></script>

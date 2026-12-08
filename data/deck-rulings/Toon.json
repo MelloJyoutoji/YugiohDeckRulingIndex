@@ -152,6 +152,11 @@
           "id": "toon-restrictions-own",
           "page": "Toon.html",
           "own": true,
+          "entries": []
+        },
+        {
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
               "text": "「魔界特派员 死亡主播」在连接召唤的回合不能作为连接素材."
@@ -167,6 +172,11 @@
           "id": "toon-summon-conditions-own",
           "page": "Toon.html",
           "own": true,
+          "entries": []
+        },
+        {
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
               "text": "「重铠装-希望鳍条枪兵」需要3只等级4怪兽才能叠放."

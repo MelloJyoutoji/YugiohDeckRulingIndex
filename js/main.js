@@ -111,54 +111,100 @@
         });
     }
 
-    function loadDeckRulingSections(pageUrl) {
+    // 旧接口和快照可能直接提供带内层折叠的 HTML，在使用前统一为分组标题。
+    function normalizeLegacyRulingSections(sections) {
+        var template = document.createElement("template");
+        return Object.fromEntries(Object.entries(sections).map(function(pair) {
+            template.innerHTML = pair[1];
+            template.content.querySelectorAll("details.ruling-axis").forEach(function(fold) {
+                var group = document.createElement("div");
+                Array.prototype.forEach.call(fold.attributes, function(attribute) {
+                    if (attribute.name !== "open") group.setAttribute(attribute.name, attribute.value);
+                });
+                var summary = fold.querySelector(":scope > summary");
+                if (summary) {
+                    var title = document.createElement("p");
+                    title.className = "ruling-axis__title";
+                    var label = document.createElement("strong");
+                    label.textContent = summary.textContent;
+                    if (group.getAttribute("data-ruling-axis") === "general" ||
+                        /^(通用卡?|Others)$/i.test(label.textContent.trim())) {
+                        group.setAttribute("data-ruling-axis", "others");
+                        label.textContent = "Others";
+                    }
+                    title.appendChild(label);
+                    summary.replaceWith(title);
+                }
+                group.append.apply(group, Array.from(fold.childNodes));
+                fold.replaceWith(group);
+            });
+            return [pair[0], template.innerHTML];
+        }));
+    }
+
+    /**
+     * 按页面声明的 JSON 文件加载资料，接口仅作为旧页面兼容回退。
+     * @param {string} pageUrl 当前卡组页面地址
+     * @param {string|null} [declaredFile] HTML 声明的 JSON 文件名
+     */
+    function loadDeckRulingSections(pageUrl, declaredFile) {
         var page = new URL(pageUrl);
         var file = decodeURIComponent(page.pathname.split("/").pop() || "");
         var key = "decks/" + (/\.html$/i.test(file) ? file : file + ".html");
-        if (!rulingRequests.has(key)) {
-            var apiUrl = new URL("api/deck-rulings", siteRoot);
-            apiUrl.searchParams.set("deck", key);
-            apiUrl.searchParams.set("format", "json");
-            rulingRequests.set(key, fetch(apiUrl.href).then(function(response) {
-                if (!response.ok) throw new Error("卡组接口返回 " + response.status);
-                return response.json();
-            }).then(function(payload) {
-                if (payload.page !== key || !payload.content) throw new Error("卡组接口未返回对应页面");
-                return payload.version === 2 ? renderDeckRulingSections(payload.content) : payload.content;
-            }).catch(function() {
-                if (!rulingDataRequest) {
-                    rulingDataRequest = fetch(new URL("data/deck-rulings.json", siteRoot).href).then(function(response) {
-                        if (!response.ok) throw new Error("静态资料返回 " + response.status);
-                        return response.json();
-                    });
-                }
-                return rulingDataRequest.then(function(data) {
-                    var deck = data.decks[key];
-                    if (!deck) throw new Error("静态资料缺少 " + key);
-                    // 旧缓存的数据仍可读。新索引只加载当前卡组及其实际引用的资料。
-                    if (deck.sections) return deck.sections;
-                    var dataUrl = new URL("data/deck-rulings/" + encodeURIComponent(deck.file), siteRoot);
-                    return fetch(dataUrl).then(function(response) {
-                        if (!response.ok) throw new Error("卡组数据返回 " + response.status);
-                        return response.json();
-                    }).then(function(data) {
-                        return renderDeckRulingSections(data.sections);
+        var requestKey = key + "|" + (declaredFile || "");
+        if (!rulingRequests.has(requestKey)) {
+            /** 读取静态卡组文件，并使用与接口相同的渲染器。 */
+            function loadFile(fileName) {
+                var dataUrl = new URL("data/deck-rulings/" + encodeURIComponent(fileName), siteRoot);
+                return fetch(dataUrl.href).then(function(response) {
+                    if (!response.ok) throw new Error("卡组数据返回 " + response.status);
+                    return response.json();
+                }).then(function(data) {
+                    return renderDeckRulingSections(data.sections);
+                });
+            }
+
+            /** 兼容未声明 JSON 的页面及旧缓存。 */
+            function loadFallback() {
+                var apiUrl = new URL("api/deck-rulings", siteRoot);
+                apiUrl.searchParams.set("deck", key);
+                apiUrl.searchParams.set("format", "json");
+                return fetch(apiUrl.href).then(function(response) {
+                    if (!response.ok) throw new Error("卡组接口返回 " + response.status);
+                    return response.json();
+                }).then(function(payload) {
+                    if (payload.page !== key || !payload.content) throw new Error("卡组接口未返回对应页面");
+                    return payload.version === 2 ? renderDeckRulingSections(payload.content) :
+                        normalizeLegacyRulingSections(payload.content);
+                }).catch(function() {
+                    if (!rulingDataRequest) {
+                        rulingDataRequest = fetch(new URL("data/deck-rulings.json", siteRoot).href).then(function(response) {
+                            if (!response.ok) throw new Error("静态资料返回 " + response.status);
+                            return response.json();
+                        });
+                    }
+                    return rulingDataRequest.then(function(data) {
+                        var deck = data.decks[key];
+                        if (!deck) throw new Error("静态资料缺少 " + key);
+                        return deck.sections ? normalizeLegacyRulingSections(deck.sections) : loadFile(deck.file);
                     });
                 });
-            }));
+            }
+
+            rulingRequests.set(requestKey, declaredFile ? loadFile(declaredFile).catch(loadFallback) : loadFallback());
         }
-        return rulingRequests.get(key);
+        return rulingRequests.get(requestKey);
     }
 
     // 还原跨页引用依赖的栏目选择器，单卡资料仍从其原页面读取。
-    function loadRulingSource(sourceUrl) {
+    function loadRulingSource(sourceUrl, declaredFile) {
         if (!new URL(sourceUrl).pathname.startsWith(new URL("decks/", siteRoot).pathname)) {
             return fetch(sourceUrl).then(function(response) {
                 if (!response.ok) throw new Error("无法读取裁定来源：" + response.status);
                 return response.text();
             });
         }
-        return loadDeckRulingSections(sourceUrl).then(function(sections) {
+        return loadDeckRulingSections(sourceUrl, declaredFile).then(function(sections) {
             var titles = {
                 ruling: "裁定", notes: "注意", "continuous-effects": "持续适用的效果",
                 restrictions: "自肃", "summon-conditions": "召唤条件"
@@ -183,7 +229,7 @@
             var selector = source.slice(separator).trim();
             var selectedEntries = (include.getAttribute("data-ruling-entries") || "").split(/\s+/).filter(Boolean);
             if (!requests.has(sourceUrl)) {
-                requests.set(sourceUrl, loadRulingSource(sourceUrl));
+                requests.set(sourceUrl, loadRulingSource(sourceUrl, include.getAttribute("data-ruling-json")));
             }
             requests.get(sourceUrl).then(function(html) {
                 // jQuery选择器兼容旧页面中的 :contains；来源脚本始终不执行。
@@ -211,15 +257,42 @@
         });
     };
 
+    /** 将 HTML 声明的引用放入对应栏目的编号容器。 */
+    function insertDeckRulingReferences(target, sectionKey, template) {
+        if (!template) return;
+        template.content.querySelectorAll("[data-ruling-reference-section]").forEach(function(config) {
+            if (config.getAttribute("data-ruling-reference-section") !== sectionKey) return;
+            var destinationId = config.getAttribute("data-ruling-reference-target");
+            if (destinationId) {
+                var destination = target.querySelector("#" + destinationId);
+                if (destination) {
+                    destination.appendChild(config.cloneNode(true));
+                    var axis = destination.closest(".ruling-axis");
+                    if (axis) axis.hidden = false;
+                }
+                return;
+            }
+            var groups = target.querySelector(".ruling-axes");
+            if (groups) {
+                var others = groups.querySelector('[data-ruling-axis="others"]');
+                groups.insertBefore(config.cloneNode(true), others);
+            }
+        });
+    }
+
     /** 只填充五栏正文容器，标题与大折叠沿用页面结构。 */
     var ssLoadDeckRulingsApi = function() {
         var targets = document.querySelectorAll("[data-ruling-content]");
         if (!targets.length) return Promise.resolve();
 
-        return loadDeckRulingSections(window.location.href).then(function(sections) {
+        var entry = document.querySelector(".entry__content[data-ruling-json]");
+        var declaredFile = entry && entry.getAttribute("data-ruling-json");
+        var references = entry && entry.querySelector("template[data-ruling-references]");
+        return loadDeckRulingSections(window.location.href, declaredFile).then(function(sections) {
             targets.forEach(function(target) {
                 var key = target.closest("[data-ruling-section]").getAttribute("data-ruling-section");
                 target.innerHTML = sections[key];
+                insertDeckRulingReferences(target, key, references);
             });
             // 更新条数与卡片详情绑定，保留用户已经切换的整栏折叠状态。
             document.dispatchEvent(new CustomEvent("rulinginclude:loaded", {
@@ -342,8 +415,8 @@
             });
         }
 
-        /** 五栏各自建立轴分组，已存在的折叠状态不因异步更新而重置。 */
-        function getSectionContainer(title, source, sourceDocument) {
+        /** 优先复用已配置的系列分组，再为引用建立带标题的编号分组。 */
+        function getSectionContainer(title, source, sourceDocument, isDeckPage) {
             var headings = Array.prototype.slice.call(entryContent.querySelectorAll("h2"));
             var heading = headings.find(function(node) { return node.textContent.trim() === title; });
             if (!heading) {
@@ -373,23 +446,30 @@
                 var page = group.getAttribute("data-ruling-page");
                 return page && new URL(page, document.baseURI).href === sourceUrl;
             });
+            var others = groups.querySelector('[data-ruling-axis="others"]');
+            var useOthers = !axis && !isDeckPage;
+            if (useOthers) axis = others;
             if (!axis) {
-                axis = document.createElement("details");
+                axis = document.createElement("div");
                 axis.className = "ruling-axis";
-                axis.setAttribute("data-ruling-page", sourceUrl);
-                // 动态新增轴默认收起；已经存在的轴不重新设置状态。
-                axis.open = false;
-                var summary = document.createElement("summary");
+                axis.setAttribute(useOthers ? "data-ruling-axis" : "data-ruling-page",
+                    useOthers ? "others" : sourceUrl);
+                var label = document.createElement("p");
+                label.className = "ruling-axis__title";
+                var labelText = document.createElement("strong");
                 var sourceTitle = sourceDocument.querySelector(".entry__title, title");
-                summary.textContent = source.name || sourceTitle && sourceTitle.textContent.trim() || source.aliases[0];
+                labelText.textContent = useOthers ? "Others" :
+                    source.name || sourceTitle && sourceTitle.textContent.trim() || source.aliases[0];
+                label.appendChild(labelText);
                 var axisContent = document.createElement("div");
                 axisContent.className = "auto-number";
-                axis.appendChild(summary);
+                axis.appendChild(label);
                 axis.appendChild(axisContent);
-                // 无对应页面的遗留轴保持原位，新增轴按配置顺序追加。
-                groups.appendChild(axis);
+                // 新增系列放在 Others 前面。插入分组无需重建外层折叠。
+                groups.insertBefore(axis, others);
             }
-            // 自身没有条目而外轴有内容时，不展示空的自身轴折叠。
+            axis.hidden = false;
+            // 自身没有条目而引用已有内容时，隐藏空的自身分组。
             groups.querySelectorAll('[data-ruling-own="true"]').forEach(function(own) {
                 if (/^无[。.]?$/.test(own.textContent.trim())) {
                     var ownAxis = own.closest(".ruling-axis");
@@ -415,7 +495,7 @@
                     !section.textContent.trim() || /^无[。.]?$/.test(section.textContent.trim()) ||
                     hasSectionInclude(sourceUrl, section.id)) return;
 
-                var target = getSectionContainer(title, source, sourceDocument);
+                var target = getSectionContainer(title, source, sourceDocument, isDeckPage);
                 var include = document.createElement("div");
                 include.className = "ruling-include";
                 include.setAttribute("data-ruling-source", sourceUrl + " #" + section.id + " > *");
@@ -542,7 +622,7 @@
             var rulingCount = candidates.filter(function(element) {
                 // “无”及已隐藏的空轴不是有效条目，不计入整栏总数。
                 if (!element.textContent.trim() || /^无[。.]?$/.test(element.textContent.trim())) return false;
-                if (element.closest("blockquote, .effect-text, [hidden]")) return false;
+                if (element.closest("blockquote, .effect-text, .ruling-axis__title, [hidden]")) return false;
                 if (element.matches(".ruling-entry")) {
                     return !element.parentElement.closest(".ruling-entry");
                 }
@@ -563,7 +643,7 @@
                 heading.parentNode.insertBefore(fold, heading.nextSibling);
                 nodes.forEach(function(node) { content.appendChild(node); });
             }
-            // 静态及动态创建的大折叠都只绑定一次，异步更新保留大小折叠状态。
+            // 静态及动态创建的大折叠都只绑定一次，异步更新保留展开状态。
             if (!fold.hasAttribute("data-ruling-toggle-bound")) {
                 fold.setAttribute("data-ruling-toggle-bound", "true");
                 fold.addEventListener("toggle", function(event) {

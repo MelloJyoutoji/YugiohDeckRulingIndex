@@ -74,6 +74,11 @@
           "id": "sacred-beasts-restrictions-own",
           "page": "Sacred_Beasts.html",
           "own": true,
+          "entries": []
+        },
+        {
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
               "text": "「神鸣」拿的怪以及同名怪两个回合不能通召."
@@ -89,12 +94,17 @@
           "id": "sacred-beasts-summon-conditions-own",
           "page": "Sacred_Beasts.html",
           "own": true,
+          "entries": []
+        },
+        {
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
-              "text": "「虚空俏丽魔术师」要求Token以外相同种族的怪兽."
+              "text": "「完美电子多元驱动蛇·神龙」素材必须全是连接怪兽."
             },
             {
-              "text": "「完美电子多元驱动蛇·神龙」素材必须全是连接怪兽."
+              "text": "「虚空俏丽魔术师」要求Token以外相同种族的怪兽."
             }
           ]
         }

@@ -504,9 +504,8 @@
           ]
         },
         {
-          "name": "拉比林斯迷宫",
-          "id": "raise-moon-notes-labrynth",
-          "axis": "labrynth",
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
               "text": "「拉比林斯迷宫欢迎欢迎大欢迎」的①②，同名卡每回合只能选择其中1个使用1次。"
@@ -525,43 +524,6 @@
             },
             {
               "text": "「拉比林斯迷宫欢迎」的②要求自身不是本回合送去墓地，且在墓地存在时自己的通常陷阱卡效果让怪兽离场。"
-            }
-          ]
-        },
-        {
-          "name": "艮神鬼",
-          "id": "raise-moon-notes-ashtra",
-          "page": "Ashtra.html",
-          "entries": [],
-          "references": [
-            {
-              "page": "Ashtra.html",
-              "groupId": "ashtra-notes-own",
-              "entryIds": [
-                "477d8777f4f1c67b",
-                "dba5849db852f36b",
-                "b4b46a723416610c",
-                "2e97795d198beeae"
-              ],
-              "section": "notes"
-            }
-          ]
-        },
-        {
-          "name": "烙印",
-          "id": "raise-moon-notes-albaz",
-          "page": "Albaz.html",
-          "entries": [],
-          "references": [
-            {
-              "page": "Albaz.html",
-              "groupId": "albaz-notes-own",
-              "entryIds": [
-                "766026f91a04dccd",
-                "81b794aa5e5de25e",
-                "870bab62aeacf5aa"
-              ],
-              "section": "notes"
             }
           ]
         }
@@ -590,38 +552,9 @@
           ]
         },
         {
-          "name": "拉比林斯迷宫",
-          "id": "raise-moon-continuous-effects-labrynth",
-          "axis": "labrynth",
-          "entries": [
-            {
-              "text": "「迷宫城的白银姬」的②在自己场上有里侧表示卡时适用，自身不会被对方效果破坏，也不能被对方选为效果对象。"
-            },
-            {
-              "text": "「白银之城的拉比林斯」的①使对方不能对应自己通常陷阱卡的发动而发动怪兽效果。"
-            }
-          ]
-        },
-        {
-          "name": "烙印",
-          "id": "raise-moon-continuous-effects-albaz",
-          "page": "Albaz.html",
-          "entries": [],
-          "references": [
-            {
-              "page": "Albaz.html",
-              "groupId": "albaz-continuous-effects-own",
-              "entryIds": [
-                "5bc78e30824c6a26"
-              ],
-              "section": "continuous-effects"
-            }
-          ]
-        },
-        {
-          "name": "通用卡",
+          "name": "Others",
           "id": "raise-moon-continuous-effects-general",
-          "axis": "general",
+          "axis": "others",
           "entries": [
             {
               "text": "「熔岩魔神」的①在自身控制者的准备阶段必须发动，该玩家受到1000伤害。"
@@ -664,6 +597,12 @@
             },
             {
               "text": "「灾厄之星 提·丰」的①在超量召唤的自身位于怪兽区域时适用，双方均不能发动攻击力3000以上怪兽的效果。"
+            },
+            {
+              "text": "「迷宫城的白银姬」的②在自己场上有里侧表示卡时适用，自身不会被对方效果破坏，也不能被对方选为效果对象。"
+            },
+            {
+              "text": "「白银之城的拉比林斯」的①使对方不能对应自己通常陷阱卡的发动而发动怪兽效果。"
             }
           ]
         }
@@ -698,22 +637,9 @@
           ]
         },
         {
-          "name": "拉比林斯迷宫",
-          "id": "raise-moon-restrictions-labrynth",
-          "axis": "labrynth",
-          "entries": [
-            {
-              "text": "「拉比林斯迷宫欢迎」的①处理后，直到下个回合结束，自己只能从卡组及额外卡组特殊召唤恶魔族怪兽。"
-            },
-            {
-              "text": "「白银之城的拉比林斯」的②盖放的陷阱卡，在自己场上没有恶魔族怪兽时不能发动。"
-            }
-          ]
-        },
-        {
-          "name": "通用卡",
+          "name": "Others",
           "id": "raise-moon-restrictions-general",
-          "axis": "general",
+          "axis": "others",
           "entries": [
             {
               "text": "「魔界特派员 死亡主播」在连接召唤的回合不能作为连接素材；②处理后，直到本回合结束，自己只能特殊召唤恶魔族怪兽。"
@@ -729,6 +655,12 @@
             },
             {
               "text": "「精灵世妃 树精」的①②发动时，双方均不能对应其发动而发动魔法、陷阱或怪兽效果。"
+            },
+            {
+              "text": "「拉比林斯迷宫欢迎」的①处理后，直到下个回合结束，自己只能从卡组及额外卡组特殊召唤恶魔族怪兽。"
+            },
+            {
+              "text": "「白银之城的拉比林斯」的②盖放的陷阱卡，在自己场上没有恶魔族怪兽时不能发动。"
             }
           ]
         }
@@ -751,26 +683,9 @@
           ]
         },
         {
-          "name": "烙印",
-          "id": "raise-moon-summon-conditions-albaz",
-          "page": "Albaz.html",
-          "entries": [],
-          "references": [
-            {
-              "page": "Albaz.html",
-              "groupId": "albaz-summon-conditions-own",
-              "entryIds": [
-                "3cd709453014718f",
-                "17af35bc72b5b766"
-              ],
-              "section": "summon-conditions"
-            }
-          ]
-        },
-        {
-          "name": "通用卡",
+          "name": "Others",
           "id": "raise-moon-summon-conditions-general",
-          "axis": "general",
+          "axis": "others",
           "entries": [
             {
               "text": "「奥特玛雅·卓尔金」不能同调召唤；必须将自己场上表侧表示、等级相同且均为5星以上的1只调整及1只调整以外的怪兽送去墓地，才能特殊召唤。"

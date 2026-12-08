@@ -65,7 +65,34 @@
                         </ul>
                     </div> <!-- end entry__header -->
 
-                    <div class="entry__content" data-ruling-layout="axes">
+                    <div class="entry__content" data-ruling-layout="axes" data-ruling-json="Raise_Moon.json">
+                        <!-- 在对应栏目加载构筑使用的其他系列资料。 -->
+                        <template data-ruling-references>
+                            <div class="ruling-axis" data-ruling-reference-section="notes" data-ruling-page="Ashtra.html">
+                                <p class="ruling-axis__title"><strong>艮神鬼</strong></p>
+                                <div class="auto-number" id="raise-moon-notes-ashtra">
+                                    <div class="ruling-include" data-ruling-source="Ashtra.html #ashtra-notes-own &gt; [data-ruling-entry]" data-ruling-json="Ashtra.json" data-ruling-entries="477d8777f4f1c67b dba5849db852f36b b4b46a723416610c 2e97795d198beeae"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="notes" data-ruling-page="Albaz.html">
+                                <p class="ruling-axis__title"><strong>烙印</strong></p>
+                                <div class="auto-number" id="raise-moon-notes-albaz">
+                                    <div class="ruling-include" data-ruling-source="Albaz.html #albaz-notes-own &gt; [data-ruling-entry]" data-ruling-json="Albaz.json" data-ruling-entries="766026f91a04dccd 81b794aa5e5de25e 870bab62aeacf5aa"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="continuous-effects" data-ruling-page="Albaz.html">
+                                <p class="ruling-axis__title"><strong>烙印</strong></p>
+                                <div class="auto-number" id="raise-moon-continuous-effects-albaz">
+                                    <div class="ruling-include" data-ruling-source="Albaz.html #albaz-continuous-effects-own &gt; [data-ruling-entry]" data-ruling-json="Albaz.json" data-ruling-entries="5bc78e30824c6a26"></div>
+                                </div>
+                            </div>
+                            <div class="ruling-axis" data-ruling-reference-section="summon-conditions" data-ruling-page="Albaz.html">
+                                <p class="ruling-axis__title"><strong>烙印</strong></p>
+                                <div class="auto-number" id="raise-moon-summon-conditions-albaz">
+                                    <div class="ruling-include" data-ruling-source="Albaz.html #albaz-summon-conditions-own &gt; [data-ruling-entry]" data-ruling-json="Albaz.json" data-ruling-entries="3cd709453014718f 17af35bc72b5b766"></div>
+                                </div>
+                            </div>
+                        </template>
                         <section class="ruling-section" data-ruling-section="ruling">
                             <h2>裁定</h2>
                             <details class="ruling-fold">
@@ -152,7 +179,7 @@
     <script src="../js/jquery-3.2.1.min.js"></script>
     <script src="../js/plugins.js"></script>
     <script src="../js/deck-names.js"></script>
-    <script src="../js/main.js?v=20261201-ruling-data"></script>
+    <script src="../js/main.js?v=20261208-ruling-json"></script>
     <script src="../js/deck-viewer.js"></script>
     <script src="../js/mc-deck-previews.js"></script>
 

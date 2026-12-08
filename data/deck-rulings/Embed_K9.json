@@ -8,14 +8,7 @@
           "id": "embed-k9-ruling-own",
           "page": "Embed_K9.html",
           "own": true,
-          "entries": [],
-          "references": [
-            {
-              "page": "k9.html",
-              "groupId": "k9-ruling-own",
-              "section": "ruling"
-            }
-          ]
+          "entries": []
         }
       ]
     },
@@ -26,14 +19,7 @@
           "id": "embed-k9-notes-own",
           "page": "Embed_K9.html",
           "own": true,
-          "entries": [],
-          "references": [
-            {
-              "page": "k9.html",
-              "groupId": "k9-notes-own",
-              "section": "notes"
-            }
-          ]
+          "entries": []
         }
       ]
     },
@@ -44,14 +30,7 @@
           "id": "embed-k9-continuous-effects-own",
           "page": "Embed_K9.html",
           "own": true,
-          "entries": [],
-          "references": [
-            {
-              "page": "k9.html",
-              "groupId": "k9-continuous-effects-own",
-              "section": "continuous-effects"
-            }
-          ]
+          "entries": []
         }
       ]
     },
@@ -62,14 +41,7 @@
           "id": "embed-k9-restrictions-own",
           "page": "Embed_K9.html",
           "own": true,
-          "entries": [],
-          "references": [
-            {
-              "page": "k9.html",
-              "groupId": "k9-restrictions-own",
-              "section": "restrictions"
-            }
-          ]
+          "entries": []
         }
       ]
     },
