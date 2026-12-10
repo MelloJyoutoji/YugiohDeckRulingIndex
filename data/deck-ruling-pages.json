@@ -17,6 +17,14 @@
       ]
     },
     {
+      "page": "decks/Amazoness.html",
+      "name": "亚马逊",
+      "aliases": [
+        "亚马逊",
+        "鹰身"
+      ]
+    },
+    {
       "page": "decks/Apophis.html",
       "name": "王家/利息德",
       "aliases": [
@@ -100,7 +108,7 @@
       ]
     },
     {
-      "page": "decks/DracotailBranded.html",
+      "page": "decks/Dracotail.html",
       "name": "星辰",
       "aliases": [
         "星辰"

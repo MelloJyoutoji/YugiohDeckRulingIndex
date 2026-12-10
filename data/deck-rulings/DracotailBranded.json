@@ -1,12 +1,12 @@
 {
-  "name": "星辰烙印",
+  "name": "星辰",
   "sections": {
     "ruling": {
       "groups": [
         {
           "name": "星辰",
           "id": "dracotailbranded-ruling-own",
-          "page": "DracotailBranded.html",
+          "page": "Dracotail.html",
           "own": true,
           "entries": [
             {
@@ -246,7 +246,7 @@
         {
           "name": "星辰",
           "id": "dracotailbranded-notes-own",
-          "page": "DracotailBranded.html",
+          "page": "Dracotail.html",
           "own": true,
           "entries": [
             {
@@ -300,7 +300,7 @@
         {
           "name": "星辰",
           "id": "dracotailbranded-continuous-effects-own",
-          "page": "DracotailBranded.html",
+          "page": "Dracotail.html",
           "own": true,
           "entries": [
             {
@@ -315,7 +315,7 @@
         {
           "name": "星辰",
           "id": "dracotailbranded-restrictions-own",
-          "page": "DracotailBranded.html",
+          "page": "Dracotail.html",
           "own": true,
           "entries": [
             {
@@ -333,7 +333,7 @@
         {
           "name": "星辰",
           "id": "dracotailbranded-summon-conditions-own",
-          "page": "DracotailBranded.html",
+          "page": "Dracotail.html",
           "own": true,
           "entries": [
             {
