@@ -149,6 +149,10 @@
       "name": "轮回虫龙",
       "file": "Reindsurm.json"
     },
+    "decks/Rikka.html": {
+      "name": "六花",
+      "file": "Rikka.json"
+    },
     "decks/Rokket.html": {
       "name": "弹丸",
       "file": "Rokket.json"
