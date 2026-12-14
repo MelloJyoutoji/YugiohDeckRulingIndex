@@ -309,6 +309,11 @@
             if (!hasSnapshotDeck && !hasStatic) {
                 clearPreviewContent(container);
                 var queries = labels.length ? labels : [document.title.trim()];
+                // 页面可补充一个系列搜索未收录的卡名，仅用于相关卡片预览。
+                var extraSearch = document.querySelector("[data-related-card-search]");
+                if (extraSearch) {
+                    queries = queries.concat(extraSearch.dataset.relatedCardSearch);
+                }
                 queries = Array.from(new Set(queries.map(function (query) { return query.trim(); }).filter(Boolean)));
                 if (queries.length) {
                     renderRelatedCards(container, queries);

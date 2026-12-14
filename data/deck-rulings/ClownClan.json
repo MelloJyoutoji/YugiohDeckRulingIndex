@@ -28,6 +28,15 @@
               "text": "「道化一座『怪演』」(陷阱)②效果只能上级召唤本家怪兽."
             }
           ]
+        },
+        {
+          "name": "Others",
+          "axis": "others",
+          "entries": [
+            {
+              "text": "「幻惑之绮罗星」的①只能从卡组特殊召唤同名卡以外的1只7星以下幻想魔族怪兽。"
+            }
+          ]
         }
       ]
     },
@@ -38,9 +47,17 @@
           "id": "clownclan-continuous-effects-own",
           "page": "ClownClan.html",
           "own": true,
+          "entries": []
+        },
+        {
+          "name": "Others",
+          "axis": "others",
           "entries": [
             {
-              "text": "无"
+              "text": "「幻惑之绮罗星」的①特殊召唤的怪兽在本回合结束阶段必须回到手卡。。"
+            },
+            {
+              "text": "「幻惑之绮罗星」的②在自身与怪兽进行战斗时，使那两只怪兽都不会被那次战斗破坏。"
             }
           ]
         }

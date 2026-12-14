@@ -588,7 +588,28 @@
 
         document.querySelectorAll(".entry__content h2").forEach(function(heading) {
             // 先补齐五栏外框，再为五个栏目统一处理整栏折叠。
-            getRulingAxisGroups(heading);
+            var groups = getRulingAxisGroups(heading);
+            if (groups && groups.closest("[data-ruling-axis-folds]")) {
+                // 仅转换初次渲染或动态新增的轴，保留现有折叠及用户切换的状态。
+                groups.querySelectorAll(":scope > div.ruling-axis").forEach(function(axis) {
+                    var title = axis.querySelector(":scope > .ruling-axis__title");
+                    var entries = axis.querySelector(":scope > .auto-number");
+                    // 占位用的“无”直接显示在栏目内，无需为其生成子折叠。
+                    if (!title || !entries || !entries.textContent.trim() ||
+                        /^无[。.]?$/.test(entries.textContent.trim())) return;
+
+                    var axisFold = document.createElement("details");
+                    Array.from(axis.attributes).forEach(function(attribute) {
+                        axisFold.setAttribute(attribute.name, attribute.value);
+                    });
+                    var axisSummary = document.createElement("summary");
+                    axisSummary.className = title.className;
+                    axisSummary.textContent = title.textContent.trim();
+                    title.replaceWith(axisSummary);
+                    axisFold.append(...axis.childNodes);
+                    axis.replaceWith(axisFold);
+                });
+            }
             var sectionTitle = heading.textContent.trim();
             // 五栏共用大折叠规则，兼容静态容器及异步新增的栏目。
             var foldTitles = ["裁定", "注意", "持续适用的效果", "自肃", "召唤条件"];
