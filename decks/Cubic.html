@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html class="no-js" lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>方界</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- 复用卡组页的公共样式和站点图标。 -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/vendor.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/deck-viewer.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="../srds.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="../srds.jpg">
+    <link rel="icon" type="image/png" sizes="16x16" href="../srds.jpg">
+    <link rel="manifest" href="../site.webmanifest">
+    <script src="../js/modernizr.js"></script>
+</head>
+<body class="ss-bg-white">
+    <div id="top" class="s-wrap site-wrapper">
+        <div id="header-placeholder"></div>
+
+        <div class="s-content content">
+            <main class="row content__page">
+                <article class="column large-full entry format-standard">
+                    <div class="media-wrap entry__media">
+                        <div class="entry__post-thumb">
+                            <img data-deck-image sizes="(max-width: 2000px) 100vw, 2000px" alt="">
+                        </div>
+                    </div>
+
+                    <div class="content__page-header entry__header">
+                        <h1 class="display-1 entry__title" data-deck-name>方界</h1>
+                    </div>
+
+                    <!-- 五栏正文由对应的 JSON 填充，折叠容器首次加载时收起。 -->
+                    <div class="entry__content" data-ruling-layout="axes" data-ruling-json="Cubic.json">
+                        <section class="ruling-section" data-ruling-section="ruling">
+                            <h2>裁定</h2>
+                            <details class="ruling-fold">
+                                <summary>展开裁定</summary>
+                                <div class="ruling-fold__content" data-ruling-content>暂未录入</div>
+                            </details>
+                        </section>
+
+                        <section class="ruling-section" data-ruling-section="notes">
+                            <h2>注意</h2>
+                            <details class="ruling-fold">
+                                <summary>展开注意</summary>
+                                <div class="ruling-fold__content" data-ruling-content>暂未录入</div>
+                            </details>
+                        </section>
+
+                        <section class="ruling-section" data-ruling-section="continuous-effects">
+                            <h2>持续适用的效果</h2>
+                            <details class="ruling-fold">
+                                <summary>展开持续适用的效果</summary>
+                                <div class="ruling-fold__content" data-ruling-content>暂未录入</div>
+                            </details>
+                        </section>
+
+                        <section class="ruling-section" data-ruling-section="restrictions">
+                            <h2>自肃</h2>
+                            <details class="ruling-fold">
+                                <summary>展开自肃</summary>
+                                <div class="ruling-fold__content" data-ruling-content>暂未录入</div>
+                            </details>
+                        </section>
+
+                        <section class="ruling-section" data-ruling-section="summon-conditions">
+                            <h2>召唤条件</h2>
+                            <details class="ruling-fold">
+                                <summary>展开召唤条件</summary>
+                                <div class="ruling-fold__content" data-ruling-content>暂未录入</div>
+                            </details>
+                        </section>
+
+                        <!-- 复用 MyCard 主系列映射、静态构筑容器和卡片悬浮预览。 -->
+                        <h2>卡组预览</h2>
+                        <div id="deck-raw" style="display:none;"></div>
+                        <div id="deck-render"></div>
+                        <div class="deck-previews" data-mc-previews></div>
+                        <div id="card-hover">
+                            <iframe title="卡片详情"></iframe>
+                        </div>
+                    </div>
+                </article>
+            </main>
+        </div>
+
+        <div id="footer-placeholder"></div>
+    </div>
+
+    <!-- 公共脚本负责导航、折叠、正文和构筑预览。 -->
+    <script src="../js/jquery-3.2.1.min.js"></script>
+    <script src="../js/plugins.js"></script>
+    <script src="../js/deck-names.js"></script>
+    <script src="../js/main.js?v=20261208-ruling-json"></script>
+    <script src="../js/deck-viewer.js"></script>
+    <script src="../js/mc-deck-previews.js"></script>
+</body>
+</html>

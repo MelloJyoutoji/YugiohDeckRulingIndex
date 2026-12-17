@@ -79,6 +79,14 @@
       ]
     },
     {
+      "page": "decks/Cubic.html",
+      "name": "方界",
+      "aliases": [
+        "方界",
+        "Cubic"
+      ]
+    },
+    {
       "page": "decks/Dark_Magician.html",
       "name": "黑魔导",
       "aliases": [
@@ -140,6 +148,14 @@
       "name": "妖精传姬",
       "aliases": [
         "妖精传姬"
+      ]
+    },
+    {
+      "page": "decks/Ghostrick.html",
+      "name": "鬼计",
+      "aliases": [
+        "鬼计",
+        "Ghostrick"
       ]
     },
     {
@@ -211,6 +227,14 @@
         "地机",
         "Earth Machine",
         "Earth_Machine"
+      ]
+    },
+    {
+      "page": "decks/Marincess.html",
+      "name": "海晶少女",
+      "aliases": [
+        "海晶少女",
+        "Marincess"
       ]
     },
     {

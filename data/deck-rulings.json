@@ -41,6 +41,10 @@
       "name": "道化之一座",
       "file": "ClownClan.json"
     },
+    "decks/Cubic.html": {
+      "name": "方界",
+      "file": "Cubic.json"
+    },
     "decks/Dark_Magician.html": {
       "name": "黑魔导",
       "file": "Dark_Magician.json"
@@ -89,6 +93,10 @@
       "name": "妖精传姬",
       "file": "Fairy.json"
     },
+    "decks/Ghostrick.html": {
+      "name": "鬼计",
+      "file": "Ghostrick.json"
+    },
     "decks/Hero.html": {
       "name": "英雄",
       "file": "Hero.json"
@@ -124,6 +132,10 @@
     "decks/Maliss.html": {
       "name": "码丽丝",
       "file": "Maliss.json"
+    },
+    "decks/Marincess.html": {
+      "name": "海晶少女",
+      "file": "Marincess.json"
     },
     "decks/Mitsurugi.html": {
       "name": "巳剑",
